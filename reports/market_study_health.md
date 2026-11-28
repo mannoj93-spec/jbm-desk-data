@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-11-28T18:20:03.088Z. Integrity: ok.
+Generated 2026-11-28T18:29:07.369Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ Paused: False
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-11-28T18:19:19.243Z
-- state_v2 published report: fresh; last successful refresh: 2026-11-28T18:19:33.400Z
-- options_expiry published report: fresh; last successful refresh: 2026-11-28T18:19:34.322Z
-- options_30d published report: fresh; last successful refresh: 2026-11-28T18:19:53.401Z
+- v1 published report: fresh; last successful refresh: 2026-11-28T18:28:31.271Z
+- state_v2 published report: fresh; last successful refresh: 2026-11-28T18:28:43.274Z
+- options_expiry published report: fresh; last successful refresh: 2026-11-28T18:28:44.064Z
+- options_30d published report: fresh; last successful refresh: 2026-11-28T18:28:59.528Z
 
 ## Coverage
 
@@ -71,7 +71,7 @@ Warnings:
 - options rr25_30d: 0/23 closed opportunities usable (<80%; quality warning, not a collection outage)
 - 3 retained source-quality incidents; affected score windows are listed without changing results
 
-Paired study: 3259 scored forecasts; 2836 unique entries; 725 windows in the largest disjoint subset. These are not independent-sample counts.
+Paired study: 3260 scored forecasts; 2837 unique entries; 725 windows in the largest disjoint subset. These are not independent-sample counts.
 Sensitivity only: average within each shared entry, then across entries. Overlapping windows remain dependent; no new primary, interval or support claim. Equal minute entry clocks cannot establish a subminute execution or latency advantage.
 
 State depth (last_24h): 24 forecasts, 20 abstentions; 0 unavailable depth ages. Median/max age in minutes: 30.59166666666667 / 30.75.
