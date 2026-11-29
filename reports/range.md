@@ -4,7 +4,7 @@
 
 Badges show the latest workflow run (recent operation), not what is current: current availability is the table below, on your own clock.
 
-Generated 2026-11-29T08:19:12.059Z by reader-12.4.6; contract `RC1D/contract-12.0.0/175a4dd4c6c0`. **Expires 2026-11-29T12:25:00Z**: after that this page cannot say what is current; before then re-check each row's valid-until on your own clock. Machine-readable twin: `reports/range_status.json`. Scores: `registry/scores.jsonl` (scored hourly by `range-score.yml`; the weekly report only summarises).
+Generated 2026-11-29T08:20:32.894Z by reader-12.4.6; contract `RC1D/contract-12.0.0/175a4dd4c6c0`. **Expires 2026-11-29T12:25:00Z**: after that this page cannot say what is current; before then re-check each row's valid-until on your own clock. Machine-readable twin: `reports/range_status.json`. Scores: `registry/scores.jsonl` (scored hourly by `range-score.yml`; the weekly report only summarises).
 
 ## Current availability
 
@@ -14,7 +14,7 @@ Generated 2026-11-29T08:19:12.059Z by reader-12.4.6; contract `RC1D/contract-12.
 | 24h | valid-current | range-rc1d-24h-20261129T0800Z | 2026-11-29T08:25:00Z → 2026-11-30T08:25:00Z | 2026-11-29T13:15:00Z | eligible and current |
 | 72h | valid-current | range-rc1d-72h-20261129T0800Z | 2026-11-29T08:25:00Z → 2026-12-02T08:25:00Z | 2026-11-29T13:15:00Z | eligible and current |
 
-Current decision 2026-11-29T08:00:00Z: registered-pending (eligible; 0/3 scored). Due production decisions: 385; outcomes: failed 36, missing 5, registered-pending 18, scored 322, skipped 4.
+Current decision 2026-11-29T08:00:00Z: registered-pending (eligible; 0/3 scored). Due production decisions: 385; outcomes: failed 36, missing 5, registered-pending 17, scored 323, skipped 4.
 Non-production attempts (tests, local runs): 0. Orphan source files: 0. Integrity failures: 0. Legacy 2.14 registrations (q50-scored, pre-contract): 0.
 Valid-current rows are current only until their valid_until_utc (see the JSON twin).
 
@@ -28,7 +28,7 @@ Mean absolute error of the ln-range forecast, B2 against B0 persistence, on scor
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 4h | 339 | 0.41 | 0.48924 | 16.2% | -0.07924 | -0.03918 | 197/0/142 | 78% / 76% | 1.2447 / 1.4448 | 8 | unavailable: 8 complete block(s) of 42 decisions; rc1d-eval-1 (2026-09-30) needs 10 | 4h windows, one per 4H decision; actual registered [start, end) windows: 74 of 339 overlap another, largest disjoint subset 302 |
 | 24h | 334 | 0.36682 | 0.42889 | 14.5% | -0.06208 | -0.03871 | 190/0/144 | 80% / 76% | 1.1133 / 1.3039 | 7 | unavailable: 7 complete block(s) of 42 decisions; rc1d-eval-1 (2026-09-30) needs 10 | 24h windows, one per 4H decision; actual registered [start, end) windows: 334 of 334 overlap another, largest disjoint subset 57 |
-| 72h | 322 | 0.31836 | 0.35289 | 9.8% | -0.03453 | -0.03947 | 196/0/126 | 80% / 84% | 1.0371 / 1.1931 | 7 | unavailable: 7 complete block(s) of 42 decisions; rc1d-eval-1 (2026-09-30) needs 10 | 72h windows, one per 4H decision; actual registered [start, end) windows: 322 of 322 overlap another, largest disjoint subset 19 |
+| 72h | 323 | 0.31762 | 0.35306 | 10.0% | -0.03544 | -0.03955 | 197/0/126 | 80% / 84% | 1.037 / 1.1931 | 7 | unavailable: 7 complete block(s) of 42 decisions; rc1d-eval-1 (2026-09-30) needs 10 | 72h windows, one per 4H decision; actual registered [start, end) windows: 323 of 323 overlap another, largest disjoint subset 19 |
 
 ## Scoring pipeline (RC1D)
 
@@ -38,13 +38,13 @@ Waiting maturity and ready (the next hourly scorer takes it) are normal; overdue
 |---|---|---|---|---|---|---|
 | 4h | 2 | 0 | 0 | 0 | 339 | 0 |
 | 24h | 7 | 0 | 0 | 0 | 334 | 0 |
-| 72h | 19 | 0 | 0 | 0 | 322 | 0 |
+| 72h | 18 | 0 | 0 | 0 | 323 | 0 |
 
 ## Recent decisions (history)
 
 | decision | outcome | reason |
 |---|---|---|
-| 2026-11-26T08:00:00Z | registered-pending | eligible; 2/3 scored |
+| 2026-11-26T08:00:00Z | scored | all horizons scored |
 | 2026-11-26T12:00:00Z | registered-pending | eligible; 2/3 scored |
 | 2026-11-26T16:00:00Z | registered-pending | eligible; 2/3 scored |
 | 2026-11-26T20:00:00Z | registered-pending | eligible; 2/3 scored |
