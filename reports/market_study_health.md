@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-11-29T22:45:03.163Z. Integrity: ok.
+Generated 2026-11-29T22:48:16.587Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-11-29T22:44:28.605Z
-- state_v2 published report: fresh; last successful refresh: 2026-11-29T22:44:40.250Z
-- options_expiry published report: fresh; last successful refresh: 2026-11-29T22:44:41.035Z
-- options_30d published report: fresh; last successful refresh: 2026-11-29T22:44:55.540Z
+- v1 published report: fresh; last successful refresh: 2026-11-29T22:47:43.100Z
+- state_v2 published report: fresh; last successful refresh: 2026-11-29T22:47:53.991Z
+- options_expiry published report: fresh; last successful refresh: 2026-11-29T22:47:54.753Z
+- options_30d published report: fresh; last successful refresh: 2026-11-29T22:48:09.107Z
 
 ## Coverage
 
@@ -56,7 +56,7 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | turnover | 174/209 | 0 |
 | range | 172/209 | 0 |
 | state | 403/838 | 0 |
-| paired | 3335/3349 | 2 |
+| paired | 3335/3349 | 3 |
 | stress | 1669/1675 | 1 |
 | liquidations | 3330/3352 | 0 |
 | options | 345/837 | 0 |
