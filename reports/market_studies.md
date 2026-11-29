@@ -1,13 +1,13 @@
 # Market studies
 
-Generated 2026-11-29T03:32:56.270Z. Paper research only. Missing outcomes are never zero.
+Generated 2026-11-29T03:47:24.700Z. Paper research only. Missing outcomes are never zero.
 
 | Study | Status | Scheduled | On-time published | Scored / executed |
 |---|---|---:|---:|---:|
 | turnover | collecting (descriptive) | 212 | 175 | 175 |
 | range | collecting (descriptive) | 212 | 167 | 161 |
 | state | collecting (descriptive) | 850 | 408 | 407 |
-| paired | collecting (descriptive) | 3399 | 3301 | 3296 |
+| paired | collecting (descriptive) | 3400 | 3302 | 3296 |
 
 ## Primary comparisons
 
