@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-11-29T12:05:04.355Z. Integrity: ok.
+Generated 2026-11-29T12:22:05.261Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-11-29T12:04:27.091Z
-- state_v2 published report: fresh; last successful refresh: 2026-11-29T12:04:39.448Z
-- options_expiry published report: fresh; last successful refresh: 2026-11-29T12:04:40.277Z
-- options_30d published report: fresh; last successful refresh: 2026-11-29T12:04:56.234Z
+- v1 published report: fresh; last successful refresh: 2026-11-29T12:21:24.647Z
+- state_v2 published report: fresh; last successful refresh: 2026-11-29T12:21:37.904Z
+- options_expiry published report: fresh; last successful refresh: 2026-11-29T12:21:38.767Z
+- options_30d published report: fresh; last successful refresh: 2026-11-29T12:21:56.293Z
 
 ## Coverage
 
@@ -53,10 +53,10 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 
 | Program | Successful / closed | Additional successes awaiting closure |
 |---|---:|---:|
-| turnover | 171/206 | 0 |
-| range | 169/206 | 0 |
+| turnover | 171/206 | 1 |
+| range | 169/206 | 1 |
 | state | 399/827 | 0 |
-| paired | 3293/3307 | 2 |
+| paired | 3294/3308 | 2 |
 | stress | 1648/1654 | 1 |
 | liquidations | 3286/3308 | 4 |
 | options | 345/827 | 0 |
@@ -100,7 +100,7 @@ State v2 numerical replay: verified, 795 scores reproduced.
 
 State v2 evidence: 795/1680 scored observations for the frozen minimum interval threshold; 4/10 block equivalents. Scheduled review: 2027-04-25T00:00:00.000Z. Block equivalents are not independent samples. Frozen interval and review rules; no automatic promotion.
 
-Immediate selected books: 11 usable / 192 attempted / 192 selected in 24h; median/p90 source lag (ms): 452 / 664.
+Immediate selected books: 12 usable / 192 attempted / 192 selected in 24h; median/p90 source lag (ms): 469.0 / 581.
 Immediate collector diagnostic, separate from both prospective pilots. Missing and budget-skipped captures are explicit; later sizes never replace original quotes.
 
 ## Source quality
