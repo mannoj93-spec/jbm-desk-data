@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-11-29T06:33:37.819Z. Integrity: ok.
+Generated 2026-11-29T06:47:58.886Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ Paused: False
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-11-29T06:32:54.223Z
-- state_v2 published report: fresh; last successful refresh: 2026-11-29T06:33:08.157Z
-- options_expiry published report: fresh; last successful refresh: 2026-11-29T06:33:09.080Z
-- options_30d published report: fresh; last successful refresh: 2026-11-29T06:33:27.958Z
+- v1 published report: fresh; last successful refresh: 2026-11-29T06:47:34.138Z
+- state_v2 published report: fresh; last successful refresh: 2026-11-29T06:47:42.457Z
+- options_expiry published report: fresh; last successful refresh: 2026-11-29T06:47:43.037Z
+- options_30d published report: fresh; last successful refresh: 2026-11-29T06:47:53.441Z
 
 ## Coverage
 
@@ -30,8 +30,8 @@ Paused: False
 | state | 4/24 | 16.7% | 6 |
 | paired | 93/93 | 100.0% | 0 |
 | state_v2 | 24/24 | 100.0% | 0 |
-| stress | 46/46 | 100.0% | 0 |
-| liquidations | 92/92 | 100.0% | 0 |
+| stress | 47/47 | 100.0% | 0 |
+| liquidations | 96/96 | 100.0% | 0 |
 | options capture | 23/23 | 100.0% | 0 |
 | options usability rr25_7d | 23/23 | 100.0% | 0 |
 | options usability rr25_30d | 0/23 | 0.0% | 23 |
@@ -56,9 +56,9 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | turnover | 170/205 | 0 |
 | range | 168/205 | 0 |
 | state | 396/822 | 0 |
-| paired | 3270/3284 | 3 |
-| stress | 1636/1642 | 2 |
-| liquidations | 3262/3284 | 4 |
+| paired | 3271/3285 | 3 |
+| stress | 1637/1643 | 1 |
+| liquidations | 3266/3288 | 0 |
 | options | 345/821 | 0 |
 
 ## Diagnostics
@@ -71,7 +71,7 @@ Warnings:
 - options rr25_30d: 0/23 closed opportunities usable (<80%; quality warning, not a collection outage)
 - 3 retained source-quality incidents; affected score windows are listed without changing results
 
-Paired study: 3308 scored forecasts; 2877 unique entries; 735 windows in the largest disjoint subset. These are not independent-sample counts.
+Paired study: 3309 scored forecasts; 2878 unique entries; 736 windows in the largest disjoint subset. These are not independent-sample counts.
 Sensitivity only: average within each shared entry, then across entries. Overlapping windows remain dependent; no new primary, interval or support claim. Equal minute entry clocks cannot establish a subminute execution or latency advantage.
 
 State depth (last_24h): 24 forecasts, 20 abstentions; 0 unavailable depth ages. Median/max age in minutes: 30.59166666666667 / 30.75.
@@ -96,9 +96,9 @@ Selected rr25_7d legs: 24 usable captures, 96 leg observations. Quote age median
 
 Selected rr25_30d legs: 0 usable captures, 0 leg observations. Quote age median (ms): None; relative spread median: None. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
-State v2 numerical replay: verified, 789 scores reproduced.
+State v2 numerical replay: verified, 790 scores reproduced.
 
-State v2 evidence: 789/1680 scored observations for the frozen minimum interval threshold; 4/10 block equivalents. Scheduled review: 2027-04-25T00:00:00.000Z. Block equivalents are not independent samples. Frozen interval and review rules; no automatic promotion.
+State v2 evidence: 790/1680 scored observations for the frozen minimum interval threshold; 4/10 block equivalents. Scheduled review: 2027-04-25T00:00:00.000Z. Block equivalents are not independent samples. Frozen interval and review rules; no automatic promotion.
 
 Immediate selected books: 11 usable / 192 attempted / 192 selected in 24h; median/p90 source lag (ms): 486 / 664.
 Immediate collector diagnostic, separate from both prospective pilots. Missing and budget-skipped captures are explicit; later sizes never replace original quotes.

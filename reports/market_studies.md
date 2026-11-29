@@ -1,13 +1,13 @@
 # Market studies
 
-Generated 2026-11-29T06:32:54.223Z. Paper research only. Missing outcomes are never zero.
+Generated 2026-11-29T06:47:34.138Z. Paper research only. Missing outcomes are never zero.
 
 | Study | Status | Scheduled | On-time published | Scored / executed |
 |---|---|---:|---:|---:|
 | turnover | collecting (descriptive) | 213 | 176 | 176 |
 | range | collecting (descriptive) | 213 | 168 | 162 |
 | state | collecting (descriptive) | 853 | 408 | 408 |
-| paired | collecting (descriptive) | 3411 | 3313 | 3308 |
+| paired | collecting (descriptive) | 3412 | 3314 | 3309 |
 
 ## Primary comparisons
 
@@ -18,7 +18,7 @@ Turnover: higher is better. Range and probability scores: lower is better. A das
 | turnover | -0.355754 | — (insufficient blocks) | 2026-10-24T21:12:42.213Z |
 | range | 0.00402973 | — (insufficient blocks) | 2026-10-26T04:19:34.052Z |
 | state | 0.00156146 | — (insufficient blocks) | 2026-10-24T21:12:41.518Z |
-| paired | -0.00188936 | — (insufficient blocks) | 2026-10-24T18:31:17.940Z |
+| paired | -0.00188879 | — (insufficient blocks) | 2026-10-24T18:31:17.940Z |
 
 ## Turnover accounts
 
@@ -48,12 +48,12 @@ Conditional hit rates exclude neutral signals. Scored and neutral counts stay vi
 
 | Horizon | Arm | Scored | Directional | Neutral | Conditional hit rate |
 |---|---|---:|---:|---:|---:|
-| 60m | perp_original_clock | 3308 | 1864 | 1444 | 48.55% |
-| 60m | perp_synchronized_clock | 3308 | 1864 | 1444 | 48.55% |
-| 60m | combined_synchronized_clock | 3308 | 1828 | 1480 | 48.96% |
-| 15m | perp_original_clock | 3308 | 1864 | 1444 | 48.77% |
-| 15m | perp_synchronized_clock | 3308 | 1864 | 1444 | 48.77% |
-| 15m | combined_synchronized_clock | 3308 | 1828 | 1480 | 47.70% |
+| 60m | perp_original_clock | 3309 | 1865 | 1444 | 48.53% |
+| 60m | perp_synchronized_clock | 3309 | 1865 | 1444 | 48.53% |
+| 60m | combined_synchronized_clock | 3309 | 1829 | 1480 | 48.93% |
+| 15m | perp_original_clock | 3309 | 1865 | 1444 | 48.74% |
+| 15m | perp_synchronized_clock | 3309 | 1865 | 1444 | 48.74% |
+| 15m | combined_synchronized_clock | 3309 | 1829 | 1480 | 47.68% |
 
 ## Data usability pilots
 
