@@ -1,3 +1,39 @@
+# Revision 2.31.0 — 2026-11-30 the Nov 29 review: PS1 lifecycle, the Dec 1 cutover check, calendar shadow, state-v1 rule
+
+Review evidence: the independent review of Nov 29 2026 (pin `7f76730b`). Base `main` at `7a3aeaef`. No frozen study,
+lab or range-job identity changed (`regression/test_identity_guard` passes); no forecast, registration or clock moved.
+
+- **C - PS1 lifecycle** (`ps1_lifecycle.py`, outside the frozen `desk/`). Reproduced on the ledger: a job resume
+  effective 2026-11-06T16:24:05.776Z was appended before a job pause effective 13:30Z; file-order replay reads
+  "paused" and every later resume attempt was swallowed by the append key, while 135 paper fills executed to Nov 30.
+  The reconciler replays by effective time, binds each resume to the pause it ends, records effective and recorded
+  time separately, appends one correction row and confirms the durable state before returning success; it never
+  resumes an operator pause or a terminated stream. Wired as an optional stage before the PS1 report: **the next
+  Research streams run after merge appends that one row** and the report reads active. Fills, returns and costs are
+  unchanged (`regression/test_ps1_lifecycle.py`, real November sequence through `paper_ps1.report`).
+- **D1 - 5-minute cutover** (Dec 1 00:00Z): `scripts/check_series_cutover.py` (read-only; pending / ok / gaps /
+  missing-daily / failed) and `regression/test_series_cutover.py` - all five series through the collector's own
+  fetch and append path, the study reader and the feature panel identical to a monthly-only control, availability
+  clocks unchanged, gaps surfaced, restart and late-row cases. Production at 8:40 AM ET Nov 30: all five series
+  8,510 November rows, no gaps, no duplicates. The cutover itself is unobserved until after 7:00 PM ET.
+- **D2 - calendar**: `research_tools/release_calendar.py` (calendar-1.0.0, byte-identical to package 12.4.27's
+  `desk_calendar.py`) and `scripts/calendar_shadow.py`. Shadow at identical cutoffs: 963 registered windows Oct 1 -
+  Nov 30 agree with the range job, none blind. The first window whose registered release terms would be wrong is the
+  72h window decided 2027-01-05T16:00Z (Jan 8 NFP). Adoption changes a registered feature: proposal
+  `docs/proposals/2026-11-30-calendar-successor.md` (operator decision). `calendars/current_calendar.json` is the
+  package's dated current calendar, copied byte for byte.
+- **D3 - state v1** (supersedes draft #69): a run of v1 misses is a warning only when every slot is a documented
+  v1 abstention recorded by its deadline AND state-v2 made an eligible forecast in that exact slot; anything else
+  still alerts. Counts shown separately (scheduled, recorded, recorded on time, abstained, eligible). Replay of run
+  46336428118 (Nov 30 01:42Z): the four abstentions become a warning; with v2 unreadable or one v2 slot missing the
+  alert returns. The external timer credential's expiry and rotation check are shown as status only (both unknown;
+  `docs/acceptance/timer.json` gains `rotation_checked_utc`).
+- **E** - `scripts/diagnostics_nov29.py` (descriptive: companion gaps by regime and horizon, PS1 cost / turnover /
+  exposure by arm, options pilot vs legacy with their own filters and denominators); `scripts/dir1_shadow.py` (DIR1's
+  baseline end to end in fixture mode: 24 of 24 recent hours inputs-unavailable under the prepared protocol's input
+  ages - a pre-registration finding); candidate C-SKEW-BASIS-1 (`research_tools/candidate_skew_basis.py`,
+  `docs/proposals/2026-11-30-candidate-skew-basis.md`; prepared, not registered, no outcome computed).
+
 # Revision 2.30.12 — 2026-11-11 records, shard balance and a multiplicity proposal
 
 - `desk/deployments.jsonl`: rows for the PR #60, #62, #64, #65, #66 and #67 merges, and two production observations of

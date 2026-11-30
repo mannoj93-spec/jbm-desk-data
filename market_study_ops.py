@@ -76,6 +76,7 @@ def study_coverage(closed, pending, since):
     recorded = sum(bool(r['recorded']) for r in rows)
     abstained = sum(r['forecast_state'] == 'abstained' for r in rows)
     out.update(recorded=recorded, eligible_forecasts=sum(r['eligible_forecast'] for r in rows),
+               recorded_on_time=sum(r.get('recorded_on_time') is True for r in rows), scheduled=len(rows),
                abstained=abstained, abstention_rate=abstained / recorded if recorded else None)
     return out
 
@@ -85,6 +86,47 @@ def abstention_warning(out, kind, summary):
     if summary['recorded'] >= 6 and summary['abstention_rate'] > .2:
         out['warnings'].append(f'{kind}: {summary["abstained"]}/{summary["recorded"]} recorded closed '
                                'opportunities abstained in 24h (>20%; operational warning only)')
+
+
+def state_v2_eligible_slots(base):
+    """Hours for which the separately registered state-v2 published an eligible forecast (repo 2.31.0; first
+    proposed in draft PR #69). None - never an empty set standing for "no hours" - when v2 is not registered, not
+    activated, paused or unreadable: an unreadable v2 never excuses a v1 miss."""
+    from research_tools.state_v2 import core as V
+    from research_tools.state_v2.__main__ import paused
+    try:
+        if not (base / V.STREAM / 'registration.jsonl').exists() or not V.activation(base) or paused(base):
+            return None
+        return {f['data']['slot'] for f, c in V.verified(base) if c and c['data']['eligible']}
+    except Exception:                                       # unreadable v2 records never excuse a v1 miss
+        return None
+
+
+def state_v1_superseded(missed, v2_slots):
+    """True only when EVERY trailing missed state-v1 opportunity was a documented abstention (v1 ran, recorded the
+    abstention, and recorded it by its deadline) for an hour in which state-v2 made an eligible forecast in that
+    exact slot (repo 2.31.0; Nov 29 review D3). A missing or late v1 record, an unreadable v2 (None), or v2 missing
+    even one of those slots keeps the alert. v1's threshold is not widened and no v2 forecast is credited to v1."""
+    if not missed or v2_slots is None:
+        return False
+    return all(x['recorded'] and x.get('recorded_on_time') is True and x['forecast_state'] == 'abstained'
+               and x['slot'] in v2_slots for x in missed)
+
+
+def timer_credential(base, now_ms):
+    """The primary external timer's credential: recorded expiry state and rotation check, from the timer
+    declaration - status only, never the credential. Unrecorded stays 'unknown' (repo 2.31.0; review D3)."""
+    import datetime as _dt
+    import health as Hh
+    t = Hh.timer_token(base, _dt.datetime.fromtimestamp(now_ms / 1000, _dt.timezone.utc))
+    decl = Hh.jload(Path(base) / Hh.TIMER_DECLARATION, {}) or {}
+    tok = decl.get('token') if isinstance(decl.get('token'), dict) else {}
+    rc = tok.get('rotation_checked_utc')
+    return {'expiry_state': 'unknown' if t['state'] == 'unrecorded' else t['state'],
+            'expires_utc': t.get('expires_utc'), 'days_left': t.get('days_left'),
+            'rotation_checked_utc': rc if isinstance(rc, str) and rc else None,
+            'rotation_check': 'recorded' if isinstance(rc, str) and rc else 'unknown',
+            'source': Hh.TIMER_DECLARATION}
 
 
 def state_v2_health(base, now, out):
@@ -373,8 +415,10 @@ def v1_health(base, now, out):
                     ok = fid in executed
                     state = 'ok' if ok else 'no-execution'
                     success = executed[fid]['quote']['t_received_ms'] if ok else None
+            prepared = d.get('prepared_ms') if d else None
             detail = {'slot': slot, 'state': state, 'success_ms': success,
                       'recorded': r is not None, 'forecast_state': d['state'] if d else None,
+                      'recorded_on_time': (isinstance(prepared, int) and prepared <= deadline) if d else None,
                       'eligible_forecast': bool(c and c['data']['eligible']),
                       'reason': d.get('reason') if d else 'No opportunity record'}
             if now < deadline + GRACE:
@@ -397,7 +441,17 @@ def v1_health(base, now, out):
         if deployment_start is not None:
             out['deployment']['studies'][kind] = study_coverage(opportunities, pending_successes, deployment_start)
         if not out['paused'] and summary['active_consecutive_misses'] >= 2:
-            out['alerts'].append(f'{kind}: {summary["active_consecutive_misses"]} consecutive closed opportunities missed')
+            n = summary['active_consecutive_misses']
+            # Repo 2.31.0 (review D3; first proposed in draft #69): state v1 abstains when its depth observation is
+            # at its frozen 30-minute limit, the selection defect state-v2 was registered to correct. Only when every
+            # affected v1 slot is a documented, on-time abstention AND state-v2 made an eligible forecast in that
+            # exact slot is the run a warning; anything else about state v1 still alerts.
+            if kind == 'state' and state_v1_superseded(summary['opportunities'][-n:], state_v2_eligible_slots(base)):
+                out['warnings'].append(f'state: {n} consecutive closed opportunities abstained on time in v1 while '
+                                       'state-v2 made an eligible forecast in each of those slots (v1 depth selection; '
+                                       'warning, not an alert; nothing is credited to v1)')
+            else:
+                out['alerts'].append(f'{kind}: {n} consecutive closed opportunities missed')
         if overdue:
             out['alerts'].append(f'{kind}: {overdue} scores overdue by more than two hours')
         abstention_warning(out, kind, summary)
@@ -526,6 +580,11 @@ def build(base, now):
         else:
             out = candidate
             out['components'][name] = {'integrity': 'ok', 'verified_ms': now}
+    try:
+        out['timer_credential'] = timer_credential(base, now)
+    except Exception as exc:                                # status unavailable, never "ok"
+        out['timer_credential'] = {'expiry_state': 'unknown', 'rotation_check': 'unknown',
+                                   'error': f'{type(exc).__name__}', 'source': 'docs/acceptance/timer.json'}
     return out
 
 
@@ -620,9 +679,10 @@ def markdown(out):
         lines.append(f'| {name} | {v["successful"]}/{v["due"]} | {pct} | {v["consecutive_misses"]} |')
     for name, v in out['studies'].items():
         if 'recorded' in v:
-            lines += ['', f'{name}: {v["recorded"]}/{v["due"]} closed opportunities recorded; '
-                      f'{v["eligible_forecasts"]} eligible forecasts; {v["abstained"]} abstentions. '
-                      'Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.']
+            lines += ['', f'{name}: scheduled {v.get("scheduled", v["due"])}; recorded {v["recorded"]}; recorded on time '
+                      f'{v.get("recorded_on_time", "unavailable")}; abstained {v["abstained"]}; eligible '
+                      f'{v["eligible_forecasts"]}. Abstention rate uses recorded closed opportunities; scheduled research '
+                      'denominators are unchanged.']
     for name, v in {**out['studies'], **out['pilots']}.items():
         if v.get('recovered_before_close'):
             lines += ['', f'{name}: newer verified success; the current miss alert is cleared. Historical misses remain.']
@@ -634,6 +694,12 @@ def markdown(out):
                   '| Program | Successful / closed | Additional successes awaiting closure |', '|---|---:|---:|']
         for name, v in {**deployment['studies'], **deployment['pilots']}.items():
             lines.append(f'| {name} | {v["successful"]}/{v["due"]} | {v["pending_successful"]} |')
+    tc = out.get('timer_credential')
+    if tc:
+        lines += ['', f'Primary external timer credential: expiry {tc["expiry_state"]}'
+                  + (f' ({tc["expires_utc"]}, {tc["days_left"]} days)' if tc.get('expires_utc') else '')
+                  + f'; rotation check {tc["rotation_check"]}' + (f' ({tc["rotation_checked_utc"]})' if tc.get('rotation_checked_utc') else '')
+                  + f'. Status only, from {tc["source"]}; the credential is never read here.']
     lines += ['', '## Diagnostics', '', 'Training readiness, per-opportunity reasons and source confirmations, publication delays, '
               'pending/overdue scores, per-vintage collection, paired unique-entry sensitivity and options quality are in '
               '[the JSON report](market_study_health.json).', '', 'Warnings:']
