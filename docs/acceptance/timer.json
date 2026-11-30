@@ -17,12 +17,18 @@
   {
    "date": "2026-11-11",
    "change": "token expiry field added, unrecorded (repo 2.30.9)"
+  },
+  {
+   "date": "2026-11-30",
+   "change": "rotation check field added, unrecorded (repo 2.31.0)"
   }
  ],
  "job_title": "JBM recovery dispatcher",
  "token": {
   "expires_utc": null,
   "recorded": "not recorded - the operator reads the expiry of the fine-grained token used by this job in GitHub (Settings > Developer settings > Fine-grained tokens) and records it here as YYYY-MM-DDTHH:MM:SSZ",
-  "note": "created about 2026-10-05 to 2026-10-07 with an expiry of at most one year; the repository cannot read it. reports/health.md warns 30 days before a recorded expiry and says 'not recorded' until then."
+  "note": "created about 2026-10-05 to 2026-10-07 with an expiry of at most one year; the repository cannot read it. reports/health.md warns 30 days before a recorded expiry and says 'not recorded' until then.",
+  "rotation_checked_utc": null,
+  "rotation_note": "not recorded - the operator records when he last confirmed in GitHub that the token is current and scoped to this repository's Actions dispatch (YYYY-MM-DDTHH:MM:SSZ); the market-study and health reports show it, never the credential. Unrecorded is shown as unknown."
  }
 }

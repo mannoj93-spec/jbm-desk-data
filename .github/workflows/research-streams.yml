@@ -121,6 +121,10 @@ jobs:
           s=0
           python desk/stream_ops.py run --stage companion-score --required --semantic -- python desk/companion_job.py score || s=1
           python desk/stream_ops.py run --stage companion-report --required --semantic --artifact reports/companion_b1.json --artifact reports/companion_b1.md -- python desk/companion_job.py report || s=1
+          # Repo 2.31 (Nov 29 review C): the PS1 lifecycle reconciler, outside the frozen job. It appends one
+          # correction only when a job resume was lost to a later-recorded, earlier-effective job pause, then checks
+          # the durable state; it never resumes an operator pause or a terminated stream (ps1_lifecycle.py).
+          python desk/stream_ops.py run --stage ps1-lifecycle --optional -- python ps1_lifecycle.py --apply || true
           python desk/stream_ops.py run --stage ps1-report --required --semantic --artifact reports/paper_ps1.json --artifact reports/paper_ps1.md -- python desk/paper_ps1.py report || s=1
           python desk/stream_ops.py run --stage feasibility-report --optional --artifact reports/feasibility.json --artifact reports/feasibility.md -- python feasibility.py || true
           exit $s

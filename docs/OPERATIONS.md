@@ -669,3 +669,12 @@ deploy it, measured resource use, and the infrastructure decision it is waiting 
 `skillcheck.py` was retired in 2.30.10: it checked a four-file skill package layout that no longer exists, and
 the package carries its own `check_package.py`. Review weekly report candidates against the package before
 adopting any conclusion. No trading-performance claims are made by this release.
+
+## Nov 29 2026 review tools (2.31.0)
+
+- After the Dec 1 cutover: `python scripts/check_series_cutover.py` (exit 1 on missing-daily or failed; gaps are
+  reported, not failures).
+- PS1 lifecycle: `python ps1_lifecycle.py` (read-only check) / `--apply` (runs in Research streams before the report).
+- Calendar shadow: `python scripts/calendar_shadow.py --ahead-days 45` (read-only).
+- DIR1 shadow: `python scripts/dir1_shadow.py --end <ISO> --hours 24` (fixture mode, temporary folder).
+- Descriptive diagnostics: `python scripts/diagnostics_nov29.py`.
