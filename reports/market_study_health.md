@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-01T04:47:02.730Z. Integrity: ok.
+Generated 2026-12-01T04:58:18.070Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -13,7 +13,7 @@ Paused: False
 - range: 1 scores overdue by more than two hours
 - state: 4 consecutive closed opportunities missed
 - state: 1 scores overdue by more than two hours
-- paired: 16 consecutive closed opportunities missed
+- paired: 17 consecutive closed opportunities missed
 - paired: 5 scores overdue by more than two hours
 - stress: consecutive capture opportunities missed or unusable
 - liquidations: consecutive capture opportunities missed or unusable
@@ -44,7 +44,7 @@ Paused: False
 | turnover | 4/5 | 80.0% | 1 |
 | range | 4/6 | 66.7% | 2 |
 | state | 6/24 | 25.0% | 4 |
-| paired | 77/93 | 82.8% | 16 |
+| paired | 77/94 | 81.9% | 17 |
 | state_v2 | 20/24 | 83.3% | 4 |
 | stress | 39/47 | 83.0% | 8 |
 | liquidations | 80/96 | 83.3% | 4 |
@@ -58,7 +58,7 @@ range: scheduled 6; recorded 4; recorded on time 4; abstained 0; eligible 4. Abs
 
 state: scheduled 24; recorded 20; recorded on time 20; abstained 14; eligible 6. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-paired: scheduled 93; recorded 77; recorded on time 77; abstained 0; eligible 77. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+paired: scheduled 94; recorded 77; recorded on time 77; abstained 0; eligible 77. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 state_v2: scheduled 24; recorded 20; recorded on time 0; abstained 0; eligible 20. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
@@ -72,7 +72,7 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | turnover | 180/216 | 0 |
 | range | 177/217 | 0 |
 | state | 409/868 | 0 |
-| paired | 3439/3469 | 0 |
+| paired | 3439/3470 | 0 |
 | stress | 1721/1735 | 0 |
 | liquidations | 3434/3472 | 0 |
 | options | 345/867 | 0 |
