@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-01T23:02:11.082Z. Integrity: ok.
+Generated 2026-12-01T23:17:09.185Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -14,7 +14,7 @@ Paused: False
 - range: 5 scores overdue by more than two hours
 - state: 22 consecutive closed opportunities missed
 - state: 2 scores overdue by more than two hours
-- paired: 89 consecutive closed opportunities missed
+- paired: 90 consecutive closed opportunities missed
 - paired: 5 scores overdue by more than two hours
 - stress: consecutive capture opportunities missed or unusable
 - liquidations: consecutive capture opportunities missed or unusable
@@ -45,13 +45,13 @@ Paused: False
 | turnover | 0/6 | 0.0% | 6 |
 | range | 0/6 | 0.0% | 6 |
 | state | 1/23 | 4.3% | 22 |
-| paired | 4/93 | 4.3% | 89 |
+| paired | 3/93 | 3.2% | 90 |
 | state_v2 | 1/23 | 4.3% | 22 |
-| stress | 2/46 | 4.3% | 44 |
+| stress | 2/47 | 4.3% | 45 |
 | liquidations | 4/92 | 4.3% | 22 |
-| options capture | 0/22 | 0.0% | 22 |
-| options usability rr25_7d | 0/22 | 0.0% | 22 |
-| options usability rr25_30d | 0/22 | 0.0% | 22 |
+| options capture | 0/23 | 0.0% | 23 |
+| options usability rr25_7d | 0/23 | 0.0% | 23 |
+| options usability rr25_30d | 0/23 | 0.0% | 23 |
 
 turnover: scheduled 6; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
@@ -59,7 +59,7 @@ range: scheduled 6; recorded 0; recorded on time 0; abstained 0; eligible 0. Abs
 
 state: scheduled 23; recorded 1; recorded on time 1; abstained 0; eligible 1. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-paired: scheduled 93; recorded 4; recorded on time 4; abstained 0; eligible 4. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+paired: scheduled 93; recorded 3; recorded on time 3; abstained 0; eligible 3. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 state_v2: scheduled 23; recorded 1; recorded on time 0; abstained 0; eligible 1. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
@@ -73,10 +73,10 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | turnover | 180/221 | 0 |
 | range | 177/221 | 0 |
 | state | 409/886 | 0 |
-| paired | 3439/3542 | 0 |
-| stress | 1721/1771 | 0 |
+| paired | 3439/3543 | 0 |
+| stress | 1721/1772 | 0 |
 | liquidations | 3434/3544 | 0 |
-| options | 345/885 | 0 |
+| options | 345/886 | 0 |
 
 Primary external timer credential: expiry unknown; rotation check unknown. Status only, from docs/acceptance/timer.json; the credential is never read here.
 
@@ -89,8 +89,8 @@ Warnings:
 - range: last-24h operational coverage below 80% (not a research threshold)
 - state: last-24h operational coverage below 80% (not a research threshold)
 - paired: last-24h operational coverage below 80% (not a research threshold)
-- options rr25_7d: 0/22 closed opportunities usable (<80%; quality warning, not a collection outage)
-- options rr25_30d: 0/22 closed opportunities usable (<80%; quality warning, not a collection outage)
+- options rr25_7d: 0/23 closed opportunities usable (<80%; quality warning, not a collection outage)
+- options rr25_30d: 0/23 closed opportunities usable (<80%; quality warning, not a collection outage)
 - 3 retained source-quality incidents; affected score windows are listed without changing results
 - v1 published report stale: last successful refresh 2026-12-01T00:03:59.008Z
 - state_v2 published report stale: last successful refresh 2026-12-01T00:04:12.205Z
@@ -117,7 +117,7 @@ State depth (since_deployment): 864 forecasts, 454 abstentions; 3 unavailable de
 
 State depth (state_v2_last_24h): 1 forecasts, 0 abstentions; 0 unavailable depth ages. Median/max age in minutes: 29.516666666666666 / 29.516666666666666.
 
-Selected rr25_7d legs: 1 usable captures, 4 leg observations. Quote age median (ms): 5438.5; relative spread median: 0.10714285714285718. Repeated legs and horizons are dependent; missing sizes stay unavailable.
+Selected rr25_7d legs: 0 usable captures, 0 leg observations. Quote age median (ms): None; relative spread median: None. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
 Selected rr25_30d legs: 0 usable captures, 0 leg observations. Quote age median (ms): None; relative spread median: None. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
@@ -125,7 +125,7 @@ State v2 numerical replay: verified, 831 scores reproduced.
 
 State v2 evidence: 831/1680 scored observations for the frozen minimum interval threshold; 4/10 block equivalents. Scheduled review: 2027-04-25T00:00:00.000Z. Block equivalents are not independent samples. Frozen interval and review rules; no automatic promotion.
 
-Immediate selected books: 15 usable / 192 attempted / 192 selected in 24h; median/p90 source lag (ms): 506 / 738.
+Immediate selected books: 14 usable / 192 attempted / 192 selected in 24h; median/p90 source lag (ms): 458.5 / 683.
 Immediate collector diagnostic, separate from both prospective pilots. Missing and budget-skipped captures are explicit; later sizes never replace original quotes.
 
 ## Source quality
