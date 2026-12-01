@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-01T05:32:15.896Z. Integrity: ok.
+Generated 2026-12-01T05:46:53.863Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -9,11 +9,12 @@ Paused: False
 
 ## Alerts
 - No successful study preparation in 45 minutes
+- turnover: 2 consecutive closed opportunities missed
 - range: 2 consecutive closed opportunities missed
 - range: 1 scores overdue by more than two hours
 - state: 5 consecutive closed opportunities missed
 - state: 1 scores overdue by more than two hours
-- paired: 19 consecutive closed opportunities missed
+- paired: 20 consecutive closed opportunities missed
 - paired: 5 scores overdue by more than two hours
 - stress: consecutive capture opportunities missed or unusable
 - liquidations: consecutive capture opportunities missed or unusable
@@ -41,24 +42,24 @@ Paused: False
 
 | Program | Successful / due | Coverage | Consecutive misses |
 |---|---:|---:|---:|
-| turnover | 4/5 | 80.0% | 1 |
+| turnover | 4/6 | 66.7% | 2 |
 | range | 4/6 | 66.7% | 2 |
 | state | 5/24 | 20.8% | 5 |
-| paired | 74/93 | 79.6% | 19 |
+| paired | 73/93 | 78.5% | 20 |
 | state_v2 | 19/24 | 79.2% | 5 |
-| stress | 37/46 | 80.4% | 9 |
-| liquidations | 76/92 | 82.6% | 4 |
+| stress | 37/47 | 78.7% | 10 |
+| liquidations | 76/96 | 79.2% | 5 |
 | options capture | 18/23 | 78.3% | 5 |
 | options usability rr25_7d | 18/23 | 78.3% | 5 |
 | options usability rr25_30d | 0/23 | 0.0% | 23 |
 
-turnover: scheduled 5; recorded 4; recorded on time 4; abstained 0; eligible 4. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+turnover: scheduled 6; recorded 4; recorded on time 4; abstained 0; eligible 4. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 range: scheduled 6; recorded 4; recorded on time 4; abstained 0; eligible 4. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 state: scheduled 24; recorded 19; recorded on time 19; abstained 14; eligible 5. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-paired: scheduled 93; recorded 74; recorded on time 74; abstained 0; eligible 74. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+paired: scheduled 93; recorded 73; recorded on time 73; abstained 0; eligible 73. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 state_v2: scheduled 24; recorded 19; recorded on time 0; abstained 0; eligible 19. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
@@ -69,12 +70,12 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 
 | Program | Successful / closed | Additional successes awaiting closure |
 |---|---:|---:|
-| turnover | 180/216 | 0 |
+| turnover | 180/217 | 0 |
 | range | 177/217 | 0 |
 | state | 409/869 | 0 |
-| paired | 3439/3472 | 0 |
-| stress | 1721/1736 | 0 |
-| liquidations | 3434/3472 | 0 |
+| paired | 3439/3473 | 0 |
+| stress | 1721/1737 | 0 |
+| liquidations | 3434/3476 | 0 |
 | options | 345/868 | 0 |
 
 Primary external timer credential: expiry unknown; rotation check unknown. Status only, from docs/acceptance/timer.json; the credential is never read here.
@@ -84,6 +85,7 @@ Primary external timer credential: expiry unknown; rotation check unknown. Statu
 Training readiness, per-opportunity reasons and source confirmations, publication delays, pending/overdue scores, per-vintage collection, paired unique-entry sensitivity and options quality are in [the JSON report](market_study_health.json).
 
 Warnings:
+- turnover: last-24h operational coverage below 80% (not a research threshold)
 - range: last-24h operational coverage below 80% (not a research threshold)
 - state: 14/19 recorded closed opportunities abstained in 24h (>20%; operational warning only)
 - state: last-24h operational coverage below 80% (not a research threshold)
