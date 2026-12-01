@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-01T17:28:44.608Z. Integrity: ok.
+Generated 2026-12-01T17:48:41.820Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -9,12 +9,12 @@ Paused: False
 
 ## Alerts
 - No successful study preparation in 45 minutes
-- turnover: 4 consecutive closed opportunities missed
+- turnover: 5 consecutive closed opportunities missed
 - range: 5 consecutive closed opportunities missed
 - range: 3 scores overdue by more than two hours
-- state: 16 consecutive closed opportunities missed
+- state: 17 consecutive closed opportunities missed
 - state: 2 scores overdue by more than two hours
-- paired: 67 consecutive closed opportunities missed
+- paired: 68 consecutive closed opportunities missed
 - paired: 5 scores overdue by more than two hours
 - stress: consecutive capture opportunities missed or unusable
 - liquidations: consecutive capture opportunities missed or unusable
@@ -42,26 +42,26 @@ Paused: False
 
 | Program | Successful / due | Coverage | Consecutive misses |
 |---|---:|---:|---:|
-| turnover | 1/5 | 20.0% | 4 |
+| turnover | 1/6 | 16.7% | 5 |
 | range | 1/6 | 16.7% | 5 |
-| state | 2/23 | 8.7% | 16 |
-| paired | 27/94 | 28.7% | 67 |
-| state_v2 | 7/23 | 30.4% | 16 |
-| stress | 14/47 | 29.8% | 33 |
-| liquidations | 28/92 | 30.4% | 16 |
+| state | 2/24 | 8.3% | 17 |
+| paired | 25/93 | 26.9% | 68 |
+| state_v2 | 7/24 | 29.2% | 17 |
+| stress | 13/47 | 27.7% | 34 |
+| liquidations | 28/96 | 29.2% | 17 |
 | options capture | 6/23 | 26.1% | 17 |
 | options usability rr25_7d | 6/23 | 26.1% | 17 |
 | options usability rr25_30d | 0/23 | 0.0% | 23 |
 
-turnover: scheduled 5; recorded 1; recorded on time 1; abstained 0; eligible 1. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+turnover: scheduled 6; recorded 1; recorded on time 1; abstained 0; eligible 1. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 range: scheduled 6; recorded 1; recorded on time 1; abstained 0; eligible 1. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state: scheduled 23; recorded 7; recorded on time 7; abstained 5; eligible 2. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+state: scheduled 24; recorded 7; recorded on time 7; abstained 5; eligible 2. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-paired: scheduled 94; recorded 27; recorded on time 27; abstained 0; eligible 27. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+paired: scheduled 93; recorded 25; recorded on time 25; abstained 0; eligible 25. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state_v2: scheduled 23; recorded 7; recorded on time 0; abstained 0; eligible 7. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+state_v2: scheduled 24; recorded 7; recorded on time 0; abstained 0; eligible 7. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 ## Since recovery deployment
 
@@ -70,12 +70,12 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 
 | Program | Successful / closed | Additional successes awaiting closure |
 |---|---:|---:|
-| turnover | 180/219 | 0 |
+| turnover | 180/220 | 0 |
 | range | 177/220 | 0 |
-| state | 409/880 | 0 |
-| paired | 3439/3520 | 0 |
-| stress | 1721/1760 | 0 |
-| liquidations | 3434/3520 | 0 |
+| state | 409/881 | 0 |
+| paired | 3439/3521 | 0 |
+| stress | 1721/1761 | 0 |
+| liquidations | 3434/3524 | 0 |
 | options | 345/880 | 0 |
 
 Primary external timer credential: expiry unknown; rotation check unknown. Status only, from docs/acceptance/timer.json; the credential is never read here.
