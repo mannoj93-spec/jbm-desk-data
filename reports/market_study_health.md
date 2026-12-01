@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-01T21:17:49.013Z. Integrity: ok.
+Generated 2026-12-01T21:34:19.500Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -12,9 +12,9 @@ Paused: False
 - turnover: 5 consecutive closed opportunities missed
 - range: 6 consecutive closed opportunities missed
 - range: 4 scores overdue by more than two hours
-- state: 20 consecutive closed opportunities missed
+- state: 21 consecutive closed opportunities missed
 - state: 2 scores overdue by more than two hours
-- paired: 82 consecutive closed opportunities missed
+- paired: 83 consecutive closed opportunities missed
 - paired: 5 scores overdue by more than two hours
 - stress: consecutive capture opportunities missed or unusable
 - liquidations: consecutive capture opportunities missed or unusable
@@ -44,10 +44,10 @@ Paused: False
 |---|---:|---:|---:|
 | turnover | 0/5 | 0.0% | 5 |
 | range | 0/6 | 0.0% | 6 |
-| state | 1/23 | 4.3% | 20 |
-| paired | 11/93 | 11.8% | 82 |
-| state_v2 | 3/23 | 13.0% | 20 |
-| stress | 6/47 | 12.8% | 41 |
+| state | 1/24 | 4.2% | 21 |
+| paired | 10/93 | 10.8% | 83 |
+| state_v2 | 3/24 | 12.5% | 21 |
+| stress | 5/46 | 10.9% | 41 |
 | liquidations | 12/92 | 13.0% | 20 |
 | options capture | 2/23 | 8.7% | 21 |
 | options usability rr25_7d | 2/23 | 8.7% | 21 |
@@ -57,11 +57,11 @@ turnover: scheduled 5; recorded 0; recorded on time 0; abstained 0; eligible 0. 
 
 range: scheduled 6; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state: scheduled 23; recorded 3; recorded on time 3; abstained 2; eligible 1. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+state: scheduled 24; recorded 3; recorded on time 3; abstained 2; eligible 1. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-paired: scheduled 93; recorded 11; recorded on time 11; abstained 0; eligible 11. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+paired: scheduled 93; recorded 10; recorded on time 10; abstained 0; eligible 10. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state_v2: scheduled 23; recorded 3; recorded on time 0; abstained 0; eligible 3. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+state_v2: scheduled 24; recorded 3; recorded on time 0; abstained 0; eligible 3. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 ## Since recovery deployment
 
@@ -72,8 +72,8 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 |---|---:|---:|
 | turnover | 180/220 | 0 |
 | range | 177/221 | 0 |
-| state | 409/884 | 0 |
-| paired | 3439/3535 | 0 |
+| state | 409/885 | 0 |
+| paired | 3439/3536 | 0 |
 | stress | 1721/1768 | 0 |
 | liquidations | 3434/3536 | 0 |
 | options | 345/884 | 0 |
