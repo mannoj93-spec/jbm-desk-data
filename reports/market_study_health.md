@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-01T02:47:07.454Z. Integrity: ok.
+Generated 2026-12-01T03:04:11.075Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -11,8 +11,8 @@ Paused: False
 - No successful study preparation in 45 minutes
 - range: 1 scores overdue by more than two hours
 - state: 2 consecutive closed opportunities missed
-- paired: 8 consecutive closed opportunities missed
-- paired: 2 scores overdue by more than two hours
+- paired: 9 consecutive closed opportunities missed
+- paired: 4 scores overdue by more than two hours
 - stress: consecutive capture opportunities missed or unusable
 - liquidations: consecutive capture opportunities missed or unusable
 - options: consecutive capture opportunities missed or unusable
@@ -41,24 +41,24 @@ Paused: False
 |---|---:|---:|---:|
 | turnover | 5/6 | 83.3% | 1 |
 | range | 4/6 | 66.7% | 1 |
-| state | 6/24 | 25.0% | 2 |
-| paired | 85/93 | 91.4% | 8 |
-| state_v2 | 22/24 | 91.7% | 2 |
-| stress | 43/47 | 91.5% | 4 |
-| liquidations | 88/96 | 91.7% | 2 |
-| options capture | 21/23 | 91.3% | 2 |
-| options usability rr25_7d | 21/23 | 91.3% | 2 |
-| options usability rr25_30d | 0/23 | 0.0% | 23 |
+| state | 6/23 | 26.1% | 2 |
+| paired | 84/93 | 90.3% | 9 |
+| state_v2 | 21/23 | 91.3% | 2 |
+| stress | 42/46 | 91.3% | 4 |
+| liquidations | 84/92 | 91.3% | 2 |
+| options capture | 20/22 | 90.9% | 2 |
+| options usability rr25_7d | 20/22 | 90.9% | 2 |
+| options usability rr25_30d | 0/22 | 0.0% | 22 |
 
 turnover: scheduled 6; recorded 5; recorded on time 5; abstained 0; eligible 5. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 range: scheduled 6; recorded 5; recorded on time 4; abstained 0; eligible 4. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state: scheduled 24; recorded 22; recorded on time 22; abstained 16; eligible 6. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+state: scheduled 23; recorded 21; recorded on time 21; abstained 15; eligible 6. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-paired: scheduled 93; recorded 85; recorded on time 85; abstained 0; eligible 85. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+paired: scheduled 93; recorded 84; recorded on time 84; abstained 0; eligible 84. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state_v2: scheduled 24; recorded 22; recorded on time 0; abstained 0; eligible 22. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+state_v2: scheduled 23; recorded 21; recorded on time 0; abstained 0; eligible 21. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 ## Since recovery deployment
 
@@ -70,7 +70,7 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | turnover | 180/216 | 0 |
 | range | 177/216 | 0 |
 | state | 409/866 | 0 |
-| paired | 3439/3461 | 0 |
+| paired | 3439/3462 | 0 |
 | stress | 1721/1731 | 0 |
 | liquidations | 3434/3464 | 0 |
 | options | 345/865 | 0 |
@@ -83,9 +83,9 @@ Training readiness, per-opportunity reasons and source confirmations, publicatio
 
 Warnings:
 - range: last-24h operational coverage below 80% (not a research threshold)
-- state: 16/22 recorded closed opportunities abstained in 24h (>20%; operational warning only)
+- state: 15/21 recorded closed opportunities abstained in 24h (>20%; operational warning only)
 - state: last-24h operational coverage below 80% (not a research threshold)
-- options rr25_30d: 0/23 closed opportunities usable (<80%; quality warning, not a collection outage)
+- options rr25_30d: 0/22 closed opportunities usable (<80%; quality warning, not a collection outage)
 - 3 retained source-quality incidents; affected score windows are listed without changing results
 - v1 published report stale: last successful refresh 2026-12-01T00:03:59.008Z
 - state_v2 published report stale: last successful refresh 2026-12-01T00:04:12.205Z
@@ -95,8 +95,8 @@ Warnings:
 Paired study: 3474 scored forecasts; 3020 unique entries; 771 windows in the largest disjoint subset. These are not independent-sample counts.
 Sensitivity only: average within each shared entry, then across entries. Overlapping windows remain dependent; no new primary, interval or support claim. Equal minute entry clocks cannot establish a subminute execution or latency advantage.
 
-State depth (last_24h): 22 forecasts, 16 abstentions; 0 unavailable depth ages. Median/max age in minutes: 30.433333333333334 / 30.7.
-- 16: flow_per_depth: stale-depth: measured 30 min before T (limit 30)
+State depth (last_24h): 21 forecasts, 15 abstentions; 0 unavailable depth ages. Median/max age in minutes: 30.416666666666668 / 30.7.
+- 15: flow_per_depth: stale-depth: measured 30 min before T (limit 30)
 
 State depth (since_deployment): 864 forecasts, 454 abstentions; 3 unavailable depth ages. Median/max age in minutes: 30.3 / 45.85.
 - 21: flow_per_depth: stale-depth: measured 31 min before T (limit 30)
@@ -111,7 +111,7 @@ State depth (since_deployment): 864 forecasts, 454 abstentions; 3 unavailable de
 - 1: flow_per_depth: stale-depth: measured 32 min before T (limit 30)
 - 1: flow_per_depth: stale-depth: measured 33 min before T (limit 30)
 
-State depth (state_v2_last_24h): 22 forecasts, 0 abstentions; 0 unavailable depth ages. Median/max age in minutes: 15.541666666666668 / 29.75.
+State depth (state_v2_last_24h): 21 forecasts, 0 abstentions; 0 unavailable depth ages. Median/max age in minutes: 15.55 / 29.75.
 
 Selected rr25_7d legs: 21 usable captures, 84 leg observations. Quote age median (ms): 4917.0; relative spread median: 0.06666666666666661. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
