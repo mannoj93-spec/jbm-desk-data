@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-02T06:32:02.841Z. Integrity: ok.
+Generated 2026-12-02T06:49:04.029Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -47,8 +47,8 @@ Paused: False
 | state | 0/24 | 0.0% | 24 |
 | paired | 0/93 | 0.0% | 93 |
 | state_v2 | 0/24 | 0.0% | 24 |
-| stress | 0/46 | 0.0% | 46 |
-| liquidations | 0/92 | 0.0% | 23 |
+| stress | 0/47 | 0.0% | 47 |
+| liquidations | 0/96 | 0.0% | 24 |
 | options capture | 0/23 | 0.0% | 23 |
 | options usability rr25_7d | 0/23 | 0.0% | 23 |
 | options usability rr25_30d | 0/23 | 0.0% | 23 |
@@ -73,9 +73,9 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | turnover | 180/223 | 0 |
 | range | 177/223 | 0 |
 | state | 409/894 | 0 |
-| paired | 3439/3572 | 0 |
-| stress | 1721/1786 | 0 |
-| liquidations | 3434/3572 | 0 |
+| paired | 3439/3573 | 0 |
+| stress | 1721/1787 | 0 |
+| liquidations | 3434/3576 | 0 |
 | options | 345/893 | 0 |
 
 Primary external timer credential: expiry unknown; rotation check unknown. Status only, from docs/acceptance/timer.json; the credential is never read here.
