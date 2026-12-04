@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-04T20:17:06.183Z. Integrity: ok.
+Generated 2026-12-04T20:23:20.251Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -14,7 +14,7 @@ Paused: False
 - range: 5 scores overdue by more than two hours
 - state: 23 consecutive closed opportunities missed
 - state: 2 scores overdue by more than two hours
-- paired: 93 consecutive closed opportunities missed
+- paired: 94 consecutive closed opportunities missed
 - paired: 5 scores overdue by more than two hours
 - stress: consecutive capture opportunities missed or unusable
 - liquidations: consecutive capture opportunities missed or unusable
@@ -45,7 +45,7 @@ Paused: False
 | turnover | 0/5 | 0.0% | 5 |
 | range | 0/5 | 0.0% | 5 |
 | state | 0/23 | 0.0% | 23 |
-| paired | 0/93 | 0.0% | 93 |
+| paired | 0/94 | 0.0% | 94 |
 | state_v2 | 0/23 | 0.0% | 23 |
 | stress | 0/47 | 0.0% | 47 |
 | liquidations | 0/92 | 0.0% | 23 |
@@ -59,7 +59,7 @@ range: scheduled 5; recorded 0; recorded on time 0; abstained 0; eligible 0. Abs
 
 state: scheduled 23; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-paired: scheduled 93; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+paired: scheduled 94; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 state_v2: scheduled 23; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
@@ -73,7 +73,7 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | turnover | 180/238 | 0 |
 | range | 177/238 | 0 |
 | state | 409/955 | 0 |
-| paired | 3439/3819 | 0 |
+| paired | 3439/3820 | 0 |
 | stress | 1721/1910 | 0 |
 | liquidations | 3434/3820 | 0 |
 | options | 345/955 | 0 |
@@ -125,7 +125,7 @@ State v2 numerical replay: verified, 831 scores reproduced.
 
 State v2 evidence: 831/1680 scored observations for the frozen minimum interval threshold; 4/10 block equivalents. Scheduled review: 2027-04-25T00:00:00.000Z. Block equivalents are not independent samples. Frozen interval and review rules; no automatic promotion.
 
-Immediate selected books: 17 usable / 184 attempted / 184 selected in 24h; median/p90 source lag (ms): 599 / 741.
+Immediate selected books: 17 usable / 192 attempted / 192 selected in 24h; median/p90 source lag (ms): 599 / 741.
 Immediate collector diagnostic, separate from both prospective pilots. Missing and budget-skipped captures are explicit; later sizes never replace original quotes.
 
 ## Source quality
