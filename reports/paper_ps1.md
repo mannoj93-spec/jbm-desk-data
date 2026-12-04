@@ -1,6 +1,6 @@
 # Paper sizing experiment PS1
 
-Generated 2026-12-04T14:05:45.078Z by ps1-job-3.2.0 (PS1 v3, protocol sha256 d0e8c837be9c); source cutoff 2026-12-04T12:26:05.596Z.
+Generated 2026-12-04T16:27:55.531Z by ps1-job-3.2.0 (PS1 v3, protocol sha256 d0e8c837be9c); source cutoff 2026-12-04T16:27:48.628Z.
 
 > PAPER SIZING EXPERIMENT - simulated fills on captured quotes. Tests position sizing only; it does not test direction, does not execute, and authorizes no entry.
 
@@ -8,32 +8,32 @@ Generated 2026-12-04T14:05:45.078Z by ps1-job-3.2.0 (PS1 v3, protocol sha256 d0e
 
 Retired before launch, zero observations: `desk/research/ps1/protocol_v2_retired.json` (be015545540d), `desk/research/ps1/protocol_v1_retired.json` (00acb5bcf3e8)
 
-Ledger rows: 1908 physical; 1908 verified, 0 quarantined, 0 excluded, 0 in progress.
+Ledger rows: 1914 physical; 1914 verified, 0 quarantined, 0 excluded, 0 in progress.
 
-Launched at decision 2026-10-03T00:00:00Z; 62.59 days; 376 scheduled decisions; coverage 84.6%; execution delay after the 4H close: median 22.4 min, max 60.6 min.
+Launched at decision 2026-10-03T00:00:00Z; 62.69 days; 377 scheduled decisions; coverage 84.6%; execution delay after the 4H close: median 22.5 min, max 60.6 min.
 
-Time accounting: elapsed hours between fills; 8760 h/yr; drift and variance rates per hour (protocol v3); no interpolation; the interval opened by the latest trade is pending. 317 closed intervals over 1500.1 h; extended intervals 16.
+Time accounting: elapsed hours between fills; 8760 h/yr; drift and variance rates per hour (protocol v3); no interpolation; the interval opened by the latest trade is pending. 318 closed intervals over 1504.1 h; extended intervals 16.
 
-Outcomes: executed 318; missed: no run 6; missed: stale: processed after close + max_delay 8; no-rebalance: forecast unavailable 44
+Outcomes: executed 319; missed: no run 6; missed: stale: processed after close + max_delay 8; no-rebalance: forecast unavailable 44
 
-Execution states: completed 318
+Execution states: completed 319
 
 | scenario | arm | closed intervals | hours | net return | log return (ann.) | vol (ann.) | log-return Sharpe (ann.) | exposure | turnover (ann., closed) | costs closed / incl. open trade | max DD | worst (log) | ES5% (log) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| ordinary | FIXED | 317 | 1500 | -14.25% | -89.7% | 17.2% | -5.20 | 0.33 | 2.7 | 47.66 / 47.66 | -15.85% | -2.23% | -1.16% |
-| ordinary | VOL | 317 | 1500 | -14.88% | -94.1% | 16.9% | -5.56 | 0.37 | 6.9 | 122.18 / 122.18 | -16.23% | -2.08% | -1.13% |
-| ordinary | B2 | 317 | 1500 | -16.60% | -106.0% | 15.9% | -6.66 | 0.46 | 97.4 | 1760.34 / 1760.34 | -18.37% | -2.24% | -1.17% |
-| stressed | FIXED | 317 | 1500 | -14.28% | -90.0% | 17.2% | -5.22 | 0.33 | 2.7 | 86.66 / 86.66 | -15.86% | -2.23% | -1.16% |
-| stressed | VOL | 317 | 1500 | -14.97% | -94.7% | 16.9% | -5.59 | 0.37 | 6.9 | 222.01 / 222.01 | -16.29% | -2.08% | -1.14% |
-| stressed | B2 | 317 | 1500 | -17.81% | -114.5% | 15.9% | -7.20 | 0.46 | 97.5 | 3143.80 / 3143.80 | -19.46% | -2.25% | -1.18% |
+| ordinary | FIXED | 318 | 1504 | -14.71% | -92.7% | 17.3% | -5.37 | 0.33 | 2.7 | 47.66 / 47.66 | -15.85% | -2.23% | -1.16% |
+| ordinary | VOL | 318 | 1504 | -15.14% | -95.6% | 16.9% | -5.65 | 0.37 | 6.9 | 122.18 / 122.18 | -16.23% | -2.08% | -1.13% |
+| ordinary | B2 | 318 | 1504 | -16.74% | -106.7% | 15.9% | -6.72 | 0.46 | 97.1 | 1760.34 / 1760.34 | -18.37% | -2.24% | -1.17% |
+| stressed | FIXED | 318 | 1504 | -14.75% | -92.9% | 17.3% | -5.38 | 0.33 | 2.7 | 86.66 / 86.66 | -15.86% | -2.23% | -1.16% |
+| stressed | VOL | 318 | 1504 | -15.23% | -96.2% | 16.9% | -5.69 | 0.37 | 6.9 | 222.01 / 222.01 | -16.29% | -2.08% | -1.14% |
+| stressed | B2 | 318 | 1504 | -17.95% | -115.2% | 15.9% | -7.25 | 0.46 | 97.3 | 3143.80 / 3143.80 | -19.46% | -2.25% | -1.18% |
 
 | scenario | paired intervals | resampling blocks | Sharpe B2−VOL | 90% interval | ann. log return B2−VOL | mean log diff | standardized | B2−FIXED |
 |---|---|---|---|---|---|---|---|---|
-| ordinary | 317 | 7 | -1.103 | unavailable: 7 complete block(s) of 42 intervals; PS1 needs 10 | -11.93% | -0.00006 | -0.048 | -0.00009 |
-| stressed | 317 | 7 | -1.608 | unavailable: 7 complete block(s) of 42 intervals; PS1 needs 10 | -19.87% | -0.00011 | -0.080 | -0.00013 |
+| ordinary | 318 | 7 | -1.062 | unavailable: 7 complete block(s) of 42 intervals; PS1 needs 10 | -11.11% | -0.00006 | -0.045 | -0.00008 |
+| stressed | 318 | 7 | -1.567 | unavailable: 7 complete block(s) of 42 intervals; PS1 needs 10 | -19.03% | -0.00010 | -0.077 | -0.00012 |
 
 Dependence: adjacent, non-overlapping intervals that are serially dependent (volatility clusters); 42-interval blocks are the bootstrap's resampling unit, not a measured effective sample size. Uncertainty: moving-block bootstrap of paired intervals (B2 and VOL (log return, dt_h) pairs resampled together), blocks of 42 intervals, 5,000 resamples, seed 20261003; 90% percentile interval of the duration-weighted Sharpe difference. Baseline: VOL (primary), FIXED (control).
-Open interval since 2026-12-04T12:00:00Z: pending - not marked until the next executed rebalance.
-Checkpoints: C1 after 180 days with ≥10 blocks (recorded: False); C2 after 365 days with ≥20 blocks (recorded: False). Owner: operator (paper_ps1.py checkpoint C1|C2 "<note>"); the job never records one. Progress: 62.6 days, 7 complete block(s).
+Open interval since 2026-12-04T16:00:00Z: pending - not marked until the next executed rebalance.
+Checkpoints: C1 after 180 days with ≥10 blocks (recorded: False); C2 after 365 days with ≥20 blocks (recorded: False). Owner: operator (paper_ps1.py checkpoint C1|C2 "<note>"); the job never records one. Progress: 62.7 days, 7 complete block(s).
 
 Simulated fills on captured quotes; not executions. Sizing only - no direction is tested. No status here is a trading edge or an entry endorsement.
