@@ -1,19 +1,19 @@
 # Research feasibility
 
-Generated 2026-12-05T08:26:43Z by feasibility-1.3.0; source cutoff 2026-12-04T21:10Z. Read-only: it restates what the lab and the streams recorded and changes no definition. A zero the collection could not observe is marked **not observable**.
+Generated 2026-12-05T08:37:21Z by feasibility-1.3.0; source cutoff 2026-12-05T08:21Z. Read-only: it restates what the lab and the streams recorded and changes no definition. A zero the collection could not observe is marked **not observable**.
 
 ## Lab designs
 
 | design | status | capability | calendar days | observable days | raw / episodes (prospective) | test retained / need | limiting factor | time to checkpoint 1 |
 |---|---|---|---|---|---|---|---|---|
-| A1-flow-absorption | under prospective evaluation | observable | 70.15 | 69.12 | 193 / 140 | 11 / 100 | time (accumulation) | ~559 d (90%: 338–997 d) |
+| A1-flow-absorption | under prospective evaluation | observable | 70.62 | 69.62 | 195 / 141 | 11 / 100 | time (accumulation) | ~563 d (90%: 340–1004 d) |
 | B1-underwater-adds | exploratory | observable | 46.56 | 45.0 | 0 / 0 | 0 / 100 | absent events; parked | no ETA |
-| C1-liquidation-cluster | under prospective evaluation | observable | 70.15 | 69.17 | 28 / 21 | 15 / 100 | time (accumulation) | ~392 d (90%: 255–636 d) |
+| C1-liquidation-cluster | under prospective evaluation | observable | 70.62 | 69.62 | 28 / 21 | 15 / 100 | time (accumulation) | ~395 d (90%: 256–640 d) |
 | D1-active-twap | exploratory | observable | 46.56 | 46.54 | 0 / 0 | 0 / 100 | absent events; parked | no ETA |
 | E1-liquidity-recovery | exploratory | not observable | 46.56 | unavailable | 0 / 0 | 0 / 100 | infrastructure capability; parked | no ETA |
-| F1-options-perp-disagreement | under prospective evaluation | observable | 70.15 | 69.17 | 20 / 3 | 2 / 100 | time (accumulation) | no ETA |
-| G1-alt-stress-propagation | under prospective evaluation | observable | 70.15 | 69.12 | 21 / 21 | 21 / 100 | time (accumulation) | ~260 d (90%: 181–388 d) |
-| H1-deleveraging-stress | exploratory | observable | 70.15 | 70.12 | 297 / 197 | 0 / 100 | absent events | no ETA |
+| F1-options-perp-disagreement | under prospective evaluation | observable | 70.62 | 69.62 | 20 / 3 | 2 / 100 | time (accumulation) | no ETA |
+| G1-alt-stress-propagation | under prospective evaluation | observable | 70.62 | 69.62 | 21 / 21 | 21 / 100 | time (accumulation) | ~262 d (90%: 182–391 d) |
+| H1-deleveraging-stress | exploratory | observable | 70.62 | 70.62 | 297 / 197 | 0 / 100 | absent events | no ETA |
 
 Observable days = hours with a selected hourly control (the lab's coverage count) ÷ 24; calendar days are shown for reference only and never divide a count.
 
@@ -22,9 +22,9 @@ Observable days = hours with a selected hourly control (the lab's coverage count
 - Data: available
 - Zeros: events occur; evidence accumulates with time
 - Test (evaluation phase, primary 60 min): firings 16, episodes 11, scorable 11, retained 11, blocks 10
-- Rates per observable day: test episodes 0.159, retained 0.159
+- Rates per observable day: test episodes 0.158, retained 0.158
 - Exclusions (named in the design): middle response group; windows with missing bars; first 7 days (threshold history)
-- Recorded counters: {"events": 193, "late_inputs": 439, "skipped_history": 144, "skipped_missing": 0, "spot_not_yet_available": 20885, "steps": 21029}
+- Recorded counters: {"events": 195, "late_inputs": 439, "skipped_history": 144, "skipped_missing": 0, "spot_not_yet_available": 21020, "steps": 21164}
 
 ### B1-underwater-adds (ev-125c86066f05)
 
@@ -42,9 +42,9 @@ Observable days = hours with a selected hourly control (the lab's coverage count
 - Data: available
 - Zeros: events occur; evidence accumulates with time
 - Test (evaluation phase, primary 240 min): firings 28, episodes 20, scorable 20, retained 15, blocks 10
-- Rates per observable day: test episodes 0.289, retained 0.217
+- Rates per observable day: test episodes 0.287, retained 0.215
 - Exclusions (named in the design): sampled accounts only; never market inventory; snapshots without a same-run mark
-- Recorded counters: {"snapshots": 7630, "with_mark": 7628}
+- Recorded counters: {"snapshots": 7676, "with_mark": 7674}
 
 ### D1-active-twap (ev-2b023a90293f)
 
@@ -77,17 +77,17 @@ Observable days = hours with a selected hourly control (the lab's coverage count
 - Test (evaluation phase, primary 480 min): firings 9, episodes 2, scorable 2, retained 2, blocks 2
 - Rates per observable day: test episodes 0.029, retained 0.029
 - Exclusions (named in the design): records before 7 days of z history; panel quotes failing quality checks; events whose rr25_7d quotes are not qualified (regrouped *_ineligible; unknown quality stays unknown)
-- Recorded counters: {"quote_policy": "qualified", "records": 7656, "with_z": 7065}
-- Checkpoint 1: no ETA: 2 retained test observation(s) in 69.2 observable days; an ETA needs >= 5
+- Recorded counters: {"quote_policy": "qualified", "records": 7702, "with_z": 7085}
+- Checkpoint 1: no ETA: 2 retained test observation(s) in 69.6 observable days; an ETA needs >= 5
 
 ### G1-alt-stress-propagation (ev-5cbc55c34b6d)
 
 - Data: available
 - Zeros: events occur; evidence accumulates with time
 - Test (evaluation phase, primary 60 min): firings 21, episodes 21, scorable 21, retained 21, blocks 18
-- Rates per observable day: test episodes 0.304, retained 0.304
+- Rates per observable day: test episodes 0.302, retained 0.302
 - Exclusions (named in the design): same-minute co-movement is not leadership; windows with missing bars in any of the three assets
-- Recorded counters: {"late_inputs": 583, "skipped_missing": 0, "steps": 21029}
+- Recorded counters: {"late_inputs": 583, "skipped_missing": 0, "steps": 21164}
 
 ### H1-deleveraging-stress (ev-02fcecefd1bf)
 
@@ -96,8 +96,8 @@ Observable days = hours with a selected hourly control (the lab's coverage count
 - Test (evaluation phase, primary 30 min): firings 0, episodes 0, scorable 0, retained 0, blocks 0
 - Rates per observable day: test episodes 0.0, retained 0.0
 - Exclusions (named in the design): buckets before 7 days of collected liquidation history; other venues' deleveraging data (unavailable)
-- Recorded counters: {"buckets": 6449, "liquidation_orders": 203975, "stress_rows": 0, "unavailable_sources": ["bybit (HTTP 403 here)", "deribit liquidation flag (1h public delay)", "binance insurance fund"]}
-- Checkpoint 1: no ETA: 0 retained test observation(s) in 70.1 observable days; an ETA needs >= 5
+- Recorded counters: {"buckets": 6466, "liquidation_orders": 204764, "stress_rows": 0, "unavailable_sources": ["bybit (HTTP 403 here)", "deribit liquidation flag (1h public delay)", "binance insurance fund"]}
+- Checkpoint 1: no ETA: 0 retained test observation(s) in 70.6 observable days; an ETA needs >= 5
 
 ## Desk streams
 
