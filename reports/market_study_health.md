@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-05T17:18:39.380Z. Integrity: ok.
+Generated 2026-12-05T17:35:16.189Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -9,12 +9,12 @@ Paused: False
 
 ## Alerts
 - No successful study preparation in 45 minutes
-- turnover: 5 consecutive closed opportunities missed
+- turnover: 6 consecutive closed opportunities missed
 - range: 6 consecutive closed opportunities missed
 - range: 5 scores overdue by more than two hours
-- state: 23 consecutive closed opportunities missed
+- state: 24 consecutive closed opportunities missed
 - state: 2 scores overdue by more than two hours
-- paired: 93 consecutive closed opportunities missed
+- paired: 94 consecutive closed opportunities missed
 - paired: 5 scores overdue by more than two hours
 - stress: consecutive capture opportunities missed or unusable
 - liquidations: consecutive capture opportunities missed or unusable
@@ -42,26 +42,26 @@ Paused: False
 
 | Program | Successful / due | Coverage | Consecutive misses |
 |---|---:|---:|---:|
-| turnover | 0/5 | 0.0% | 5 |
+| turnover | 0/6 | 0.0% | 6 |
 | range | 0/6 | 0.0% | 6 |
-| state | 0/23 | 0.0% | 23 |
-| paired | 0/93 | 0.0% | 93 |
-| state_v2 | 0/23 | 0.0% | 23 |
+| state | 0/24 | 0.0% | 24 |
+| paired | 0/94 | 0.0% | 94 |
+| state_v2 | 0/24 | 0.0% | 24 |
 | stress | 0/47 | 0.0% | 47 |
-| liquidations | 0/92 | 0.0% | 23 |
+| liquidations | 0/96 | 0.0% | 24 |
 | options capture | 0/23 | 0.0% | 23 |
 | options usability rr25_7d | 0/23 | 0.0% | 23 |
 | options usability rr25_30d | 0/23 | 0.0% | 23 |
 
-turnover: scheduled 5; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+turnover: scheduled 6; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 range: scheduled 6; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state: scheduled 23; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+state: scheduled 24; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-paired: scheduled 93; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+paired: scheduled 94; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state_v2: scheduled 23; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+state_v2: scheduled 24; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 ## Since recovery deployment
 
@@ -70,12 +70,12 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 
 | Program | Successful / closed | Additional successes awaiting closure |
 |---|---:|---:|
-| turnover | 180/243 | 0 |
+| turnover | 180/244 | 0 |
 | range | 177/244 | 0 |
-| state | 409/976 | 0 |
-| paired | 3439/3903 | 0 |
-| stress | 1721/1952 | 0 |
-| liquidations | 3434/3904 | 0 |
+| state | 409/977 | 0 |
+| paired | 3439/3905 | 0 |
+| stress | 1721/1953 | 0 |
+| liquidations | 3434/3908 | 0 |
 | options | 345/976 | 0 |
 
 Primary external timer credential: expiry unknown; rotation check unknown. Status only, from docs/acceptance/timer.json; the credential is never read here.
