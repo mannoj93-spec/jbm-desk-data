@@ -1,6 +1,6 @@
 {
  "availability": {
-  "generated_utc": "2026-12-06T16:19:08.771Z",
+  "generated_utc": "2026-12-06T17:00:27.230Z",
   "horizons": {
    "24h": {
     "recorded_state": "valid-current",
@@ -416,7 +416,6 @@
   },
   "ps1_launched": true,
   "range": {
-   "2026-12-03T12:00:00Z": "published",
    "2026-12-03T16:00:00Z": "published",
    "2026-12-03T20:00:00Z": "published",
    "2026-12-04T00:00:00Z": "published",
@@ -434,12 +433,13 @@
    "2026-12-06T00:00:00Z": "published",
    "2026-12-06T04:00:00Z": "published",
    "2026-12-06T08:00:00Z": "published",
-   "2026-12-06T12:00:00Z": "published"
+   "2026-12-06T12:00:00Z": "published",
+   "2026-12-06T16:00:00Z": "published"
   },
   "rule": "recorded state only; later runs, backfills and recovered bars never complete an earlier decision"
  },
  "freshness_rule": "this report is written by the collector run; older than 90 min means no collector run has persisted a newer report - the scheduler may have been silent, the run may not have executed (no runner), may have failed, or may have failed to persist; its contents are not current",
- "generated_utc": "2026-12-06T16:58:52Z",
+ "generated_utc": "2026-12-06T17:15:48Z",
  "integrity": {
   "malformed_lines": {},
   "rule": "lines this evaluation skipped as unparseable or non-object, by file; such a line is malformed, not absent, and the figures above exclude it"
@@ -451,7 +451,7 @@
   "external_timer": {
    "absent": [],
    "delayed": [],
-   "last_arrival_utc": "2026-12-06T16:57:02Z",
+   "last_arrival_utc": "2026-12-06T17:12:03Z",
    "on_time": 96,
    "on_time_max_lag_s": 4,
    "opportunities": 96,
@@ -463,21 +463,21 @@
   "problems_detected_by": [],
   "recovery_checks": {
    "service-watch": {
-    "age_min": 1.7,
+    "age_min": 3.6,
     "last_check": "passed",
-    "last_completed_utc": "2026-12-06T16:57:10Z",
+    "last_completed_utc": "2026-12-06T17:12:12Z",
     "last_executed": true,
-    "run_id": 47676117712,
+    "run_id": 47677656474,
     "run_result": "failure",
     "stale_after_min": 45,
     "state": "fresh"
    },
    "study-watch": {
-    "age_min": 0.0,
+    "age_min": 1.9,
     "last_check": "check failed",
-    "last_completed_utc": "2026-12-06T16:58:52Z",
+    "last_completed_utc": "2026-12-06T17:13:53Z",
     "last_executed": true,
-    "run_id": 47676117712,
+    "run_id": 47677656474,
     "run_result": "failure",
     "stale_after_min": 45,
     "state": "fresh"
@@ -488,11 +488,11 @@
   "state": "stale",
   "workflows": {
    "collect.yml": {
-    "last_completed_utc": "2026-12-06T08:06:36Z",
+    "last_completed_utc": "2026-12-06T16:59:12Z",
     "last_result": "success",
-    "last_run_id": 47625668801,
+    "last_run_id": 47675970147,
     "last_scheduled_start_utc": "2026-12-06T16:55:30Z",
-    "last_success_utc": "2026-12-06T08:00:57Z"
+    "last_success_utc": "2026-12-06T16:55:30Z"
    },
    "dashboard.yml": {
     "last_completed_utc": "2026-12-06T13:22:46Z",
@@ -538,10 +538,10 @@
      "schedule",
      "workflow_dispatch"
     ],
-    "last_completed_utc": "2026-12-06T16:58:55Z",
+    "last_completed_utc": "2026-12-06T17:13:55Z",
     "last_result": "failure",
-    "last_run_id": 47676117712,
-    "last_scheduled_start_utc": "2026-12-06T16:57:02Z",
+    "last_run_id": 47677656474,
+    "last_scheduled_start_utc": "2026-12-06T17:12:03Z",
     "last_success_utc": null,
     "native": {
      "last_completed_utc": "2026-12-06T12:41:04Z",
@@ -582,7 +582,7 @@
  },
  "ps1_coverage": {
   "not_covered": [],
-  "report_age_min": 32.9,
+  "report_age_min": 49.8,
   "report_coverage": 0.8509,
   "report_generated_utc": "2026-12-06T16:25:57.475Z",
   "report_scheduled_decisions": 389,
@@ -592,13 +592,13 @@
  "schema": "health-1",
  "scoring_backlog": {},
  "source": {
-  "age_min": 2.1,
+  "age_min": 19.0,
   "coverage_24h": {
    "automated_critical_failures": 0,
-   "automated_runs": 100,
+   "automated_runs": 99,
    "expected_slots": 96,
-   "from_ms": 1796489932381,
-   "from_utc": "2026-12-05T16:58:52Z",
+   "from_ms": 1796490948085,
+   "from_utc": "2026-12-05T17:15:48Z",
    "intervals": 95,
    "intervals_with_automated_run": 95,
    "intervals_with_successful_automated_run": 95,
@@ -607,10 +607,10 @@
    "rule": "activity = any automated stored record (heartbeat); success = critical_success records only",
    "runs_by_source": {
     "native-schedule": 4,
-    "recovery": 96
+    "recovery": 95
    },
-   "to_ms": 1796576332381,
-   "to_utc": "2026-12-06T16:58:52Z"
+   "to_ms": 1796577348085,
+   "to_utc": "2026-12-06T17:15:48Z"
   },
   "gaps": [
    {
@@ -713,20 +713,20 @@
    "acceptance_target": {
     "breached_24h": false,
     "breached_now": false,
-    "current_gap_min": 2.1,
+    "current_gap_min": 2.3,
     "longest_successful_gap_24h_min": 17.0,
     "max_gap_min": 45,
     "rule": "restoration acceptance target (45 min between persisted critical successes); separate from the watchdog's stale limit"
    },
-   "age_min": 2.1,
-   "data_age_min": 2.1,
+   "age_min": 2.3,
+   "data_age_min": 2.3,
    "data_state": "fresh",
    "gaps": [],
    "last_activity_result": "critical success",
-   "last_activity_utc": "2026-12-06T16:56:46Z",
-   "last_automated_utc": "2026-12-06T16:56:46Z",
-   "last_source": "native-schedule",
-   "last_success_utc": "2026-12-06T16:56:46Z",
+   "last_activity_utc": "2026-12-06T17:13:32Z",
+   "last_automated_utc": "2026-12-06T17:13:32Z",
+   "last_source": "recovery",
+   "last_success_utc": "2026-12-06T17:13:32Z",
    "rule": "native schedule or the authenticated recovery dispatcher; a person's dispatch never counts; gaps and data freshness use critical successes only (2.27)",
    "state": "healthy"
   },
