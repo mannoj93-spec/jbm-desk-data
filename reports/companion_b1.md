@@ -1,16 +1,16 @@
 # RC1D companion benchmark: B2 vs B1 (HAR/calendar without DVOL)
 
-Generated 2026-12-08T08:27:29.535Z by companion-1.3.0; observation cutoff (latest included outcome-window end) 2026-12-08T00:30:00.000Z; last scored 2026-12-08T00:47:34.124Z. Stream start: 2026-10-01T00:00:00Z. Registered 567, confirmed 567, eligible 567. Lifecycle active. Evidence class: **descriptive**. Integrity: ok (0 recorded failure rows).
+Generated 2026-12-08T10:20:32.591Z by companion-1.3.0; observation cutoff (latest included outcome-window end) 2026-12-08T08:30:00.000Z; last scored 2026-12-08T08:36:27.992Z. Stream start: 2026-10-01T00:00:00Z. Registered 567, confirmed 567, eligible 567. Lifecycle active. Evidence class: **descriptive**. Integrity: ok (0 recorded failure rows).
 
 > Descriptive forecast-accuracy evidence only. It says whether DVOL adds to B1's range forecast; it says nothing about direction, sizing or trading returns. Late or missing companions stay late or missing.
 
 | horizon | RC1D scored | paired | largest disjoint subset | overlapping | missing | late | unscored | excluded (integrity) | B2−B1 mean | median | B2 better/tie/worse | rel. MAE reduction | standardized | 95% (resampling blocks) | B2−B0 mean | B1−B0 mean |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 4h | 366 | 189 | 169 | 40 | 177 | 0 | 0 | 0 | -0.00596 | -0.00297 | 101/0/88 | 0.0139 | -0.1694 | unavailable (4) | -0.0913 | -0.08534 |
-| 24h | 361 | 189 | 39 | 188 | 172 | 0 | 0 | 0 | -0.00886 | -0.00362 | 101/0/88 | 0.0257 | -0.1863 | unavailable (4) | -0.10546 | -0.0966 |
-| 72h | 349 | 187 | 16 | 186 | 162 | 0 | 0 | 0 | -0.01528 | -0.01732 | 123/0/64 | 0.0605 | -0.3159 | unavailable (4) | -0.05809 | -0.04282 |
+| 4h | 367 | 189 | 169 | 40 | 178 | 0 | 0 | 0 | -0.00596 | -0.00297 | 101/0/88 | 0.0139 | -0.1694 | unavailable (4) | -0.0913 | -0.08534 |
+| 24h | 362 | 189 | 39 | 188 | 173 | 0 | 0 | 0 | -0.00886 | -0.00362 | 101/0/88 | 0.0257 | -0.1863 | unavailable (4) | -0.10546 | -0.0966 |
+| 72h | 350 | 188 | 16 | 188 | 162 | 0 | 0 | 0 | -0.01532 | -0.01834 | 124/0/64 | 0.0604 | -0.3176 | unavailable (4) | -0.05837 | -0.04305 |
 
-Overlap (from actual windows): 4h: 40 of 189 windows overlap another; the largest disjoint subset has 169; 24h: 188 of 189 windows overlap another; the largest disjoint subset has 39; 72h: 186 of 187 windows overlap another; the largest disjoint subset has 16.
+Overlap (from actual windows): 4h: 40 of 189 windows overlap another; the largest disjoint subset has 169; 24h: 188 of 189 windows overlap another; the largest disjoint subset has 39; 72h: 188 of 188 windows overlap another; the largest disjoint subset has 16.
 
 Not registered, by reason: late (492); rc1d-unavailable (156)
 
