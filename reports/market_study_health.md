@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-09T10:18:28.248Z. Integrity: ok.
+Generated 2026-12-09T10:22:56.458Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -14,7 +14,7 @@ Paused: False
 - range: 5 scores overdue by more than two hours
 - state: 23 consecutive closed opportunities missed
 - state: 2 scores overdue by more than two hours
-- paired: 93 consecutive closed opportunities missed
+- paired: 94 consecutive closed opportunities missed
 - paired: 5 scores overdue by more than two hours
 - stress: consecutive capture opportunities missed or unusable
 - liquidations: consecutive capture opportunities missed or unusable
@@ -45,7 +45,7 @@ Paused: False
 | turnover | 0/6 | 0.0% | 6 |
 | range | 0/6 | 0.0% | 6 |
 | state | 0/23 | 0.0% | 23 |
-| paired | 0/93 | 0.0% | 93 |
+| paired | 0/94 | 0.0% | 94 |
 | state_v2 | 0/23 | 0.0% | 23 |
 | stress | 0/47 | 0.0% | 47 |
 | liquidations | 0/92 | 0.0% | 23 |
@@ -59,7 +59,7 @@ range: scheduled 6; recorded 0; recorded on time 0; abstained 0; eligible 0. Abs
 
 state: scheduled 23; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-paired: scheduled 93; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+paired: scheduled 94; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 state_v2: scheduled 23; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
@@ -73,7 +73,7 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | turnover | 180/266 | 0 |
 | range | 177/266 | 0 |
 | state | 409/1065 | 0 |
-| paired | 3439/4259 | 0 |
+| paired | 3439/4260 | 0 |
 | stress | 1721/2130 | 0 |
 | liquidations | 3434/4260 | 0 |
 | options | 345/1065 | 0 |
