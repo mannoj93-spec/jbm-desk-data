@@ -1,6 +1,6 @@
 # Research feasibility
 
-Generated 2026-12-09T02:13:08Z by feasibility-1.3.0; source cutoff 2026-12-08T19:00Z. Read-only: it restates what the lab and the streams recorded and changes no definition. A zero the collection could not observe is marked **not observable**.
+Generated 2026-12-09T04:24:40Z by feasibility-1.3.0; source cutoff 2026-12-08T19:00Z. Read-only: it restates what the lab and the streams recorded and changes no definition. A zero the collection could not observe is marked **not observable**.
 
 ## Lab designs
 
@@ -103,12 +103,12 @@ Observable days = hours with a selected hourly control (the lab's coverage count
 
 | stream | limiting factor | detail |
 |---|---|---|
-| RC1D B2 vs B0 (24h) | time (accumulation) | {"blocks": 9, "calendar_exposure": {"basis": "calendar days since the stream start (one window per 4H decision)", "days": 73.93, "from": "2026-09-26T04:00:00Z"}, "checkpoint": {"block": 42, "need_blocks": 10}, "note": "one scored window per 4H decision when scoring keeps up; deterministic accumulation", "paired_scored": 393, "rate_per_day": 5.32, "time_to_checkpoint": "~5 d"} |
-| RC1D B2 vs B0 (4h) | time (accumulation) | {"blocks": 9, "calendar_exposure": {"basis": "calendar days since the stream start (one window per 4H decision)", "days": 73.93, "from": "2026-09-26T04:00:00Z"}, "checkpoint": {"block": 42, "need_blocks": 10}, "note": "one scored window per 4H decision when scoring keeps up; deterministic accumulation", "paired_scored": 398, "rate_per_day": 5.38, "time_to_checkpoint": "~4 d"} |
-| RC1D B2 vs B0 (72h) | time (accumulation) | {"blocks": 9, "calendar_exposure": {"basis": "calendar days since the stream start (one window per 4H decision)", "days": 73.93, "from": "2026-09-26T04:00:00Z"}, "checkpoint": {"block": 42, "need_blocks": 10}, "note": "one scored window per 4H decision when scoring keeps up; deterministic accumulation", "paired_scored": 381, "rate_per_day": 5.15, "time_to_checkpoint": "~8 d"} |
+| RC1D B2 vs B0 (24h) | time (accumulation) | {"blocks": 9, "calendar_exposure": {"basis": "calendar days since the stream start (one window per 4H decision)", "days": 74.02, "from": "2026-09-26T04:00:00Z"}, "checkpoint": {"block": 42, "need_blocks": 10}, "note": "one scored window per 4H decision when scoring keeps up; deterministic accumulation", "paired_scored": 393, "rate_per_day": 5.31, "time_to_checkpoint": "~5 d"} |
+| RC1D B2 vs B0 (4h) | time (accumulation) | {"blocks": 9, "calendar_exposure": {"basis": "calendar days since the stream start (one window per 4H decision)", "days": 74.02, "from": "2026-09-26T04:00:00Z"}, "checkpoint": {"block": 42, "need_blocks": 10}, "note": "one scored window per 4H decision when scoring keeps up; deterministic accumulation", "paired_scored": 398, "rate_per_day": 5.38, "time_to_checkpoint": "~4 d"} |
+| RC1D B2 vs B0 (72h) | time (accumulation) | {"blocks": 9, "calendar_exposure": {"basis": "calendar days since the stream start (one window per 4H decision)", "days": 74.02, "from": "2026-09-26T04:00:00Z"}, "checkpoint": {"block": 42, "need_blocks": 10}, "note": "one scored window per 4H decision when scoring keeps up; deterministic accumulation", "paired_scored": 381, "rate_per_day": 5.15, "time_to_checkpoint": "~8 d"} |
 | Companion B2 vs B1 (24h) | time (accumulation) | {"checkpoint": {"block": 42, "need_blocks": 10}, "late": 0, "missing": 177, "paired": 189} |
 | Companion B2 vs B1 (4h) | time (accumulation) | {"checkpoint": {"block": 42, "need_blocks": 10}, "late": 0, "missing": 181, "paired": 190} |
 | Companion B2 vs B1 (72h) | time (accumulation) | {"checkpoint": {"block": 42, "need_blocks": 10}, "late": 0, "missing": 165, "paired": 189} |
-| PS1 paper sizing | time (accumulation) | {"checkpoint": {}, "coverage": 0.8536, "intervals": 343, "outcomes": {"executed": 344, "missed: no run": 6, "missed: stale: processed after close + max_delay": 8, "no-rebalance: forecast unavailable": 45}} |
+| PS1 paper sizing | time (accumulation) | {"checkpoint": {}, "coverage": 0.854, "intervals": 344, "outcomes": {"executed": 345, "missed: no run": 6, "missed: stale: processed after close + max_delay": 8, "no-rebalance: forecast unavailable": 45}} |
 
 Rules: only with >= 5 qualifying observations; 90% Garwood interval on the rate. observed zero (collection capable) is reported separately from not observable; an unobservable rate is null, never 0.0. no design, threshold or evaluation version is changed by this report.
