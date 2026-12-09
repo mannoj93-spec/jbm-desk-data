@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-09T21:33:13.642Z. Integrity: ok.
+Generated 2026-12-09T21:48:00.640Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -9,7 +9,7 @@ Paused: False
 
 ## Alerts
 - No successful study preparation in 45 minutes
-- turnover: 5 consecutive closed opportunities missed
+- turnover: 6 consecutive closed opportunities missed
 - range: 6 consecutive closed opportunities missed
 - range: 5 scores overdue by more than two hours
 - state: 24 consecutive closed opportunities missed
@@ -42,18 +42,18 @@ Paused: False
 
 | Program | Successful / due | Coverage | Consecutive misses |
 |---|---:|---:|---:|
-| turnover | 0/5 | 0.0% | 5 |
+| turnover | 0/6 | 0.0% | 6 |
 | range | 0/6 | 0.0% | 6 |
 | state | 0/24 | 0.0% | 24 |
 | paired | 0/93 | 0.0% | 93 |
 | state_v2 | 0/24 | 0.0% | 24 |
-| stress | 0/46 | 0.0% | 46 |
-| liquidations | 0/92 | 0.0% | 23 |
+| stress | 0/47 | 0.0% | 47 |
+| liquidations | 0/96 | 0.0% | 24 |
 | options capture | 0/23 | 0.0% | 23 |
 | options usability rr25_7d | 0/23 | 0.0% | 23 |
 | options usability rr25_30d | 0/23 | 0.0% | 23 |
 
-turnover: scheduled 5; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+turnover: scheduled 6; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 range: scheduled 6; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
@@ -70,12 +70,12 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 
 | Program | Successful / closed | Additional successes awaiting closure |
 |---|---:|---:|
-| turnover | 180/268 | 0 |
+| turnover | 180/269 | 0 |
 | range | 177/269 | 0 |
 | state | 409/1077 | 0 |
-| paired | 3439/4304 | 0 |
-| stress | 1721/2152 | 0 |
-| liquidations | 3434/4304 | 0 |
+| paired | 3439/4305 | 0 |
+| stress | 1721/2153 | 0 |
+| liquidations | 3434/4308 | 0 |
 | options | 345/1076 | 0 |
 
 Primary external timer credential: expiry unknown; rotation check unknown. Status only, from docs/acceptance/timer.json; the credential is never read here.
