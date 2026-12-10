@@ -238,7 +238,11 @@ class SourceRepair(unittest.TestCase):
 
     def test_registered_repair_reproduces_the_delta_on_main_and_pins_its_evidence(self):
         import shutil
-        main=[p.name for p in (R.ROOT/'desk/inputs/refit').glob('*.json.gz') if R.J.read_blob(p)[1]['month']=='2026-11']
+        # The repository as it stood before the November repair: later months' deltas (December onward, added by the
+        # live job after this test was written) are outside the period under test and are not copied.
+        months={p.name:R.J.read_blob(p)[1]['month'] for p in (R.ROOT/'desk/inputs/refit').glob('*.json.gz')}
+        main=[n for n,m in months.items() if m>='2026-11']
+        upto_nov=sorted(n for n,m in months.items() if m<='2026-11')
         now=R.J.R._t(self.evidence['captured_utc'])+dt.timedelta(seconds=1)
         with tempfile.TemporaryDirectory() as tmp:
             base=Path(tmp);(base/'desk/inputs/refit').mkdir(parents=True)
@@ -254,8 +258,7 @@ class SourceRepair(unittest.TestCase):
             with patch.object(R.A,'load_klines_span') as fetch:
                 self.assertEqual(R.prepare(base,now),{'state':'ready-for-frozen-refit','month':'2026-11'})
                 fetch.assert_not_called()
-            self.assertEqual(sorted(p.name for p in (base/'desk/inputs/refit').glob('*.json.gz')),
-                             sorted(p.name for p in (R.ROOT/'desk/inputs/refit').glob('*.json.gz')))
+            self.assertEqual(sorted(p.name for p in (base/'desk/inputs/refit').glob('*.json.gz')),upto_nov)
             self.assertEqual(sorted(p.name for p in (base/'desk/inputs/source-repairs').glob('*.json.gz')),
                              sorted(p.name for p in (R.ROOT/'desk/inputs/source-repairs').glob('*.json.gz')))
 
@@ -263,7 +266,9 @@ class SourceRepair(unittest.TestCase):
         import shutil
         with tempfile.TemporaryDirectory() as tmp:
             base=Path(tmp)
-            shutil.copytree(R.ROOT/'desk/inputs/refit',base/'desk/inputs/refit')
+            (base/'desk/inputs/refit').mkdir(parents=True)
+            for p in (R.ROOT/'desk/inputs/refit').glob('*.json.gz'):      # through the November repair's month only
+                if R.J.read_blob(p)[1]['month']<='2026-11':shutil.copy(p,base/'desk/inputs/refit'/p.name)
             now=R.J.R._t(self.evidence['captured_utc'])+dt.timedelta(seconds=1)
             R.prepare(base,now)
             before={p:p.read_bytes() for p in (base/'desk/inputs').rglob('*.gz')}
