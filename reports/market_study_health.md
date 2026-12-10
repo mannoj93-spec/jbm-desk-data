@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-10T04:20:34.882Z. Integrity: ok.
+Generated 2026-12-10T04:22:43.980Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
