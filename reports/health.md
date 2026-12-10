@@ -1,12 +1,12 @@
 # Operational health
 
-Generated 2026-12-10T17:00:50Z by health-1.5.0 (runner UTC clock at the check (time.time)). this report is written by the collector run; older than 90 min means no collector run has persisted a newer report - the scheduler may have been silent, the run may not have executed (no runner), may have failed, or may have failed to persist; its contents are not current.
+Generated 2026-12-10T17:15:33Z by health-1.5.0 (runner UTC clock at the check (time.time)). this report is written by the collector run; older than 90 min means no collector run has persisted a newer report - the scheduler may have been silent, the run may not have executed (no runner), may have failed, or may have failed to persist; its contents are not current.
 
-**Native collector schedule (secondary trigger):** last scheduled collector run 2026-12-10T04:28:32Z (752.3 min); 6 silence(s) over 90 min in the last 72 h, longest 900 min. Native starts per closed day: 2026-12-07 2 of 95 automated runs; 2026-12-08 2 of 97 automated runs; 2026-12-09 2 of 97 automated runs. Each silence is in reports/health.json; incidents carry one summary row per day.
+**Native collector schedule (secondary trigger):** last scheduled collector run 2026-12-10T04:28:32Z (767.0 min); 6 silence(s) over 90 min in the last 72 h, longest 900 min. Native starts per closed day: 2026-12-07 2 of 95 automated runs; 2026-12-08 2 of 97 automated runs; 2026-12-09 2 of 97 automated runs. Each silence is in reports/health.json; incidents carry one summary row per day.
 
-**Service continuity:** healthy; last persisted critical success 2026-12-10T16:58:52Z (2.0 min); last automated activity 2026-12-10T16:58:52Z (critical success, recovery). 45-min acceptance target met now. Last 24 h: 96 slots; runs by source native-schedule 1, recovery 95; 95 of 95 slot intervals hold an automated critical success (95 hold any automated activity); longest gap between successes 17.1 min.
+**Service continuity:** healthy; last persisted critical success 2026-12-10T17:13:37Z (1.9 min); last automated activity 2026-12-10T17:13:37Z (critical success, recovery). 45-min acceptance target met now. Last 24 h: 96 slots; runs by source native-schedule 1, recovery 95; 95 of 95 slot intervals hold an automated critical success (95 hold any automated activity); longest gap between successes 17.1 min.
 
-**Range decisions:** 12-09T08:00 published; 12-09T12:00 published; 12-09T16:00 published; 12-09T20:00 published; 12-10T00:00 published; 12-10T04:00 published; 12-10T08:00 published; 12-10T12:00 published.
+**Range decisions:** 12-09T12:00 published; 12-09T16:00 published; 12-09T20:00 published; 12-10T00:00 published; 12-10T04:00 published; 12-10T08:00 published; 12-10T12:00 published; 12-10T16:00 published.
 
 **PS1 decisions:** 12-09T12:00 executed; 12-09T16:00 executed; 12-09T20:00 executed; 12-10T00:00 executed; 12-10T04:00 executed; 12-10T08:00 executed; 12-10T12:00 executed; 12-10T16:00 executed.
 
@@ -18,7 +18,7 @@ Generated 2026-12-10T17:00:50Z by health-1.5.0 (runner UTC clock at the check (t
 
 **Native scheduled monitors:** stale (GitHub Actions API, scheduled runs); watchdog.yml heartbeat stale (last run 2026-12-10T04:10:20Z: success; last success 2026-12-10T04:10:04Z); range-monitor.yml heartbeat fresh (last run 2026-12-10T09:59:58Z: success; last success 2026-12-10T09:59:49Z); range-readiness.yml heartbeat fresh (last run 2026-12-10T10:45:37Z: success; last success 2026-12-10T10:45:15Z); newest scheduled start of any workflow 2026-12-10T10:48:27Z.
 
-**External timer (primary trigger):** arriving; 96 of 96 opportunities on time in 24 h, 0 delayed, absent none; last arrival 2026-12-10T16:57:04Z. Arrivals only: whether each request was sent needs the provider's history.
+**External timer (primary trigger):** arriving; 96 of 96 opportunities on time in 24 h, 0 delayed, absent none; last arrival 2026-12-10T17:12:03Z. Arrivals only: whether each request was sent needs the provider's history.
 
 **External timer token:** expiry not recorded - record token.expires_utc in docs/acceptance/timer.json; an expired token stops the primary trigger.
 
