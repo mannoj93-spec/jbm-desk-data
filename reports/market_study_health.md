@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-11T11:03:50.196Z. Integrity: ok.
+Generated 2026-12-11T11:17:39.928Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -47,11 +47,11 @@ Paused: False
 | state | 0/23 | 0.0% | 23 |
 | paired | 0/93 | 0.0% | 93 |
 | state_v2 | 0/23 | 0.0% | 23 |
-| stress | 0/46 | 0.0% | 46 |
+| stress | 0/47 | 0.0% | 47 |
 | liquidations | 0/92 | 0.0% | 23 |
-| options capture | 0/22 | 0.0% | 22 |
-| options usability rr25_7d | 0/22 | 0.0% | 22 |
-| options usability rr25_30d | 0/22 | 0.0% | 22 |
+| options capture | 0/23 | 0.0% | 23 |
+| options usability rr25_7d | 0/23 | 0.0% | 23 |
+| options usability rr25_30d | 0/23 | 0.0% | 23 |
 
 turnover: scheduled 6; recorded 0; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
@@ -73,10 +73,10 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | turnover | 180/278 | 0 |
 | range | 177/278 | 0 |
 | state | 409/1114 | 0 |
-| paired | 3439/4454 | 0 |
-| stress | 1721/2227 | 0 |
+| paired | 3439/4455 | 0 |
+| stress | 1721/2228 | 0 |
 | liquidations | 3434/4456 | 0 |
-| options | 345/1113 | 0 |
+| options | 345/1114 | 0 |
 
 Primary external timer credential: expiry unknown; rotation check unknown. Status only, from docs/acceptance/timer.json; the credential is never read here.
 
@@ -89,8 +89,8 @@ Warnings:
 - range: last-24h operational coverage below 80% (not a research threshold)
 - state: last-24h operational coverage below 80% (not a research threshold)
 - paired: last-24h operational coverage below 80% (not a research threshold)
-- options rr25_7d: 0/22 closed opportunities usable (<80%; quality warning, not a collection outage)
-- options rr25_30d: 0/22 closed opportunities usable (<80%; quality warning, not a collection outage)
+- options rr25_7d: 0/23 closed opportunities usable (<80%; quality warning, not a collection outage)
+- options rr25_30d: 0/23 closed opportunities usable (<80%; quality warning, not a collection outage)
 - 3 retained source-quality incidents; affected score windows are listed without changing results
 - v1 published report stale: last successful refresh 2026-12-01T00:03:59.008Z
 - state_v2 published report stale: last successful refresh 2026-12-01T00:04:12.205Z
