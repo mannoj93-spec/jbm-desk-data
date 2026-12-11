@@ -4,17 +4,17 @@
 
 Badges show the latest workflow run (recent operation), not what is current: current availability is the table below, on your own clock.
 
-Generated 2026-12-11T16:19:43.834Z by reader-12.4.6; contract `RC1D/contract-12.0.0/175a4dd4c6c0`. **Expires 2026-12-11T16:30:00Z**: after that this page cannot say what is current; before then re-check each row's valid-until on your own clock. Machine-readable twin: `reports/range_status.json`. Scores: `registry/scores.jsonl` (scored hourly by `range-score.yml`; the weekly report only summarises).
+Generated 2026-12-11T16:19:51.552Z by reader-12.4.6; contract `RC1D/contract-12.0.0/175a4dd4c6c0`. **Expires 2026-12-11T20:25:00Z**: after that this page cannot say what is current; before then re-check each row's valid-until on your own clock. Machine-readable twin: `reports/range_status.json`. Scores: `registry/scores.jsonl` (scored hourly by `range-score.yml`; the weekly report only summarises).
 
 ## Current availability
 
 | horizon | state | id | window | valid until | reason |
 |---|---|---|---|---|---|
-| 4h | valid-current | range-rc1d-4h-20261211T1200Z | 2026-12-11T12:30:00Z → 2026-12-11T16:30:00Z | 2026-12-11T16:30:00Z | eligible and current |
-| 24h | valid-current | range-rc1d-24h-20261211T1200Z | 2026-12-11T12:30:00Z → 2026-12-12T12:30:00Z | 2026-12-11T17:15:00Z | eligible and current |
-| 72h | valid-current | range-rc1d-72h-20261211T1200Z | 2026-12-11T12:30:00Z → 2026-12-14T12:30:00Z | 2026-12-11T17:15:00Z | eligible and current |
+| 4h | valid-current | range-rc1d-4h-20261211T1600Z | 2026-12-11T16:25:00Z → 2026-12-11T20:25:00Z | 2026-12-11T20:25:00Z | eligible and current |
+| 24h | valid-current | range-rc1d-24h-20261211T1600Z | 2026-12-11T16:25:00Z → 2026-12-12T16:25:00Z | 2026-12-11T21:15:00Z | eligible and current |
+| 72h | valid-current | range-rc1d-72h-20261211T1600Z | 2026-12-11T16:25:00Z → 2026-12-14T16:25:00Z | 2026-12-11T21:15:00Z | eligible and current |
 
-Current decision 2026-12-11T16:00:00Z: registered-pending (frozen; publication confirmation pending). Due production decisions: 459; outcomes: failed 36, missing 5, registered-pending 18, scored 396, skipped 4.
+Current decision 2026-12-11T16:00:00Z: registered-pending (eligible; 0/3 scored). Due production decisions: 459; outcomes: failed 36, missing 5, registered-pending 18, scored 396, skipped 4.
 Non-production attempts (tests, local runs): 0. Orphan source files: 0. Integrity failures: 0. Legacy 2.14 registrations (q50-scored, pre-contract): 0.
 Valid-current rows are current only until their valid_until_utc (see the JSON twin).
 
