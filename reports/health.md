@@ -1,10 +1,10 @@
 # Operational health
 
-Generated 2026-12-12T01:30:31Z by health-1.5.0 (runner UTC clock at the check (time.time)). this report is written by the collector run; older than 90 min means no collector run has persisted a newer report - the scheduler may have been silent, the run may not have executed (no runner), may have failed, or may have failed to persist; its contents are not current.
+Generated 2026-12-12T01:45:22Z by health-1.5.0 (runner UTC clock at the check (time.time)). this report is written by the collector run; older than 90 min means no collector run has persisted a newer report - the scheduler may have been silent, the run may not have executed (no runner), may have failed, or may have failed to persist; its contents are not current.
 
-**Native collector schedule (secondary trigger):** last scheduled collector run 2026-12-11T10:07:14Z (923.3 min); 6 silence(s) over 90 min in the last 72 h, longest 937 min. Native starts per closed day: 2026-12-09 2 of 97 automated runs; 2026-12-10 2 of 96 automated runs; 2026-12-11 1 of 96 automated runs. Each silence is in reports/health.json; incidents carry one summary row per day.
+**Native collector schedule (secondary trigger):** last scheduled collector run 2026-12-11T10:07:14Z (938.1 min); 5 silence(s) over 90 min in the last 72 h, longest 938 min. Native starts per closed day: 2026-12-09 2 of 97 automated runs; 2026-12-10 2 of 96 automated runs; 2026-12-11 1 of 96 automated runs. Each silence is in reports/health.json; incidents carry one summary row per day.
 
-**Service continuity:** healthy; last persisted critical success 2026-12-12T01:28:41Z (1.8 min); last automated activity 2026-12-12T01:28:41Z (critical success, recovery). 45-min acceptance target met now. Last 24 h: 96 slots; runs by source native-schedule 1, recovery 95; 95 of 95 slot intervals hold an automated critical success (95 hold any automated activity); longest gap between successes 21.4 min.
+**Service continuity:** healthy; last persisted critical success 2026-12-12T01:43:50Z (1.5 min); last automated activity 2026-12-12T01:43:50Z (critical success, recovery). 45-min acceptance target met now. Last 24 h: 96 slots; runs by source native-schedule 1, recovery 95; 95 of 95 slot intervals hold an automated critical success (95 hold any automated activity); longest gap between successes 21.4 min.
 
 **Range decisions:** 12-10T20:00 published; 12-11T00:00 published; 12-11T04:00 published; 12-11T08:00 published; 12-11T12:00 published; 12-11T16:00 published; 12-11T20:00 published; 12-12T00:00 published.
 
@@ -18,11 +18,11 @@ Generated 2026-12-12T01:30:31Z by health-1.5.0 (runner UTC clock at the check (t
 
 **Native scheduled monitors:** stale (GitHub Actions API, scheduled runs); watchdog.yml heartbeat stale (last run 2026-12-11T09:53:03Z: success; last success 2026-12-11T09:52:51Z); range-monitor.yml heartbeat stale (last run 2026-12-11T06:50:25Z: success; last success 2026-12-11T06:50:15Z); range-readiness.yml heartbeat fresh (last run 2026-12-11T11:46:38Z: success; last success 2026-12-11T11:46:21Z); newest scheduled start of any workflow 2026-12-11T22:24:21Z.
 
-**External timer (primary trigger):** arriving; 96 of 96 opportunities on time in 24 h, 0 delayed, absent none; last arrival 2026-12-12T01:27:02Z. Arrivals only: whether each request was sent needs the provider's history.
+**External timer (primary trigger):** arriving; 96 of 96 opportunities on time in 24 h, 0 delayed, absent none; last arrival 2026-12-12T01:42:02Z. Arrivals only: whether each request was sent needs the provider's history.
 
 **External timer token:** expiry not recorded - record token.expires_utc in docs/acceptance/timer.json; an expired token stops the primary trigger.
 
 **Record integrity:** no malformed lines in the files read.
 
-Recovery service-watch: fresh; passed; last check completion 2026-12-12T01:27:09Z.
-Recovery study-watch: fresh; check failed; last check completion 2026-12-12T01:28:46Z.
+Recovery service-watch: fresh; passed; last check completion 2026-12-12T01:42:11Z.
+Recovery study-watch: fresh; check failed; last check completion 2026-12-12T01:43:58Z.
