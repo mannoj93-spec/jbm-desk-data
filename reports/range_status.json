@@ -8,13 +8,16 @@
    "b0_point_lr": 0.064629795531,
    "contract": "RC1D/contract-12.0.0/175a4dd4c6c0",
    "decision_utc": "2026-12-12T16:00:00Z",
-   "elapsed_fraction": 0.1276,
+   "elapsed_fraction": 0.1622,
    "end_utc": "2026-12-13T16:25:00Z",
    "frozen_sha256": "2cddbd7a3c5be55f49a0d5f637c73f56faf27e0f6fc61051bdf3eedf08692743",
    "horizon": "24h",
    "id": "range-rc1d-24h-20261212T1600Z",
-   "label": "range-rc1d-24h-20261212T1600Z - full-window range forecast for [2026-12-12T16:25:00Z, 2026-12-13T16:25:00Z) (13% elapsed; not a remaining-range forecast), contract RC1D/contract-12.0.0/175a4dd4c6c0",
-   "now_utc": "2026-12-12T19:28:44.033Z",
+   "label": "range-rc1d-24h-20261212T1600Z - full-window range forecast for [2026-12-12T16:25:00Z, 2026-12-13T16:25:00Z) (16% elapsed; not a remaining-range forecast), contract RC1D/contract-12.0.0/175a4dd4c6c0",
+   "newer_pending": [
+    "range-rc1d-24h-20261212T2000Z"
+   ],
+   "now_utc": "2026-12-12T20:18:29.883Z",
    "point_lr": 0.036036326838,
    "points_at_decision_close": {
     "point": 1764.2,
@@ -43,13 +46,16 @@
    "b0_point_lr": 0.024053924137,
    "contract": "RC1D/contract-12.0.0/175a4dd4c6c0",
    "decision_utc": "2026-12-12T16:00:00Z",
-   "elapsed_fraction": 0.7656,
+   "elapsed_fraction": 0.9729,
    "end_utc": "2026-12-12T20:25:00Z",
    "frozen_sha256": "9adf6c5a144b712bb9e2972f6311b38399b06aa1b83d59e791fd77b6543afde0",
    "horizon": "4h",
    "id": "range-rc1d-4h-20261212T1600Z",
-   "label": "range-rc1d-4h-20261212T1600Z - full-window range forecast for [2026-12-12T16:25:00Z, 2026-12-12T20:25:00Z) (77% elapsed; not a remaining-range forecast), contract RC1D/contract-12.0.0/175a4dd4c6c0",
-   "now_utc": "2026-12-12T19:28:44.033Z",
+   "label": "range-rc1d-4h-20261212T1600Z - full-window range forecast for [2026-12-12T16:25:00Z, 2026-12-12T20:25:00Z) (97% elapsed; not a remaining-range forecast), contract RC1D/contract-12.0.0/175a4dd4c6c0",
+   "newer_pending": [
+    "range-rc1d-4h-20261212T2000Z"
+   ],
+   "now_utc": "2026-12-12T20:18:29.883Z",
    "point_lr": 0.011475668055,
    "points_at_decision_close": {
     "point": 554.9,
@@ -78,13 +84,16 @@
    "b0_point_lr": 0.114925306653,
    "contract": "RC1D/contract-12.0.0/175a4dd4c6c0",
    "decision_utc": "2026-12-12T16:00:00Z",
-   "elapsed_fraction": 0.0425,
+   "elapsed_fraction": 0.0541,
    "end_utc": "2026-12-15T16:25:00Z",
    "frozen_sha256": "bfa0d68176b9fb078d3f53b3a9b10fc524afd5c5e767491de7626132495bc0eb",
    "horizon": "72h",
    "id": "range-rc1d-72h-20261212T1600Z",
-   "label": "range-rc1d-72h-20261212T1600Z - full-window range forecast for [2026-12-12T16:25:00Z, 2026-12-15T16:25:00Z) (4% elapsed; not a remaining-range forecast), contract RC1D/contract-12.0.0/175a4dd4c6c0",
-   "now_utc": "2026-12-12T19:28:44.033Z",
+   "label": "range-rc1d-72h-20261212T1600Z - full-window range forecast for [2026-12-12T16:25:00Z, 2026-12-15T16:25:00Z) (5% elapsed; not a remaining-range forecast), contract RC1D/contract-12.0.0/175a4dd4c6c0",
+   "newer_pending": [
+    "range-rc1d-72h-20261212T2000Z"
+   ],
+   "now_utc": "2026-12-12T20:18:29.883Z",
    "point_lr": 0.082979960371,
    "points_at_decision_close": {
     "point": 4159.9,
@@ -107,7 +116,17 @@
    "valid_until_utc": "2026-12-12T21:15:00Z"
   }
  },
- "current_decision": null,
+ "current_decision": {
+  "decision_utc": "2026-12-12T20:00:00Z",
+  "grace_until_utc": "2026-12-12T21:15:00Z",
+  "ids": [
+   "range-rc1d-4h-20261212T2000Z",
+   "range-rc1d-24h-20261212T2000Z",
+   "range-rc1d-72h-20261212T2000Z"
+  ],
+  "outcome": "registered-pending",
+  "reason": "frozen; publication confirmation pending"
+ },
  "due_decisions": 466,
  "evaluation": {
   "block_decisions": 42,
@@ -205,7 +224,7 @@
  },
  "expected_decisions": 466,
  "freshness_rule": "This file describes the stream as of generated_utc. After status_expires_utc it cannot tell you what is current; before then, re-check every current[h] on your own clock with range_reader.revalidate (valid only while now < valid_until_utc).",
- "generated_utc": "2026-12-12T19:28:44.033Z",
+ "generated_utc": "2026-12-12T20:18:29.883Z",
  "integrity_failures": [],
  "legacy_2_14_registrations": [],
  "non_production_attempts": 0,
@@ -417,7 +436,7 @@
   "release_sha256": "93aec8e39b286eaf99f4f41600fe4b4ad74295934f711dae19049d334db53210",
   "repo_revision": "2.28"
  },
- "runs_recorded": 5159,
+ "runs_recorded": 5163,
  "scored": {
   "24h": {
    "coverage_b0": 0.745,
@@ -452,7 +471,7 @@
    "ready": 0,
    "scored": 415,
    "scoring-failed": 0,
-   "waiting-maturity": 6
+   "waiting-maturity": 7
   },
   "4h": {
    "backlog": [],
@@ -461,7 +480,7 @@
    "ready": 0,
    "scored": 420,
    "scoring-failed": 0,
-   "waiting-maturity": 1
+   "waiting-maturity": 2
   },
   "72h": {
    "backlog": [],
@@ -470,7 +489,7 @@
    "ready": 0,
    "scored": 403,
    "scoring-failed": 0,
-   "waiting-maturity": 18
+   "waiting-maturity": 19
   }
  },
  "status_expires_utc": "2026-12-12T20:25:00Z"
