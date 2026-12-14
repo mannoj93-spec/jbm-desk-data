@@ -16,57 +16,57 @@
   "horizons": {
    "24h": {
     "B1_vs_B0": {
-     "diff_mean": -0.09847,
+     "diff_mean": -0.1,
      "diff_mean_ci95": null,
-     "diff_median": -0.10463,
+     "diff_median": -0.10486,
      "effect": {
-      "mae_first": 0.34109,
-      "mae_second": 0.43956,
-      "relative_mae_reduction": 0.224,
-      "standardized_mean_diff": -0.4237
+      "mae_first": 0.34138,
+      "mae_second": 0.44139,
+      "relative_mae_reduction": 0.2266,
+      "standardized_mean_diff": -0.4296
      },
      "first": "B1",
-     "first_better": 123,
+     "first_better": 124,
      "first_worse": 68,
-     "n": 191,
+     "n": 192,
      "resampling_blocks": 4,
      "second": "B0",
      "ties": 0,
      "uncertainty": "unavailable: 4 complete resampling block(s) of 42; needs 10"
     },
     "B2_vs_B0": {
-     "diff_mean": -0.10681,
+     "diff_mean": -0.10878,
      "diff_mean_ci95": null,
-     "diff_median": -0.09872,
+     "diff_median": -0.0995,
      "effect": {
-      "mae_first": 0.33275,
-      "mae_second": 0.43956,
-      "relative_mae_reduction": 0.243,
-      "standardized_mean_diff": -0.4375
+      "mae_first": 0.33261,
+      "mae_second": 0.44139,
+      "relative_mae_reduction": 0.2465,
+      "standardized_mean_diff": -0.4439
      },
      "first": "B2",
-     "first_better": 122,
+     "first_better": 123,
      "first_worse": 69,
-     "n": 191,
+     "n": 192,
      "resampling_blocks": 4,
      "second": "B0",
      "ties": 0,
      "uncertainty": "unavailable: 4 complete resampling block(s) of 42; needs 10"
     },
     "B2_vs_B1": {
-     "diff_mean": -0.00833,
+     "diff_mean": -0.00878,
      "diff_mean_ci95": null,
-     "diff_median": -0.00335,
+     "diff_median": -0.00349,
      "effect": {
-      "mae_first": 0.33275,
-      "mae_second": 0.34109,
-      "relative_mae_reduction": 0.0244,
-      "standardized_mean_diff": -0.1749
+      "mae_first": 0.33261,
+      "mae_second": 0.34138,
+      "relative_mae_reduction": 0.0257,
+      "standardized_mean_diff": -0.1832
      },
      "first": "B2",
-     "first_better": 101,
+     "first_better": 102,
      "first_worse": 90,
-     "n": 191,
+     "n": 192,
      "resampling_blocks": 4,
      "second": "B1",
      "ties": 0,
@@ -76,16 +76,16 @@
     "late_companion": 0,
     "metric": "absolute error of ln range (log units); a negative difference favours the first model",
     "missing_companion": 203,
-    "overlap_warning": "188 of 191 windows overlap another; the largest disjoint subset has 41",
-    "paired": 191,
+    "overlap_warning": "188 of 192 windows overlap another; the largest disjoint subset has 42",
+    "paired": 192,
     "rc1d_not_eligible": 0,
-    "rc1d_scored_since_start": 394,
+    "rc1d_scored_since_start": 395,
     "unscored": 0,
     "windows": {
      "basis": "actual [start, end) windows of the verified pairs; all valid pairs stay in the registered analysis - the disjoint count describes dependence, it selects nothing",
-     "largest_disjoint_subset": 41,
+     "largest_disjoint_subset": 42,
      "overlapping_another": 188,
-     "verified_pairs": 191
+     "verified_pairs": 192
     }
    },
    "4h": {
@@ -149,11 +149,11 @@
     "excluded_integrity": 0,
     "late_companion": 0,
     "metric": "absolute error of ln range (log units); a negative difference favours the first model",
-    "missing_companion": 206,
+    "missing_companion": 207,
     "overlap_warning": "40 of 193 windows overlap another; the largest disjoint subset has 173",
     "paired": 193,
     "rc1d_not_eligible": 0,
-    "rc1d_scored_since_start": 399,
+    "rc1d_scored_since_start": 400,
     "unscored": 0,
     "windows": {
      "basis": "actual [start, end) windows of the verified pairs; all valid pairs stay in the registered analysis - the disjoint count describes dependence, it selects nothing",
@@ -223,11 +223,11 @@
     "excluded_integrity": 0,
     "late_companion": 0,
     "metric": "absolute error of ln range (log units); a negative difference favours the first model",
-    "missing_companion": 192,
+    "missing_companion": 193,
     "overlap_warning": "189 of 190 windows overlap another; the largest disjoint subset has 17",
     "paired": 190,
     "rc1d_not_eligible": 0,
-    "rc1d_scored_since_start": 382,
+    "rc1d_scored_since_start": 383,
     "unscored": 0,
     "windows": {
      "basis": "actual [start, end) windows of the verified pairs; all valid pairs stay in the registered analysis - the disjoint count describes dependence, it selects nothing",
@@ -240,15 +240,15 @@
   "integrity_failures_now": [],
   "method": "companion-eval-1 (2026-09-30): rc1d-eval-1 applied to B2 vs B1 on eligible paired windows",
   "note": "Descriptive. B2 vs B0 here is restricted to windows with an eligible companion, so it can differ from reports/range_status.json (all eligible RC1D windows). Overlapping windows are dependent.",
-  "outcome_window_end_ms": 1797178800000,
-  "processed_ms": 1797183127332,
+  "outcome_window_end_ms": 1797193500000,
+  "processed_ms": 1797198420092,
   "schema": "companion-eval-2",
   "stream_start_decision_utc": "2026-10-01T00:00:00Z",
   "uncertainty_method": "moving-block bootstrap of paired differences, blocks of 42 decisions (a resampling device for dependence, not a measured effective sample size), 2000 resamples, seed 20260930, 95% interval; reported only from 10 blocks"
  },
  "evidence_class": "descriptive",
  "evidence_class_rule": "no pre-registered success threshold exists for the companion, so its ceiling is 'exploratory' (an interval with no decision rule); 'descriptive' below the block minimum; 'unavailable' with no scored pair or any integrity failure; 'retired' once terminated",
- "generated_utc": "2026-12-13T20:25:24.027Z",
+ "generated_utc": "2026-12-14T00:26:28.648Z",
  "integrity": {
   "failures_now": [],
   "ok": true,
@@ -261,15 +261,15 @@
   "state": "active"
  },
  "not_registered_by_reason": {
-  "late": 576,
+  "late": 579,
   "rc1d-unavailable": 159
  },
- "outcome_window_end_utc": "2026-12-13T16:20:00.000Z",
- "processed_utc": "2026-12-13T17:32:07.332Z",
+ "outcome_window_end_utc": "2026-12-13T20:25:00.000Z",
+ "processed_utc": "2026-12-13T21:47:00.092Z",
  "registered": 579,
  "report": "companion_b1",
  "schema": "companion-report-3",
- "source_cutoff_utc": "2026-12-13T16:20:00.000Z",
+ "source_cutoff_utc": "2026-12-13T20:25:00.000Z",
  "status": "prospective record only; descriptive until rc1d-eval-1 block minimums are met",
  "stream": "rc1d-b1"
 }
