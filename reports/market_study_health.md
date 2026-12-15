@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-15T08:08:09.080Z. Integrity: ok.
+Generated 2026-12-15T08:21:28.713Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -73,7 +73,7 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | turnover | 180/301 | 0 |
 | range | 177/301 | 0 |
 | state | 409/1207 | 0 |
-| paired | 3439/4827 | 0 |
+| paired | 3439/4828 | 0 |
 | stress | 1721/2414 | 0 |
 | liquidations | 3434/4828 | 0 |
 | options | 345/1207 | 0 |
@@ -125,7 +125,7 @@ State v2 numerical replay: verified, 831 scores reproduced.
 
 State v2 evidence: 831/1680 scored observations for the frozen minimum interval threshold; 4/10 block equivalents. Scheduled review: 2027-04-25T00:00:00.000Z. Block equivalents are not independent samples. Frozen interval and review rules; no automatic promotion.
 
-Immediate selected books: 17 usable / 200 attempted / 200 selected in 24h; median/p90 source lag (ms): 540 / 852.
+Immediate selected books: 16 usable / 192 attempted / 192 selected in 24h; median/p90 source lag (ms): 543.5 / 852.
 Immediate collector diagnostic, separate from both prospective pilots. Missing and budget-skipped captures are explicit; later sizes never replace original quotes.
 
 ## Source quality
