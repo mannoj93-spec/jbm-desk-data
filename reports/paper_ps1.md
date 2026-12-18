@@ -1,6 +1,6 @@
 # Paper sizing experiment PS1
 
-Generated 2026-12-18T20:32:30.593Z by ps1-job-3.2.0 (PS1 v3, protocol sha256 d0e8c837be9c); source cutoff 2026-12-18T20:32:24.373Z.
+Generated 2026-12-18T20:40:51.521Z by ps1-job-3.2.0 (PS1 v3, protocol sha256 d0e8c837be9c); source cutoff 2026-12-18T20:32:24.373Z.
 
 > PAPER SIZING EXPERIMENT - simulated fills on captured quotes. Tests position sizing only; it does not test direction, does not execute, and authorizes no entry.
 
