@@ -507,7 +507,7 @@
   "rule": "recorded state only; later runs, backfills and recovered bars never complete an earlier decision"
  },
  "freshness_rule": "this report is written by the collector run; older than 90 min means no collector run has persisted a newer report - the scheduler may have been silent, the run may not have executed (no runner), may have failed, or may have failed to persist; its contents are not current",
- "generated_utc": "2026-12-18T02:30:37Z",
+ "generated_utc": "2026-12-18T02:40:55Z",
  "integrity": {
   "malformed_lines": {},
   "rule": "lines this evaluation skipped as unparseable or non-object, by file; such a line is malformed, not absent, and the figures above exclude it"
@@ -527,11 +527,11 @@
    "state": "arriving",
    "window_h": 24
   },
-  "newest_scheduled_start_utc": "2026-12-18T01:43:13Z",
+  "newest_scheduled_start_utc": "2026-12-18T02:37:41Z",
   "problems_detected_by": [],
   "recovery_checks": {
    "service-watch": {
-    "age_min": 3.2,
+    "age_min": 13.5,
     "last_check": "passed",
     "last_completed_utc": "2026-12-18T02:27:24Z",
     "last_executed": true,
@@ -541,7 +541,7 @@
     "state": "fresh"
    },
    "study-watch": {
-    "age_min": 1.6,
+    "age_min": 11.9,
     "last_check": "check failed",
     "last_completed_utc": "2026-12-18T02:29:02Z",
     "last_executed": true,
@@ -559,7 +559,7 @@
     "last_completed_utc": "2026-12-17T23:37:27Z",
     "last_result": "success",
     "last_run_id": 50183264504,
-    "last_scheduled_start_utc": "2026-12-17T23:28:05Z",
+    "last_scheduled_start_utc": "2026-12-18T02:37:41Z",
     "last_success_utc": "2026-12-17T23:28:05Z"
    },
    "dashboard.yml": {
@@ -650,7 +650,7 @@
  },
  "ps1_coverage": {
   "not_covered": [],
-  "report_age_min": 125.0,
+  "report_age_min": 135.3,
   "report_coverage": 0.8687,
   "report_generated_utc": "2026-12-18T00:25:39.005Z",
   "report_scheduled_decisions": 457,
@@ -660,13 +660,13 @@
  "schema": "health-1",
  "scoring_backlog": {},
  "source": {
-  "age_min": 175.4,
+  "age_min": 1.9,
   "coverage_24h": {
    "automated_critical_failures": 0,
-   "automated_runs": 99,
+   "automated_runs": 100,
    "expected_slots": 96,
-   "from_ms": 1797474637668,
-   "from_utc": "2026-12-17T02:30:37Z",
+   "from_ms": 1797475255867,
+   "from_utc": "2026-12-17T02:40:55Z",
    "intervals": 95,
    "intervals_with_automated_run": 95,
    "intervals_with_successful_automated_run": 95,
@@ -674,11 +674,11 @@
    "longest_successful_gap_min": 19.1,
    "rule": "activity = any automated stored record (heartbeat); success = critical_success records only",
    "runs_by_source": {
-    "native-schedule": 5,
+    "native-schedule": 6,
     "recovery": 94
    },
-   "to_ms": 1797561037668,
-   "to_utc": "2026-12-18T02:30:37Z"
+   "to_ms": 1797561655867,
+   "to_utc": "2026-12-18T02:40:55Z"
   },
   "gaps": [
    {
@@ -745,14 +745,14 @@
     "start_utc": "2026-12-17T20:05:08Z"
    },
    {
-    "end_ms": null,
-    "end_utc": null,
-    "minutes": 175.41,
+    "end_ms": 1797561542959,
+    "end_utc": "2026-12-18T02:39:02Z",
+    "minutes": 183.83,
     "start_ms": 1797550513168,
     "start_utc": "2026-12-17T23:35:13Z"
    }
   ],
-  "last_scheduled_utc": "2026-12-17T23:35:13Z",
+  "last_scheduled_utc": "2026-12-18T02:39:02Z",
   "manual_runs_since": 0,
   "native_daily": [
    {
@@ -798,15 +798,15 @@
    "data_state": "fresh",
    "gaps": [],
    "last_activity_result": "critical success",
-   "last_activity_utc": "2026-12-18T02:28:41Z",
-   "last_automated_utc": "2026-12-18T02:28:41Z",
-   "last_source": "recovery",
-   "last_success_utc": "2026-12-18T02:28:41Z",
+   "last_activity_utc": "2026-12-18T02:39:02Z",
+   "last_automated_utc": "2026-12-18T02:39:02Z",
+   "last_source": "native-schedule",
+   "last_success_utc": "2026-12-18T02:39:02Z",
    "rule": "native schedule or the authenticated recovery dispatcher; a person's dispatch never counts; gaps and data freshness use critical successes only (2.27)",
    "state": "healthy"
   },
   "stale_limit_min": 90,
-  "state": "stale"
+  "state": "healthy"
  },
  "timer_token": {
   "expires_utc": null,
