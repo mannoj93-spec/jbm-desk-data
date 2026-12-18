@@ -1,33 +1,33 @@
-# JBM desk report — 2026-12-18 13:25Z
-Window 2026-12-11 13:25Z → 2026-12-18 13:25Z. report-2.6.2-2026-10-19.
+# JBM desk report — 2026-12-18 22:33Z
+Window 2026-12-11 22:33Z → 2026-12-18 22:33Z. report-2.6.2-2026-10-19.
 Stored observations are research inputs. Missing observations never count as a failed forecast.
 
-Generated 2026-12-18 13:25Z by report-2.6.2-2026-10-19 (coverage refresh; desk range forecasts are scored hourly (range-score.yml, reports/range.md), research designs run in the 6-hourly lab (reports/research.md), other registered forecasts are scored in the weekly report). Input cutoff: 2026-12-18 13:00Z (latest collector run written, collector-2.8-2026-10-04). Research lab: last run 2026-12-18 13:17Z, lab-2.2-2026-09-24. This file is refreshed every 6 hours by the Research lab workflow; if the generation time is older than that, the refresh has stopped.
+Generated 2026-12-18 22:33Z by report-2.6.2-2026-10-19 (coverage refresh; desk range forecasts are scored hourly (range-score.yml, reports/range.md), research designs run in the 6-hourly lab (reports/research.md), other registered forecasts are scored in the weekly report). Input cutoff: 2026-12-18 22:15Z (latest collector run written, collector-2.8-2026-10-04). Research lab: last run 2026-12-18 22:24Z, lab-2.2-2026-09-24. This file is refreshed every 6 hours by the Research lab workflow; if the generation time is older than that, the refresh has stopped.
 
 | Dataset | Latest observation written | Age |
 |---|---|---:|
-| collector runs | 2026-12-18 13:00Z | 25 min |
-| snapshots | 2026-12-18 12:59Z | 26 min |
-| 1-minute prices (BTC perp) | 2026-12-18 13:00Z | 25 min |
-| Deribit options | 2026-12-18 12:59Z | 26 min |
-| Hyperliquid account sample | 2026-12-18 13:00Z | 25 min |
-| Hyperliquid enrichment | 2026-12-18 13:00Z | 25 min |
-| OKX insurance fund | 2026-12-18 08:01Z | 325 min |
-| OKX liquidation orders | 2026-12-18 12:59Z | 26 min |
-| research lab (lab-2.2-2026-09-24) | 2026-12-18 13:17Z | 8 min |
+| collector runs | 2026-12-18 22:15Z | 18 min |
+| snapshots | 2026-12-18 22:14Z | 19 min |
+| 1-minute prices (BTC perp) | 2026-12-18 22:15Z | 18 min |
+| Deribit options | 2026-12-18 22:14Z | 19 min |
+| Hyperliquid account sample | 2026-12-18 22:15Z | 18 min |
+| Hyperliquid enrichment | 2026-12-18 22:15Z | 18 min |
+| OKX insurance fund | 2026-12-18 08:01Z | 873 min |
+| OKX liquidation orders | 2026-12-18 22:14Z | 19 min |
+| research lab (lab-2.2-2026-09-24) | 2026-12-18 22:24Z | 9 min |
 
 ## 1. Collection health
-676 routine runs in window, by trigger: schedule 16, workflow_dispatch 660.
+676 routine runs in window, by trigger: schedule 17, workflow_dispatch 659.
 
 | Cadence period (UTC) | Schedule | Nominal slots | Scheduled starts | Snapshot coverage | Degraded snapshots |
 |---|---|---:|---|---|---:|
-| 2026-12-11 13:25Z → 2026-12-18 13:25Z | `7,22,37,52 * * * *` | 670 | 16 (2%) | 668/669 slot intervals; 2 not yet assessed (after the input cutoff) | 3/676 |
+| 2026-12-11 22:33Z → 2026-12-18 22:33Z | `7,22,37,52 * * * *` | 671 | 17 (3%) | 669/670 slot intervals; 1 not yet assessed (after the input cutoff) | 3/676 |
 Starts are counted, never matched to slots: GitHub starts scheduled runs late by an unrecorded amount and can drop them, so a start time does not identify its slot (edges can shift a count by one). Slots in the last 20 minutes are not yet due. Manual runs never count as scheduled starts; they do count toward snapshot coverage, which measures data held rather than scheduler behaviour.
-Input cutoff 2026-12-18 12:58Z; report clock 2026-12-18 13:25Z: wall-clock lag 27 min. Lag is not a collection gap; intervals after the cutoff are not yet assessed (refresh the inputs to assess them).
+Input cutoff 2026-12-18 22:13Z; report clock 2026-12-18 22:33Z: wall-clock lag 20 min. Lag is not a collection gap; intervals after the cutoff are not yet assessed (refresh the inputs to assess them).
 Actual interval between scheduled starts under the current 15-minute cadence (min): median 454.9, p90 1178.0, max 1285.3.
 Actual interval between stored snapshots, all triggers (min): median 15.0, p90 15.5, max 25.7.
 Runtime per routine run (s): median 108, p90 118, max 154; 0 run(s) reached the network budget.
-Rate-limit incidents: www.deribit.com 3054 across 676 run(s) that record them (2.6+); Hyperliquid accounts retried after a 429: 0.
+Rate-limit incidents: www.deribit.com 3049 across 676 run(s) that record them (2.6+); Hyperliquid accounts retried after a 429: 0.
 
 | Source | OK / observed | Latest status |
 |---|---:|---|
@@ -66,51 +66,51 @@ Counts are unique timestamps per instrument; gaps are not independent research s
 
 | Series / instrument | First | Last | Unique rows | Missing intervals | Duplicate rows |
 |---|---|---|---:|---:|---:|
-| binance_funding_settled / BTCUSDC | 2026-06-25 00:00Z | 2026-12-18 08:00Z | 530 | variable cadence | 0 |
-| binance_funding_settled / BTCUSDT | 2026-06-25 00:00Z | 2026-12-18 08:00Z | 530 | variable cadence | 0 |
-| binance_globalLongShortAccountRatio_1h | 2026-08-22 19:00Z | 2026-12-18 12:00Z | 2826 | 0 | 0 |
-| binance_globalLongShortAccountRatio_5m | 2026-08-22 18:40Z | 2026-12-18 12:50Z | 33915 | 0 | 0 |
-| binance_openInterestHist_1h | 2026-08-22 19:00Z | 2026-12-18 12:00Z | 2824 | 2 | 0 |
-| binance_openInterestHist_5m | 2026-08-22 18:40Z | 2026-12-18 12:50Z | 33899 | 16 | 0 |
-| binance_takerlongshortRatio_1h | 2026-08-22 18:00Z | 2026-12-18 11:00Z | 2826 | 0 | 0 |
-| binance_takerlongshortRatio_5m | 2026-08-22 18:40Z | 2026-12-18 12:50Z | 33915 | 0 | 0 |
-| binance_topLongShortAccountRatio_1h | 2026-08-22 19:00Z | 2026-12-18 12:00Z | 2826 | 0 | 0 |
-| binance_topLongShortAccountRatio_5m | 2026-08-22 18:40Z | 2026-12-18 12:50Z | 33915 | 0 | 0 |
-| binance_topLongShortPositionRatio_1h | 2026-08-22 19:00Z | 2026-12-18 12:00Z | 2826 | 0 | 0 |
-| binance_topLongShortPositionRatio_5m | 2026-08-22 18:45Z | 2026-12-18 12:50Z | 33914 | 0 | 0 |
+| binance_funding_settled / BTCUSDC | 2026-06-25 00:00Z | 2026-12-18 16:00Z | 531 | variable cadence | 0 |
+| binance_funding_settled / BTCUSDT | 2026-06-25 00:00Z | 2026-12-18 16:00Z | 531 | variable cadence | 0 |
+| binance_globalLongShortAccountRatio_1h | 2026-08-22 19:00Z | 2026-12-18 22:00Z | 2836 | 0 | 0 |
+| binance_globalLongShortAccountRatio_5m | 2026-08-22 18:40Z | 2026-12-18 22:05Z | 34026 | 0 | 0 |
+| binance_openInterestHist_1h | 2026-08-22 19:00Z | 2026-12-18 22:00Z | 2834 | 2 | 0 |
+| binance_openInterestHist_5m | 2026-08-22 18:40Z | 2026-12-18 22:05Z | 34010 | 16 | 0 |
+| binance_takerlongshortRatio_1h | 2026-08-22 18:00Z | 2026-12-18 21:00Z | 2836 | 0 | 0 |
+| binance_takerlongshortRatio_5m | 2026-08-22 18:40Z | 2026-12-18 22:05Z | 34026 | 0 | 0 |
+| binance_topLongShortAccountRatio_1h | 2026-08-22 19:00Z | 2026-12-18 22:00Z | 2836 | 0 | 0 |
+| binance_topLongShortAccountRatio_5m | 2026-08-22 18:40Z | 2026-12-18 22:05Z | 34026 | 0 | 0 |
+| binance_topLongShortPositionRatio_1h | 2026-08-22 19:00Z | 2026-12-18 22:00Z | 2836 | 0 | 0 |
+| binance_topLongShortPositionRatio_5m | 2026-08-22 18:45Z | 2026-12-18 22:05Z | 34025 | 0 | 0 |
 | deribit_dvol_1h | 2026-05-25 18:00Z | 2026-11-20 18:00Z | 4297 | 0 | 3 |
-| okx_acct_ratio_1h | 2026-08-23 19:00Z | 2026-12-18 11:00Z | 2801 | 0 | 0 |
-| okx_funding_settled | 2026-06-22 08:00Z | 2026-12-18 08:00Z | 538 | variable cadence | 0 |
-| okx_index_1h | 2026-05-25 19:00Z | 2026-12-18 11:00Z | 4961 | 0 | 0 |
-| okx_mark_1h | 2026-05-25 19:00Z | 2026-12-18 11:00Z | 4961 | 0 | 0 |
+| okx_acct_ratio_1h | 2026-08-23 19:00Z | 2026-12-18 21:00Z | 2811 | 0 | 0 |
+| okx_funding_settled | 2026-06-22 08:00Z | 2026-12-18 16:00Z | 539 | variable cadence | 0 |
+| okx_index_1h | 2026-05-25 19:00Z | 2026-12-18 21:00Z | 4971 | 0 | 0 |
+| okx_mark_1h | 2026-05-25 19:00Z | 2026-12-18 21:00Z | 4971 | 0 | 0 |
 
 ## 3. Forced-flow retention and revision
-292688 distinct liquidation observations; 90 retained boundary probes.
+295609 distinct liquidation observations; 90 retained boundary probes.
 - 2026-12-14 00:13Z: 1.0 days, 21 pages (observed source boundary).
 - 2026-12-15 00:13Z: 1.0 days, 40 pages (observed source boundary).
 - 2026-12-16 00:13Z: 0.97 days, 63 pages (observed source boundary).
 - 2026-12-17 00:13Z: 1.0 days, 58 pages (observed source boundary).
 - 2026-12-18 00:13Z: 1.0 days, 47 pages (observed source boundary).
-Observed later revision after first live capture: n=70 active hours; mean 9.4%. Requires a covering follow-up at least six hours after close; latest stored totals are not guaranteed final.
+Observed later revision after first live capture: n=66 active hours; mean 9.7%. Requires a covering follow-up at least six hours after close; latest stored totals are not guaranteed final.
 
 ## 3b. Forward-only books (requirement 50)
 Value starts on the first stored run; no source retains these books.
-- Deribit BTC options, per-strike OI: 673 stored snapshots in 168 distinct hours from 2026-12-11 13:28Z to 2026-12-18 12:58Z; latest 875 strikes with OI; 0 degraded snapshot(s).
-- Hyperliquid BTC position map: 676 stored snapshots in 168 distinct hours from 2026-12-11 13:28Z to 2026-12-18 12:58Z; latest 28 BTC positions in top 190; 0 degraded snapshot(s).
+- Deribit BTC options, per-strike OI: 673 stored snapshots in 169 distinct hours from 2026-12-11 22:43Z to 2026-12-18 22:13Z; latest 898 strikes with OI; 0 degraded snapshot(s).
+- Hyperliquid BTC position map: 676 stored snapshots in 169 distinct hours from 2026-12-11 22:43Z to 2026-12-18 22:13Z; latest 19 BTC positions in top 190; 0 degraded snapshot(s).
 
 ## 3c. Research datasets (collector 2.7)
 Coverage of stored inputs only. These are samples and summaries, not trading results.
-- binance_klines_1m_BTCUSDT_perp: 10052 bars 2026-12-11 13:26Z → 2026-12-18 12:57Z; 0 missing minutes inside the span.
-- binance_markklines_1m_BTCUSDT_perp: 10052 bars 2026-12-11 13:26Z → 2026-12-18 12:57Z; 0 missing minutes inside the span.
-- binance_klines_1m_BTCUSDT_spot: 10052 bars 2026-12-11 13:26Z → 2026-12-18 12:57Z; 0 missing minutes inside the span.
-- binance_klines_1m_ETHUSDT_perp: 10052 bars 2026-12-11 13:26Z → 2026-12-18 12:57Z; 0 missing minutes inside the span.
-- binance_klines_1m_SOLUSDT_perp: 10052 bars 2026-12-11 13:26Z → 2026-12-18 12:57Z; 0 missing minutes inside the span.
-- Deribit options schema 2: 673 runs; latest 875 with OI, 129 zero OI, 0 absent, 0 past expiry; panel 7/12 tickers; 5 failed or out of time; metadata cached.
-- Deribit hourly quote records: 167.
-- Hyperliquid sample v2: 676 snapshots; account checks by state ok_btc 15983, ok_flat 103110, ok_other 9347; fixed cohort F-hl-sample-v2-1790195337162 (100), rotating 90 per run.
-- Hyperliquid enrichment requests: fills ok 387, ledger ok 1063, twap not_attempted 2, twap ok 5308.
+- binance_klines_1m_BTCUSDT_perp: 10059 bars 2026-12-11 22:34Z → 2026-12-18 22:12Z; 0 missing minutes inside the span.
+- binance_markklines_1m_BTCUSDT_perp: 10059 bars 2026-12-11 22:34Z → 2026-12-18 22:12Z; 0 missing minutes inside the span.
+- binance_klines_1m_BTCUSDT_spot: 10059 bars 2026-12-11 22:34Z → 2026-12-18 22:12Z; 0 missing minutes inside the span.
+- binance_klines_1m_ETHUSDT_perp: 10059 bars 2026-12-11 22:34Z → 2026-12-18 22:12Z; 0 missing minutes inside the span.
+- binance_klines_1m_SOLUSDT_perp: 10059 bars 2026-12-11 22:34Z → 2026-12-18 22:12Z; 0 missing minutes inside the span.
+- Deribit options schema 2: 673 runs; latest 898 with OI, 110 zero OI, 0 absent, 0 past expiry; panel 7/12 tickers; 5 failed or out of time; metadata cached.
+- Deribit hourly quote records: 168.
+- Hyperliquid sample v2: 676 snapshots; account checks by state ok_btc 16022, ok_flat 103089, ok_other 9329; fixed cohort F-hl-sample-v2-1790195337162 (100), rotating 90 per run.
+- Hyperliquid enrichment requests: fills ok 397, ledger ok 1073, twap not_attempted 2, twap ok 5288.
 - OKX insurance fund rows: liquidation_balance_deposit 7.
-- Research lab: 13 runs in window; latest 2026-12-18 13:17Z: exploratory 1, under prospective evaluation 4 (statuses per design; see reports/research.md).
+- Research lab: 13 runs in window; latest 2026-12-18 22:24Z: exploratory 1, under prospective evaluation 4 (statuses per design; see reports/research.md).
 
 ## 4. Forecast registry
 Not run in the coverage refresh (scoring writes evidence); see the weekly report reports/2026-12-14.md.
@@ -123,9 +123,9 @@ Human review required before changing the skill package.
 - Review measured liquidation retention: latest probe 1.0 days. This is not a guarantee of future availability.
 
 ## 7. Alerts
-- Collector stale: last scheduled run 2026-12-18 08:52Z, over 90 minutes before this report.
-- history deribit_dvol_1h: 676/676 routine run(s), 2026-12-11 13:28Z → 2026-12-18 12:58Z; latest: DVOL: incomplete DVOL day; checkpoint retained
-- rate limit www.deribit.com: 673/676 routine run(s), 2026-12-11 13:28Z → 2026-12-18 12:58Z; latest: 5 rate-limited response(s)
+- Collector stale: last scheduled run 2026-12-18 15:26Z, over 90 minutes before this report.
+- history deribit_dvol_1h: 676/676 routine run(s), 2026-12-11 22:43Z → 2026-12-18 22:13Z; latest: DVOL: incomplete DVOL day; checkpoint retained
+- rate limit www.deribit.com: 673/676 routine run(s), 2026-12-11 22:43Z → 2026-12-18 22:13Z; latest: 5 rate-limited response(s)
 - snapshot deribit: 3/676 routine run(s), 2026-12-15 09:14Z → 2026-12-15 09:43Z; latest: RuntimeError: HTTP 503; deadline reached; absent from the latest run
 - forward book deribit_options: 3/676 routine run(s), 2026-12-15 09:14Z → 2026-12-15 09:43Z; latest: RuntimeError: HTTP 503; absent from the latest run
 - binance_openInterestHist_1h: 2 missing intervals; retry backfill while source retention permits.
