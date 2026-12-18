@@ -1,3 +1,39 @@
+# Revision 2.32.0 — 2026-12-03 RC1E: the range stream's successor for release-calendar coverage
+
+Decision: operator-delegated Nov 30 2026 (calendar successor = option 1 of `docs/proposals/2026-11-30-calendar-successor.md`).
+Base `main` at `c2549faa`. **No frozen identity changed**: `desk/` and the frozen calendar are untouched (the market
+studies' identity shows 0 drifted files); RC1D's code, records, eligibility and clock are unchanged and it continues to
+be scored as registered.
+
+- **RC1E** (`research_tools/range_rc1e.py`, rc1e-1.0.0; contract `RC1E/contract-rc1e-1.0.0/1fdffd8df682`, successor of
+  `RC1D/contract-12.0.0/175a4dd4c6c0`). RC1D with one change: release times come from the frozen desk calendar (pinned by
+  hash) merged with dated current calendars through `research_tools/release_calendar.py`, each admitted only when
+  retrieved at or before the decision and no older than 35 days there. Where RC1D answers "no release" past its
+  coverage, RC1E makes no forecast: a decision whose feature interval is not covered by every family is recorded as
+  `abstained` with the reason. Windows, inputs, model, fit procedure, point rule, quantiles, baseline and losses are
+  RC1D's, imported from the frozen modules.
+- **Registration**: `streams/range-rc1e/registration.json` names the contract, its spec hash, the predecessor and the
+  exact module bytes accepted; the job refuses to forecast from any other bytes. RC1E's clock starts at its first
+  forecast registered and confirmed before its window after this is on main; nothing is backfilled.
+- **Own files**: fits `streams/range-rc1e/fits/`, input bundles `streams/range-rc1e/inputs/`, content-addressed
+  calendars `streams/range-rc1e/calendars/`, `state/range_rc1e_{attempts,publications,scoring}.jsonl`,
+  `reports/range_rc1e{.md,_status.json}`. Records share the registry as `range-rc1e-<h>-<decision>` (attempt keys
+  `rc1e:<decision>#<run>`).
+- **Scorer** (`scoring.py`): RC1E records get RC1D's semantic validation (with RC1E's contract id) and RC1D's
+  eligibility rule, read from RC1E's own publication log - so the report's generic pass cannot score an RC1E record
+  that was not published before its window.
+- **Workflows**: `range.yml` runs RC1E's tests, monthly fit and forecast after RC1D, and confirms after RC1D's
+  confirmation; `range-score.yml` scores RC1E after RC1D. Every RC1E step is `continue-on-error` and outside the run's
+  pass/fail. `scripts/writers.json` lists RC1E's outputs.
+- **Evidence** (`regression/test_range_rc1e.py`, 17 tests): on December data RC1E reproduces RC1D exactly - the RC1E
+  December fit has identical coefficients and the six most recent RC1D 72h forecasts rebuilt as RC1E have identical
+  events (control); for the Jan 5 2027 16:00Z decision with a fresh calendar only the windows holding the Jan 8
+  payrolls change; with the Nov 30 calendar expired that decision is abstained, never forecast; register, confirm,
+  replay and score run end to end under RC1D's eligibility; an unconfirmed record is not scored by the generic pass.
+- **Dependencies**: the current calendar (`calendars/current_calendar.json`, retrieved Nov 30) expires Jan 4 2027 00:30Z;
+  until it is re-verified and re-dated RC1E abstains from Jan 4. The package does not read RC1E yet
+  (`desk/range_reader.py` reads RC1D only; changing it is a frozen-identity change).
+
 # Revision 2.31.0 — 2026-11-30 the Nov 29 review: PS1 lifecycle, the Dec 1 cutover check, calendar shadow, state-v1 rule
 
 Review evidence: the independent review of Nov 29 2026 (pin `7f76730b`). Base `main` at `7a3aeaef`. No frozen study,

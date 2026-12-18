@@ -240,6 +240,12 @@ def score_registry(base, now, report_version, fetch=fetch_bars, only_prefix=None
     for row in read_rows(base / "state/range_publications.jsonl"):
         if isinstance(row, dict) and isinstance(row.get("attempt"), str):
             publications.setdefault(row["attempt"], row)        # first confirmation wins; malformed rows unused
+    rc1e = None
+    rc1e_pubs = {}
+    if (base / "state/range_rc1e_publications.jsonl").exists() or any(
+            str(k).startswith("range-rc1e-") for k in read_json(base / "state/forecast_manifest.json", {})):
+        from research_tools import range_rc1e as rc1e            # RC1E (repo 2.32): RC1D's rule, its own files
+        rc1e_pubs = rc1e.publications(base)
     def reader(name):
         return [r for p in sorted((base / "data/series" / name).glob("*.jsonl")) for r in read_rows(p)]
     integrity = []
@@ -256,21 +262,25 @@ def score_registry(base, now, report_version, fetch=fetch_bars, only_prefix=None
         # Desk range stream (2.15): prospective eligibility also needs durable publication confirmed before
         # the window starts. Local freezing time alone never qualifies a forecast.
         attempt = entry.get("attempt")
-        pub = publications.get(attempt) if isinstance(attempt, str) else None
+        is_rc1e = fc["id"].startswith("range-rc1e-")
+        pub = (rc1e_pubs if is_rc1e else publications).get(attempt) if isinstance(attempt, str) else None
         is_rc1d = fc["id"].startswith("range-rc1d-")
-        rc1d_errors = _contract().validate_rc1d(fc, fc["id"], entry, pub) if is_rc1d else []
+        if is_rc1e and rc1e is None:
+            from research_tools import range_rc1e as rc1e
+        rc1d_errors = (_contract().validate_rc1d(fc, fc["id"], entry, pub) if is_rc1d
+                       else rc1e.validate(fc, fc["id"], entry, pub) if is_rc1e else [])
         if rc1d_errors:
             rec = {"id": fc["id"], "forecast_sha256": entry["sha256"], "registered": rat, "start": start, "horizon": end,
                    "status": "integrity failure — not scored", "reason": "; ".join(rc1d_errors)[:500], "scored": now}
             append_unique(base / "registry/scores.jsonl", [rec], lambda r: (r["id"], r.get("forecast_sha256")))
             records.append(rec)
             new.append(rec)
-            alerts.append(f"{fc['id']}: RC1D record fails semantic validation: {rec['reason']}")
+            alerts.append(f"{fc['id']}: {'RC1E' if is_rc1e else 'RC1D'} record fails semantic validation: {rec['reason']}")
             if attempts is not None:
                 attempts.append({"id": fc["id"], "outcome": "not-scored", "reason": rec["status"]})
             continue
-        if is_rc1d:
-            # One eligibility rule with the reader (desk/range_contract.eligibility).
+        if is_rc1d or is_rc1e:
+            # One eligibility rule with the reader (desk/range_contract.eligibility); RC1E keeps RC1D's rule.
             elig, _why = _contract().eligibility(start, entry, pub, now)
             status = {"late-registration": "late registration — not scored",
                       "late-publication": "late publication — not scored",

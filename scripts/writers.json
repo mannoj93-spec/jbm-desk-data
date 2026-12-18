@@ -11,13 +11,15 @@
       "workflow": ".github/workflows/range.yml",
       "allow": ["registry/", "state/forecast_manifest.json", "state/registered.json", "state/range_attempts.jsonl",
                 "state/range_publications.jsonl", "state/range_runs.jsonl", "desk/fits/", "desk/inputs/",
-                "reports/range.md", "reports/range_status.json"],
-      "add_only": ["^desk/calendars/[0-9a-f]{64}\\.csv$"]
+                "reports/range.md", "reports/range_status.json",
+                "streams/range-rc1e/fits/", "streams/range-rc1e/inputs/", "state/range_rc1e_attempts.jsonl",
+                "state/range_rc1e_publications.jsonl", "reports/range_rc1e.md", "reports/range_rc1e_status.json"],
+      "add_only": ["^desk/calendars/[0-9a-f]{64}\\.csv$", "^streams/range-rc1e/calendars/[0-9a-f]{64}\\.json$"]
     },
     "range-score": {
       "workflow": ".github/workflows/range-score.yml",
       "allow": ["registry/scores.jsonl", "registry/evidence/", "state/range_scoring.jsonl", "reports/range.md",
-                "reports/range_status.json"]
+                "reports/range_status.json", "state/range_rc1e_scoring.jsonl", "reports/range_rc1e.md", "reports/range_rc1e_status.json"]
     },
     "streams": {
       "workflow": ".github/workflows/research-streams.yml",

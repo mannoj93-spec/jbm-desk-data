@@ -1,0 +1,53 @@
+{
+ "calendar": {
+  "consumer": "research_tools/release_calendar.py calendar-1.0.0",
+  "consumer_sha256": "12452e0117a848d7c1d89173dee9c951bdd148398c5fb030e4c43b5ad6b10261",
+  "current": "calendars/current_calendar.json",
+  "frozen": {
+   "path": "desk/releases_2020_2026.csv",
+   "sha256": "f7f1fd69f98d05b0ea5f587327fb31727dff707119ced7a0ad613ca0b2375074"
+  },
+  "max_age_days": 35
+ },
+ "changes": "a new module version is accepted only by appending it to `modules` with its reason, in a reviewed change",
+ "clock": "RC1E's prospective record starts at its first forecast that is registered and whose publication is confirmed before its window starts, after this registration is on main. No RC1E forecast exists before that; nothing is backfilled, and RC1D forecasts are never relabelled as RC1E.",
+ "contract": {
+  "baseline": "B0 persistence on the same window",
+  "calendar_coverage": "no forecast unless every family (CPI, NFP, PPI, FOMC) covers [decision, max(decision + 24h, 72h window end)); otherwise the decision is recorded as abstained",
+  "coherence": "none applied; violations reported",
+  "evaluated": "none (prospective only); its own clock from its first eligible forecast",
+  "features": "range_model.features_at at the decision; Saturday/Sunday time shares and release count over [start, end)",
+  "fit": "RC1D's monthly fit procedure on RC1D's retained history, with RC1E's calendar as of the month start",
+  "id": "RC1E",
+  "input_cutoff": "4H bars with close <= decision; DVOL candles with available_at <= decision (stale > 6h = missing); calendar = the frozen desk calendar (sha256 f7f1fd69f98d) merged with current calendars retained by content hash, each admitted only when retrieved at or before the decision and no older than 35 days there (release_calendar calendar-1.0.0)",
+  "losses": "abs_error_log_lr and qlike on the point; pinball and covered_80 on the quantiles",
+  "model_spec_sha256": "ae6aa254c786d2dd6045fab098c4237dbe8bcc07d6626d20617366d386ff687d",
+  "point": "ln(lr) = OLS fitted value p (B2) or b0 (B0); registered as point = exp(p)",
+  "quantiles": "exp(point + fit-residual 10/50/90 quantiles), sorted",
+  "selected": {
+   "24h": "B2",
+   "4h": "B2",
+   "72h": "B2"
+  },
+  "splits": "decision >= period start and target maturity <= period end",
+  "successor_of": "RC1D/contract-12.0.0/175a4dd4c6c0",
+  "target": "ln(max high / min low) over [start, end); Binance BTCUSDT perp last price",
+  "version": "contract-rc1e-1.0.0",
+  "window": "first 5-minute boundary >= preparation + 5 min"
+ },
+ "contract_id": "RC1E/contract-rc1e-1.0.0/1fdffd8df682",
+ "decision": "Operator-delegated decision of Nov 30 2026 (calendar successor = RC1E; docs/proposals/2026-11-30-calendar-successor.md, option 1). Needed before the 72h window decided 2027-01-05T16:00Z.",
+ "modules": [
+  {
+   "path": "research_tools/range_rc1e.py",
+   "sha256": "8551673594c51de3bcf1a29bcf453d161269c1617bbc290b4d4691f6e1bd79db",
+   "version": "rc1e-1.0.0"
+  }
+ ],
+ "predecessor": {
+  "contract_id": "RC1D/contract-12.0.0/175a4dd4c6c0",
+  "status": "unchanged; scored as registered; its O21/RC1 evidence does not transfer to RC1E"
+ },
+ "schema": "range-contract-registration/1",
+ "spec_sha256": "1fdffd8df6823625c6d4bb539694393c2acf7c4c7c8d009c11ac50ce1c36c6a2"
+}

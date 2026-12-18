@@ -678,3 +678,13 @@ adopting any conclusion. No trading-performance claims are made by this release.
 - Calendar shadow: `python scripts/calendar_shadow.py --ahead-days 45` (read-only).
 - DIR1 shadow: `python scripts/dir1_shadow.py --end <ISO> --hours 24` (fixture mode, temporary folder).
 - Descriptive diagnostics: `python scripts/diagnostics_nov29.py`.
+
+## RC1E range stream (2.32.0)
+
+RC1E (`research_tools/range_rc1e.py`) runs inside the range workflows after RC1D and never gates it. Read
+`reports/range_rc1e_status.json`: `registration.ok`, attempts by state (`frozen`, `published`, `abstained`, `failed`),
+scores by status, and the calendar's `forecastable_until_utc`. `abstained` with a calendar reason means the current
+calendar does not cover the decision: re-verify the schedules, update `calendars/current_calendar.json` (and the
+package's copy) with a new `retrieved_utc`, and RC1E resumes at the next decision. A changed RC1E module refuses to
+forecast until `streams/range-rc1e/registration.json` accepts its bytes (append to `modules` with the reason).
+Commands: `python -m research_tools.range_rc1e refit|forecast|confirm|score|status|replay <id>`.
