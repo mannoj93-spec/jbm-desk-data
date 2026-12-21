@@ -1,6 +1,6 @@
 # Release calendar past December 2026: shadow evidence and the migration decision
 
-Status: **proposed, not adopted**. Repo 2.31.0, Nov 29 2026 review item D2. Nothing here changes a registered
+Status: **decided Nov 30 2026 (operator-delegated): option 1, RC1E - implemented in repo 2.32.0 (`research_tools/range_rc1e.py`)**. Previously: proposed, not adopted. Repo 2.31.0, Nov 29 2026 review item D2. Nothing here changes a registered
 forecast, the frozen calendar, the range job or any study identity.
 
 ## What uses which calendar

@@ -43,6 +43,11 @@ jobs:
             PYTHONDONTWRITEBYTECODE=1 python "$t"
             echo "::endgroup::"
           done
+      - name: Production test gates against next month's files
+        # Repo 2.32.1: Dec 1-21 2026 a gate that passed here stopped the market studies when December's refit file
+        # was added. docs/incidents/2026-12-01-market-studies-gate.md
+        if: matrix.shard == 2
+        run: python scripts/rehearse_month_boundary.py
       - name: O21 reanalysis replay
         if: matrix.shard == 1
         run: python desk/research/o21_reanalysis.py verify

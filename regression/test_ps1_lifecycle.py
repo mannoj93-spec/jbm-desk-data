@@ -54,6 +54,19 @@ class NovemberSequence(unittest.TestCase):
         self.base = copy_base()
         self.addCleanup(shutil.rmtree, self.base, True)
         self.ledger = self.base / "streams/ps1/lifecycle.jsonl"
+        # The ledger as it stood before the reconciler ran in production (Nov 30 2026 16:28Z): the append-only file's
+        # prefix up to its first reconciliation row. These tests are about that sequence, not today's file.
+        lines = self.ledger.read_text().splitlines(keepends=True)
+        cut = next((i for i, line in enumerate(lines) if '"reconciler"' in line), len(lines))
+        self.ledger.write_text("".join(lines[:cut]))
+
+    def test_production_appended_exactly_one_correction_row(self):
+        rows = U.lifecycle_rows(ROOT, "streams/ps1", KEY)
+        fixes = [r for r in rows if r.get("reconciler")]
+        if not fixes:
+            raise unittest.SkipTest("the reconciler has not run in this checkout's history")
+        self.assertEqual(len(fixes), 1)
+        self.assertEqual((fixes[0]["effective_ms"], fixes[0]["state"]), (RESUME_MS, "active"))
 
     def test_the_frozen_file_order_reads_paused_and_the_replay_reads_active(self):
         p = L.plan(self.base, KEY)

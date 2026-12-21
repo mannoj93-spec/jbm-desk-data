@@ -4,8 +4,10 @@ time, and agrees with every registered forecast window inside coverage."""
 import datetime as dt
 import hashlib
 import json
+import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from research_tools import release_calendar as K
 from scripts import calendar_shadow as S
@@ -33,7 +35,15 @@ class Shadow(unittest.TestCase):
         self.assertEqual(c["counts"]["disagree"], 0, c["differences"][:3])
 
     def test_the_first_window_whose_release_terms_would_be_wrong(self):
-        fwd = S.ahead(dt.datetime(2026, 11, 30, 14, tzinfo=UTC), 45)
+        # Repo 2.32.1: asked with the overlay as it was retrieved on Nov 30, so re-verifying the shipped file (Dec 21,
+        # and every month after) does not change what this test asks.
+        doc = json.loads(S.CURRENT.read_text())
+        doc["retrieved_utc"] = "2026-11-30T00:30:00Z"
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "current_calendar.json"
+            p.write_text(json.dumps(doc))
+            with patch.object(S, "CURRENT", p):
+                fwd = S.ahead(dt.datetime(2026, 11, 30, 14, tzinfo=UTC), 45)
         first = next(x for x in fwd if x["features_differ"])
         self.assertEqual((first["decision_utc"], first["horizon"], first["shadow_events"]),
                          ("2027-01-05T16:00:00Z", "72h", ["2027-01-08T13:30:00Z"]))

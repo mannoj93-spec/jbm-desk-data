@@ -46,7 +46,11 @@ jobs:
         with:
           python-version: '3.12'
       - name: Verify the study runtime
-        run: python -m unittest regression.test_market_studies regression.test_state_v2 regression.test_options_pilot regression.test_research_repairs regression.test_options_30d -v
+        # Repo 2.32.1: only tests of the code this job runs. The range-source repair tests (class SourceRepair) read the
+        # monthly refit files that the range job adds on the 1st; from Dec 1 to Dec 21 2026 they failed here and no study
+        # step ran. They stay in the pull-request suite. regression/test_month_boundary.py runs this command, and every
+        # other production test command, against next month's files.
+        run: python -m unittest regression.test_market_studies regression.test_state_v2 regression.test_options_pilot regression.test_options_30d regression.test_research_repairs.Precision regression.test_research_repairs.HealthIsolation -v
       - name: Prepare immutable opportunities and training artifacts
         id: prepare
         run: python -m research_tools.market_studies prepare

@@ -36,7 +36,7 @@ sys.path.insert(0, str(ROOT))
 import schema  # noqa: E402
 import storage  # noqa: E402
 
-VERSION = "series-cutover-check-1.0.0"
+VERSION = "series-cutover-check-1.0.1"
 CUT = schema.ms("2026-12-01T00:00:00Z")
 M5 = 5 * schema.MINUTE
 NAMES = tuple(f"binance_{ep}_5m" for ep in ("globalLongShortAccountRatio", "topLongShortAccountRatio",
@@ -105,7 +105,8 @@ def inspect(base, name, now_ms, window_h=2):
     out["last_monthly_row"], out["first_daily_row"] = boundary(monthly_last), boundary(daily_first)
 
     lo, hi = CUT - window_h * schema.H, CUT + window_h * schema.H
-    published_through = min(hi, now_ms - 2 * M5)                       # stamps newer than this may not exist yet
+    # the window is [lo, hi): 1.0.0 also asked for the stamp AT hi and so reported a gap on complete data (Dec 21 2026)
+    published_through = min(hi - M5, now_ms - 2 * M5)                  # stamps newer than this may not exist yet
     stamps = sorted(t for (t, _s) in by_key if lo <= t < hi)
     grid = set(range(lo, published_through - published_through % M5 + 1, M5)) if published_through >= lo else set()
     out["gaps_utc"] = [iso(t) for t in sorted(grid - set(stamps))]

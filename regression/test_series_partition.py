@@ -55,7 +55,9 @@ class Collection(unittest.TestCase):
     def collect(self, tmp, stamps, nows):
         ck = None
         for now in nows:
+            # observed_at is the simulated run's time, not the wall clock: the reader's cutoff below is simulated too
             with patch.object(collector, "BASE", tmp), patch.object(collector, "NOW", now), \
+                 patch.object(collector.time, "time", return_value=now / 1000), \
                  patch.object(collector, "get", side_effect=fake_binance([t for t in stamps if t <= now], M5)):
                 rows, err, _ = collector.binance_futures_data(NAME, "x", "5m", ["buySellRatio"], ck)
                 self.assertIsNone(err)

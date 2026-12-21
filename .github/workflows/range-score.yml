@@ -57,6 +57,10 @@ jobs:
         id: score
         continue-on-error: true
         run: python desk/range_job.py score
+      - name: Score matured RC1E forecasts (repo 2.32.0; never changes the RC1D outcome)
+        id: rc1e_score
+        continue-on-error: true
+        run: python -m research_tools.range_rc1e score
       - name: Persist scores, evidence, the scoring log and the status
         if: always()
         env:
@@ -65,7 +69,7 @@ jobs:
           DESK_META_TOKEN: ${{ github.token }}             # authenticated host-key lookup (scripts/github_host_keys.py)
           COMMIT_MESSAGE: Range scores
           PERSIST_BUDGET_S: '120'
-        run: bash scripts/commit_push.sh registry/scores.jsonl registry/evidence state/range_scoring.jsonl reports/range.md reports/range_status.json
+        run: bash scripts/commit_push.sh registry/scores.jsonl registry/evidence state/range_scoring.jsonl reports/range.md reports/range_status.json state/range_rc1e_scoring.jsonl reports/range_rc1e.md reports/range_rc1e_status.json
       - name: Fail if scoring failed
         if: steps.score.outcome == 'failure'
         run: exit 1
