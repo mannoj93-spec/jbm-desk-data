@@ -1,3 +1,24 @@
+# Revision 2.32.1 — 2026-12-21 the market studies' start-up gate, a month-boundary rehearsal, the calendar re-verified
+
+On top of 2.32.0 in the same pull request (#75). **The market studies have recorded nothing since Dec 1 00:04Z**; this
+revision is what restarts them. Record: `docs/incidents/2026-12-01-market-studies-gate.md`. No file under `desk/` is
+changed except an appended deployment log, and no protocol, registration, contract or clock moves; missed
+opportunities stay missed.
+
+- **Gate** (`.github/workflows/market-studies.yml`): only tests of the code the studies run. The `SourceRepair` tests,
+  which read the range job's monthly refit files, stay in the pull-request suite.
+- **Rehearsal** (`scripts/rehearse_month_boundary.py`, `regression/test_month_boundary.py`, a CI step on shard 2): every
+  production test command, read from the workflow files, is run against a copy holding next month's refit, fit and
+  operations files. A planted test that pins the newest month must fail there. All 12 commands pass against 2027-01.
+- **Calendar** (`calendars/current_calendar.json`, byte-identical to package 12.4.28): 47 of 47 rows compared with the
+  BLS CPI, Employment Situation and PPI schedules and the Federal Reserve calendar as read 2026-12-21T11:01Z; none
+  changed. Fresh to 2027-01-25, so RC1E does not abstain on Jan 4. `regression/test_calendar_shadow.py` no longer
+  depends on the shipped file's retrieval date.
+- **Cutover check** (`scripts/check_series_cutover.py` 1.0.1): the window is half-open; 1.0.0 also asked for the stamp
+  at its end and reported a gap on complete data. Production Dec 1-21: state ok, five series, 288 rows on each full day.
+- **Records**: the PR #74 merge with its two production observations and the outage in `desk/deployments.jsonl`; the
+  timer declaration notes that a 60-day token is excluded and a 90-day one would expire Jan 3-5 2027.
+
 # Revision 2.32.0 — 2026-12-03 RC1E: the range stream's successor for release-calendar coverage
 
 Decision: operator-delegated Nov 30 2026 (calendar successor = option 1 of `docs/proposals/2026-11-30-calendar-successor.md`).

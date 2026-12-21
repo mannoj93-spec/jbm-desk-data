@@ -679,6 +679,12 @@ adopting any conclusion. No trading-performance claims are made by this release.
 - DIR1 shadow: `python scripts/dir1_shadow.py --end <ISO> --hours 24` (fixture mode, temporary folder).
 - Descriptive diagnostics: `python scripts/diagnostics_nov29.py`.
 
+## Month-boundary rehearsal (2.32.1)
+
+`python scripts/rehearse_month_boundary.py` runs every production start-up test against next month's files, offline and
+in a temporary copy. It runs on each pull request. Run it by hand after changing a workflow's test command or the
+range job's monthly files. A production gate holds only tests of the code that job runs.
+
 ## RC1E range stream (2.32.0)
 
 RC1E (`research_tools/range_rc1e.py`) runs inside the range workflows after RC1D and never gates it. Read
