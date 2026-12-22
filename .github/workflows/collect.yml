@@ -110,7 +110,10 @@ jobs:
         timeout-minutes: 2
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python health.py --record
+        # Repo 2.33.0: the one-page summary of every service, from the reports as they stand (service_status.py).
+        run: |
+          python health.py --record
+          python service_status.py --write
       - name: Persist completed series and failure diagnostics
         if: always() && steps.yield.outputs.covered != 'true'
         timeout-minutes: 2
@@ -119,7 +122,7 @@ jobs:
           DESK_WRITER: collector                                   # scripts/writers.json: the outputs this job may push
           DESK_META_TOKEN: ${{ github.token }}             # authenticated host-key lookup (scripts/github_host_keys.py)
           PERSIST_BUDGET_S: '100'
-        run: bash scripts/commit_push.sh data state registry/frozen reports/health.json reports/health.md
+        run: bash scripts/commit_push.sh data state registry/frozen reports/health.json reports/health.md reports/service_status.json reports/service_status.md
       - name: Fail after preserving a partial run
         if: steps.collect.outcome == 'failure'
         run: exit 1

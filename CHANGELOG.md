@@ -1,3 +1,30 @@
+# Revision 2.33.0 — 2026-12-22 what has stopped, B1 in time, and RC1E behind the primary
+
+Evidence: the Dec 21 2026 external review, reproduced first. Base `main` after PR #75. **No frozen identity changed**: no file
+under `desk/` is touched except the appended deployment log; no protocol, registration, contract, threshold or clock moves;
+missed opportunities stay missed.
+
+- **One summary** (`service_status.py`, `reports/service_status.{json,md}`, written by the collector's health step): every service
+  judged on structured fields and the reader's own clock as stopped, recovering, degraded, unknown or ok, with since when, what
+  is affected, the last verified success and the next action. A missing, malformed, stale or future-dated report is unknown,
+  never healthy; a healthy collector does not cover for a failed study; misses still inside a 24 h window are told apart from a
+  new failure; state v1 is listed apart. Replayed on Dec 1 02:00Z it names the paired study stopped, 1 h 45 min into the outage.
+- **Incidents** (`--notify`, in `watchdog.yml` on GitHub's schedule and `recovery.yml` on the external timer): one GitHub issue
+  per service from first failure to a verified recovery, escalated once per age step, quiet after an acknowledgement (label or
+  owner comment). **A dry run until the repository variable `SERVICE_NOTIFY` is `live`.** Neither can run when both schedulers are
+  silent (docs/OPERATIONS.md).
+- **Coverage arithmetic** (`research_tools/coverage_budget.py`): what each registered review still needs and the misses it can
+  still afford. Turnover needs 1,753 of 2,191 by 2027-10-24 and can miss 275 more. `feasibility.py` no longer prints negative
+  estimates: a count already met carries its date and why no review follows from it.
+- **B1** (`range.yml`, `scripts/companion_when_ready.py`, `scripts/companion_diagnostics.py`): registered inside the range job once RC1D is
+  persisted. Record and timing tables: `docs/incidents/2026-12-21-b1-late-companions.md`.
+- **RC1E** (`range.yml`) prepares after RC1D is persisted instead of between RC1D's forecast and its publication.
+- **Range evidence** (`scripts/range_evidence.py`): RC1D against persistence at 4 hours from the score ledger, by month and on disjoint
+  windows (exploratory). Through the Dec 21 16:00Z decision: 475 windows, 18.51% lower error; 424 disjoint, 17.47%.
+- **Records**: the PR #75 merge, the studies' resumption and RC1E's first forecasts in `desk/deployments.jsonl`; the timer declaration
+  states the earliest date an unread 90-day token could end.
+- Rollback: revert this pull request. Nothing it writes is read by a frozen module; `reports/service_status.*` can stay.
+
 # Revision 2.32.1 — 2026-12-21 the market studies' start-up gate, a month-boundary rehearsal, the calendar re-verified
 
 On top of 2.32.0 in the same pull request (#75). **The market studies have recorded nothing since Dec 1 00:04Z**; this

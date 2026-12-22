@@ -30,6 +30,8 @@
  "job_title": "JBM recovery dispatcher",
  "token": {
   "expires_utc": null,
+  "earliest_possible_expiry_utc": "2027-01-03T00:00:00Z",
+  "earliest_basis": "arrivals on 2026-12-21 rule out a 60-day token created 2026-10-05 to 2026-10-07; the next standard length, 90 days, ends 2027-01-03 to 2027-01-05",
   "recorded": "not recorded - the operator reads the expiry of the fine-grained token used by this job in GitHub (Settings > Developer settings > Fine-grained tokens) and records it here as YYYY-MM-DDTHH:MM:SSZ",
   "note": "created about 2026-10-05 to 2026-10-07 with an expiry of at most one year; the repository cannot read it. Dispatches were arriving on 2026-12-21, which rules out a 60-day token; a 90-day token would expire 2027-01-03 to 2027-01-05. reports/health.md warns 30 days before a recorded expiry and says 'not recorded' until then.",
   "rotation_checked_utc": null,

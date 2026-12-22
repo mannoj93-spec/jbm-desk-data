@@ -265,7 +265,7 @@ class WiringTests(unittest.TestCase):
                 if "DESK_WRITER:" in step:
                     self.assertIn("DESK_META_TOKEN: ${{ github.token }}", step, wf.name)
                     n += 1
-        self.assertEqual(n, 12)        # + market-study registration and evidence publication
+        self.assertEqual(n, 15)        # 12 + repo 2.33.0: B1 in the range job, RC1E's own publication and its confirmation
 
 
 if __name__ == "__main__":
