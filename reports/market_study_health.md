@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-22T03:18:55.590Z. Integrity: ok.
+Generated 2026-12-22T03:34:38.446Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -8,7 +8,7 @@ Rolling 24-hour counts include closed deadlines plus five minutes for persistenc
 Paused: False
 
 ## Alerts
-- state: 23 consecutive closed opportunities missed
+- state: 24 consecutive closed opportunities missed
 - v1 verification: ok
 - state_v2 verification: ok
 - options_expiry verification: ok
@@ -16,10 +16,10 @@ Paused: False
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-22T03:18:27.304Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-22T03:18:37.779Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-22T03:18:38.461Z
-- options_30d published report: fresh; last successful refresh: 2026-12-22T03:18:49.694Z
+- v1 published report: fresh; last successful refresh: 2026-12-22T03:34:07.401Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-22T03:34:18.568Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-22T03:34:19.254Z
+- options_30d published report: fresh; last successful refresh: 2026-12-22T03:34:31.872Z
 
 ## Coverage
 
@@ -27,10 +27,10 @@ Paused: False
 |---|---:|---:|---:|
 | turnover | 1/6 | 16.7% | 0 |
 | range | 1/6 | 16.7% | 0 |
-| state | 0/23 | 0.0% | 23 |
-| paired | 12/93 | 12.9% | 0 |
-| state_v2 | 3/23 | 13.0% | 0 |
-| stress | 6/47 | 12.8% | 0 |
+| state | 0/24 | 0.0% | 24 |
+| paired | 13/93 | 14.0% | 0 |
+| state_v2 | 4/24 | 16.7% | 0 |
+| stress | 6/46 | 13.0% | 0 |
 | liquidations | 12/92 | 13.0% | 0 |
 | options capture | 23/23 | 100.0% | 0 |
 | options usability rr25_7d | 23/23 | 100.0% | 0 |
@@ -40,11 +40,11 @@ turnover: scheduled 6; recorded 6; recorded on time 1; abstained 0; eligible 1. 
 
 range: scheduled 6; recorded 6; recorded on time 1; abstained 0; eligible 1. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state: scheduled 23; recorded 23; recorded on time 3; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+state: scheduled 24; recorded 24; recorded on time 4; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-paired: scheduled 93; recorded 93; recorded on time 13; abstained 0; eligible 12. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+paired: scheduled 93; recorded 93; recorded on time 14; abstained 0; eligible 13. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state_v2: scheduled 23; recorded 23; recorded on time 0; abstained 0; eligible 3. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+state_v2: scheduled 24; recorded 24; recorded on time 0; abstained 0; eligible 4. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 ## Since recovery deployment
 
@@ -55,9 +55,9 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 |---|---:|---:|
 | turnover | 181/342 | 0 |
 | range | 178/342 | 0 |
-| state | 409/1370 | 0 |
-| paired | 3451/5479 | 3 |
-| stress | 1727/2740 | 1 |
+| state | 409/1371 | 0 |
+| paired | 3452/5480 | 3 |
+| stress | 1727/2740 | 2 |
 | liquidations | 3446/5480 | 4 |
 | options | 461/1370 | 1 |
 
