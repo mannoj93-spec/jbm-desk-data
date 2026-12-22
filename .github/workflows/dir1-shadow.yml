@@ -1,0 +1,47 @@
+name: DIR1 shadow capture
+run-name: DIR1 shadow ${{ inputs.decision || 'next full hour' }}
+# Repo 2.34.0. SHADOW ONLY: DIR1 is prepared, not registered. One run per full hour takes DIR1's three required inputs in time
+# for the hour and records what the frozen panel makes of them (research_tools/dir1_capture.py). It pushes only to the branch
+# dir1-shadow-data - never to main - so it holds no repo-write lock and no other job waits for it, reads it or is moved by it.
+# Started at :42 by the recovery dispatcher, and only while the repository variable DIR1_SHADOW is `on`; it then waits on the
+# runner until two and a half minutes before the hour, so a slow start or a queue costs waiting time, not freshness.
+on:
+  workflow_dispatch:
+    inputs:
+      decision:
+        description: 'The full hour to capture for (ISO, UTC); blank = the next one'
+        required: false
+        type: string
+        default: ''
+permissions:
+  contents: write      # the shadow branch only (Branch refuses main)
+concurrency:
+  group: dir1-shadow
+  cancel-in-progress: false
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          filter: blob:none
+          sparse-checkout: |            # cone mode: root files plus the code this needs; none of the 1.8 GB of records
+            research_tools
+            lab
+            regression
+            research/registrations
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Tests of the capture (refuse to run untested code)
+        run: PYTHONDONTWRITEBYTECODE=1 python -m unittest regression.test_dir1_capture
+      - name: Capture, judge and record this hour
+        env:
+          DIR1_SHADOW_REMOTE: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+          DECISION: ${{ inputs.decision }}
+        run: |
+          args=()
+          if [ -n "$DECISION" ]; then args+=(--decision "$DECISION"); fi
+          python -m research_tools.dir1_capture run "${args[@]}"

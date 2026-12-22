@@ -1,0 +1,221 @@
+{
+ "clocks": {
+  ":00": {
+   "eligible": 6,
+   "median_age_s": {
+    "depth": 1814,
+    "oi": 1200,
+    "perp_window": 1020
+   },
+   "scheduled": 168
+  },
+  ":15": {
+   "eligible": 3,
+   "median_age_s": {
+    "depth": 1815,
+    "oi": 1200,
+    "perp_window": 1020
+   },
+   "scheduled": 168
+  },
+  ":30": {
+   "eligible": 6,
+   "median_age_s": {
+    "depth": 1815,
+    "oi": 1200,
+    "perp_window": 1020
+   },
+   "scheduled": 168
+  },
+  ":45": {
+   "eligible": 8,
+   "median_age_s": {
+    "depth": 1812,
+    "oi": 1200,
+    "perp_window": 1020
+   },
+   "scheduled": 168
+  }
+ },
+ "commit_lag_s": {
+  "clock": "committer time minus observed_at; excludes the push itself",
+  "max": 17.9,
+  "n": 399,
+  "p50": 11.7,
+  "p90": 14.0,
+  "p95": 15.1
+ },
+ "drift": {
+  "2026-09-28": {
+   "eligible": "70/168",
+   "hours_with_prices_landing_just_after": 57,
+   "newest_depth_age_s_p50": 244,
+   "perp_age_s_p50": 540
+  },
+  "2026-10-05": {
+   "eligible": "125/168",
+   "hours_with_prices_landing_just_after": 100,
+   "newest_depth_age_s_p50": 97,
+   "perp_age_s_p50": 180
+  },
+  "2026-10-12": {
+   "eligible": "81/168",
+   "hours_with_prices_landing_just_after": 49,
+   "newest_depth_age_s_p50": 83,
+   "perp_age_s_p50": 180
+  },
+  "2026-10-19": {
+   "eligible": "50/168",
+   "hours_with_prices_landing_just_after": 25,
+   "newest_depth_age_s_p50": 72,
+   "perp_age_s_p50": 180
+  },
+  "2026-10-26": {
+   "eligible": "8/168",
+   "hours_with_prices_landing_just_after": 35,
+   "newest_depth_age_s_p50": 63,
+   "perp_age_s_p50": 120
+  },
+  "2026-11-02": {
+   "eligible": "8/168",
+   "hours_with_prices_landing_just_after": 54,
+   "newest_depth_age_s_p50": 58,
+   "perp_age_s_p50": 120
+  },
+  "2026-11-09": {
+   "eligible": "2/168",
+   "hours_with_prices_landing_just_after": 116,
+   "newest_depth_age_s_p50": 51,
+   "perp_age_s_p50": 1020
+  },
+  "2026-11-16": {
+   "eligible": "3/168",
+   "hours_with_prices_landing_just_after": 148,
+   "newest_depth_age_s_p50": 42,
+   "perp_age_s_p50": 1020
+  },
+  "2026-11-23": {
+   "eligible": "3/168",
+   "hours_with_prices_landing_just_after": 162,
+   "newest_depth_age_s_p50": 37,
+   "perp_age_s_p50": 1020
+  },
+  "2026-11-30": {
+   "eligible": "2/168",
+   "hours_with_prices_landing_just_after": 162,
+   "newest_depth_age_s_p50": 34,
+   "perp_age_s_p50": 1020
+  },
+  "2026-12-07": {
+   "eligible": "1/168",
+   "hours_with_prices_landing_just_after": 167,
+   "newest_depth_age_s_p50": 29,
+   "perp_age_s_p50": 1020
+  },
+  "2026-12-14": {
+   "eligible": "5/168",
+   "hours_with_prices_landing_just_after": 164,
+   "newest_depth_age_s_p50": 23,
+   "perp_age_s_p50": 1020
+  },
+  "2026-12-21": {
+   "eligible": "1/24",
+   "hours_with_prices_landing_just_after": 22,
+   "newest_depth_age_s_p50": 20,
+   "perp_age_s_p50": 1020
+  }
+ },
+ "summary": {
+  "age_s": {
+   "depth": {
+    "max": 1970,
+    "n": 168,
+    "p50": 1814,
+    "p90": 1828,
+    "p95": 1831
+   },
+   "oi": {
+    "max": 1500,
+    "n": 168,
+    "p50": 1200,
+    "p90": 1200,
+    "p95": 1500
+   },
+   "perp_window": {
+    "max": 1320,
+    "n": 168,
+    "p50": 1020,
+    "p90": 1020,
+    "p95": 1020
+   }
+  },
+  "by_day": {
+   "2026-12-15": "2/24",
+   "2026-12-16": "0/24",
+   "2026-12-17": "1/24",
+   "2026-12-18": "0/24",
+   "2026-12-19": "0/24",
+   "2026-12-20": "2/24",
+   "2026-12-21": "1/24"
+  },
+  "cause_sets": {
+   "depth-between-runs + oi-lag + prices-after-decision": 107,
+   "depth-between-runs + oi-lag + run-after-decision": 21,
+   "depth-choice": 13,
+   "depth-choice + oi-lag": 1,
+   "depth-choice + oi-lag + prices-after-decision": 10,
+   "depth-choice + oi-lag + run-after-decision": 9,
+   "depth-choice + run-after-decision": 1
+  },
+  "causes": {
+   "depth-between-runs": 128,
+   "depth-choice": 34,
+   "oi-lag": 148,
+   "prices-after-decision": 117,
+   "run-after-decision": 31
+  },
+  "coverage": 0.0357,
+  "eligible": 6,
+  "newest_depth_age_s": {
+   "max": 928,
+   "n": 168,
+   "p50": 22,
+   "p90": 910,
+   "p95": 917
+  },
+  "oldest_feature": {
+   "flow_per_depth": 160,
+   "ret_1h_bp": 2
+  },
+  "over_limit": {
+   "depth": 162,
+   "oi": 148,
+   "perp_window": 146
+  },
+  "pause_rule": {
+   "note": null,
+   "windows": 145,
+   "windows_over_20pct": 145,
+   "worst_share": 1.0,
+   "would_pause": true
+  },
+  "scheduled": 168,
+  "source_states": {
+   "depth": {
+    "ok": 63,
+    "stale": 105
+   },
+   "oi": {
+    "ok": 168
+   },
+   "perp_window": {
+    "ok": 168
+   }
+  },
+  "version": "dir1-coverage-1.0.0"
+ },
+ "window_utc": [
+  "2026-12-15T00:00:00Z",
+  "2026-12-22T00:00:00Z"
+ ]
+}
