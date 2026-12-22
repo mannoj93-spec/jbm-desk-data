@@ -57,9 +57,13 @@ next candidate is a separately versioned protocol with an earlier information cu
 | | baseline (production store) | candidate (capture) |
 |---|---|---|
 | class | historical replay, Dec 15 to 21 | shadow rehearsal, run from a cloud workspace, not from GitHub, no push |
-| opportunities | 168 | see `rehearsal-2026-12-22.json` |
-| eligible | 6 | see `rehearsal-2026-12-22.json` |
+| opportunities | 168 hourly | 4 (one full hour, three quarter-hours that only exercise the clock) |
+| eligible | 6 | 4 |
+| input ages (flow and depth / open interest) | 1,020 and 1,814 s / 1,200 s, medians | 300 and 149 s / 300 s |
+| everything stored before the decision by | negative: 117 of 168 landed after it | 116 s |
 | durable availability | read from commits | **pending**: only a pushed run on GitHub can measure it |
+
+Four slots show that the mechanism works, not what its coverage will be (`rehearsal-2026-12-22.json`).
 
 GitHub's own time is unmeasured for this job. For the collector, a commit lands a median 11.7 s after its observation, 17.9 s at
 most (399 runs), and a push has to fit in the 117 s left after the last capture.

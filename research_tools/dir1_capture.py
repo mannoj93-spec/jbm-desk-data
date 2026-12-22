@@ -8,7 +8,7 @@ takes only what DIR1 needs, on its own clock and in its own branch, and leaves t
 
 Order, for a decision at T (PLAN). The flow window is the 15 closed minutes ending FLOW_END_S before T.
     T-150 s   order book: inside that window, so the frozen panel's "nearest to the window" rule picks this one
-    T-117 s   the closed 1m bars and the 5m open-interest history (three stamps observed Dec 22 2026 appeared 82, 140 and 201 s
+    T-117 s   the closed 1m bars and the 5m open-interest history (stamps observed Dec 22 2026 appeared 80 to 203 s
               late; the plan stays inside 900 s for a lag up to 783 s)
     then      one file per decision, content-hashed, pushed and read back: only that read-back is first durable availability
 No limit is relaxed: the 900 s of the protocol and the frozen panel-1.1.0 judge the result.
