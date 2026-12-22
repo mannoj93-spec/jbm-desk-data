@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-22T00:26:44.835Z. Integrity: ok.
+Generated 2026-12-22T00:47:05.137Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -8,7 +8,7 @@ Rolling 24-hour counts include closed deadlines plus five minutes for persistenc
 Paused: False
 
 ## Alerts
-- state: 23 consecutive closed opportunities missed
+- state: 24 consecutive closed opportunities missed
 - v1 verification: ok
 - state_v2 verification: ok
 - options_expiry verification: ok
@@ -16,45 +16,37 @@ Paused: False
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-22T00:26:13.857Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-22T00:26:25.056Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-22T00:26:25.747Z
-- options_30d published report: fresh; last successful refresh: 2026-12-22T00:26:38.313Z
+- v1 published report: fresh; last successful refresh: 2026-12-22T00:46:28.325Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-22T00:46:41.565Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-22T00:46:42.377Z
+- options_30d published report: fresh; last successful refresh: 2026-12-22T00:46:57.362Z
 
 ## Coverage
 
 | Program | Successful / due | Coverage | Consecutive misses |
 |---|---:|---:|---:|
 | turnover | 0/5 | 0.0% | 5 |
-| range | 0/5 | 0.0% | 5 |
-| state | 0/23 | 0.0% | 23 |
-| paired | 1/94 | 1.1% | 0 |
-| state_v2 | 0/23 | 0.0% | 23 |
-| stress | 0/47 | 0.0% | 47 |
-| liquidations | 0/92 | 0.0% | 23 |
+| range | 1/6 | 16.7% | 0 |
+| state | 0/24 | 0.0% | 24 |
+| paired | 2/93 | 2.2% | 0 |
+| state_v2 | 1/24 | 4.2% | 0 |
+| stress | 1/47 | 2.1% | 0 |
+| liquidations | 4/96 | 4.2% | 0 |
 | options capture | 23/23 | 100.0% | 0 |
 | options usability rr25_7d | 23/23 | 100.0% | 0 |
 | options usability rr25_30d | 23/23 | 100.0% | 0 |
 
 turnover: scheduled 5; recorded 5; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-range: scheduled 5; recorded 5; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+range: scheduled 6; recorded 6; recorded on time 1; abstained 0; eligible 1. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state: scheduled 23; recorded 23; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+state: scheduled 24; recorded 24; recorded on time 1; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-paired: scheduled 94; recorded 94; recorded on time 2; abstained 0; eligible 1. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+paired: scheduled 93; recorded 93; recorded on time 3; abstained 0; eligible 2. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state_v2: scheduled 23; recorded 23; recorded on time 0; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+state_v2: scheduled 24; recorded 24; recorded on time 0; abstained 0; eligible 1. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 turnover: newer verified success; the current miss alert is cleared. Historical misses remain.
-
-range: newer verified success; the current miss alert is cleared. Historical misses remain.
-
-state_v2: newer verified success; the current miss alert is cleared. Historical misses remain.
-
-stress: newer verified success; the current miss alert is cleared. Historical misses remain.
-
-liquidations: newer verified success; the current miss alert is cleared. Historical misses remain.
 
 ## Since recovery deployment
 
@@ -64,11 +56,11 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | Program | Successful / closed | Additional successes awaiting closure |
 |---|---:|---:|
 | turnover | 180/341 | 1 |
-| range | 177/341 | 1 |
-| state | 409/1367 | 0 |
-| paired | 3440/5468 | 2 |
-| stress | 1721/2734 | 1 |
-| liquidations | 3434/5468 | 4 |
+| range | 178/342 | 0 |
+| state | 409/1368 | 0 |
+| paired | 3441/5469 | 3 |
+| stress | 1722/2735 | 1 |
+| liquidations | 3438/5472 | 0 |
 | options | 458/1367 | 1 |
 
 Primary external timer credential: expiry unknown; rotation check unknown. Status only, from docs/acceptance/timer.json; the credential is never read here.
