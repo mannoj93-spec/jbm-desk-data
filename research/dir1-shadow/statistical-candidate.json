@@ -1,0 +1,88 @@
+{
+ "artifact": {
+  "coef": [
+   -0.00265017747,
+   0.0033838798,
+   0.040431765075
+  ],
+  "features": [
+   "ret_1h_bp",
+   "flow_per_depth",
+   "d_oi_1h_pct"
+  ],
+  "intercept": -0.126786980626,
+  "n_train": 4345,
+  "schema": "directional-statistical/1",
+  "sha256": "7e2bd313e709360659131cb59f347f63eb17c3517c8bff218a8675ce58ea4dc7",
+  "train_cutoff_utc": "2026-12-15T00:00:00Z",
+  "training_rows_sha256": "fb877e96c0e27ebb549eaed62d987d9407ecb3fd6660c9c62762a899aa5fc978"
+ },
+ "fit": {
+  "iters": 1500,
+  "l2": 1.0,
+  "lr": 0.5
+ },
+ "model": "DIR1-logit 7e2bd313e709",
+ "panel": {
+  "policy_sha256": "33df922d66ae839bacd7bd53efdfdf7546500b5795992cfe55c02bc57bab02ac",
+  "version": "panel-1.1.0"
+ },
+ "protocol_sha256": "8521bbb54f658ed98f3ababd2d4fbbd4a91ade323301cca3eb9bedf3cb738f23",
+ "rows": {
+  "last_row_utc": "2026-12-14T19:30:00Z",
+  "last_target_available_utc": "2026-12-14T23:45:27.732000Z",
+  "note": "15-minute rows with 4-hour targets overlap: this is not a count of independent observations",
+  "scheduled": 7488,
+  "used": 4345
+ },
+ "schema": "dir1-statistical-candidate/1",
+ "sha256": "c038207539a58dd8a050a44bf78ad201be37b202e1d198b5835d429bb3d7a9dc",
+ "standardized": {
+  "coef": [
+   -0.13810919,
+   0.02709316,
+   0.02325305
+  ],
+  "intercept": -0.1207851
+ },
+ "status": "candidate: not frozen, not registered, not evaluated",
+ "target": "sign of the 240-minute log return from the first bar at or after decision + deadline + delay (the protocol's common target)",
+ "transform": {
+  "max_train_t": 1797276600000,
+  "panel_version": "panel-1.1.0",
+  "params": {
+   "d_oi_1h_pct": {
+    "hi": 9.7868,
+    "lo": -5.45,
+    "mean": 0.010211001150747988,
+    "n": 4345,
+    "sd": 0.5751183495614928
+   },
+   "flow_per_depth": {
+    "hi": 87.75045,
+    "lo": -286.23611,
+    "mean": -0.21073226006904489,
+    "n": 4345,
+    "sd": 8.006537348420997
+   },
+   "ret_1h_bp": {
+    "hi": 481.676,
+    "lo": -637.08,
+    "mean": -2.378000920598389,
+    "n": 4345,
+    "sd": 52.113185454410676
+   }
+  },
+  "schema": "panel-transform/1",
+  "sha256": "18d5065a470c0b0d56223ebc188e917433d9e15d6975bab5c65931e77769b197",
+  "train_cutoff_utc": "2026-12-15T00:00Z",
+  "train_rows": 4345,
+  "train_rows_sha256": "76ee25712a8f47526a3e810bee5047d6f70a57f0b9c473b11d6180251066d19c"
+ },
+ "up_share": 0.47,
+ "version": "dir1-artifact-1.0.0",
+ "window_utc": [
+  "2026-09-28T00:00:00Z",
+  "2026-12-15T00:00:00Z"
+ ]
+}

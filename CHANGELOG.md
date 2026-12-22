@@ -1,3 +1,19 @@
+# Revision 2.34.0 — 2026-12-22 DIR1's inputs: why the hour is empty, and an isolated shadow capture
+
+Research diagnostics only, on top of 2.33.0. **DIR1 stays prepared**: its protocol, `panel-1.1.0`, the 15-minute grid and the 900 s
+limit are unchanged, and nothing here registers, scores or publishes a forecast.
+
+- **Diagnosis** (`research_tools/dir1_coverage.py`, `research/dir1-shadow/`): one row per hourly decision with every source's event,
+  retrieval and availability time, the chosen flow window and depth, ages, causes and reasons. Dec 15 to 21: 6 of 168 eligible, as
+  the stock runner says. The binding cause is the collector run straddling the hour as its checkout slowed (16 s in October, 80 s
+  in December), not the provider.
+- **Shadow capture** (`research_tools/dir1_capture.py`, `dir1-shadow.yml`): the book, the closed bars and open interest taken 150
+  and 117 s before the hour, written to the branch `dir1-shadow-data`, never to `main`. Off until the repository variable
+  `DIR1_SHADOW` is `on`. Seven fresh days are required before any registration is recommended.
+- **Statistical candidate** (`research_tools/dir1_artifact.py`): a reproducible build with cutoff, transform and hashes recorded and
+  leakage tests. Not frozen, not registered, not evaluated.
+- Tests: `regression/test_dir1_capture.py` (15), `regression/test_dir1_research.py` (15).
+
 # Revision 2.33.0 — 2026-12-22 what has stopped, B1 in time, and RC1E behind the primary
 
 Evidence: the Dec 21 2026 external review, reproduced first. Base `main` after PR #75. **No frozen identity changed**: no file
