@@ -38,7 +38,11 @@ jobs:
       - uses: actions/checkout@v5
         with:
           ref: ${{ github.event.repository.default_branch }}
-          sparse-checkout: .github      # cone mode: root files (recovery.py, cadence.json ...) plus this directory
+          sparse-checkout: |            # cone mode: root files (recovery.py, cadence.json ...) plus these directories
+            .github
+            research_tools
+            lab
+            research/registrations
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
@@ -47,6 +51,15 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           DESK_DISPATCH_TRIGGER: ${{ inputs.trigger }}
         run: python recovery.py ${{ inputs.dry_run && 'plan' || 'dispatch' }}
+      # Repo 2.34.0: DIR1's shadow capture for the coming hour, once per hour, from the :42 arrival. Off until the repository
+      # variable DIR1_SHADOW is `on`; its failure never touches the dispatch above.
+      - name: Start this hour's DIR1 shadow capture (off unless DIR1_SHADOW is on)
+        if: always() && !inputs.dry_run
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          DIR1_SHADOW: ${{ vars.DIR1_SHADOW }}
+        run: python -m research_tools.dir1_capture dispatch
   # The service watch runs on the same independent trigger, so a silent collector is reported even while GitHub's
   # scheduler starts no watchdog run. It fails when no automated (native or recovery) collector run is stored within
   # the stale limit; a native-only silence is a warning (watchdog.py).
