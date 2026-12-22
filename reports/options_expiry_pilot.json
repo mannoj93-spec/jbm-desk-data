@@ -1,6 +1,6 @@
 {
   "schema": "options-expiry-pilot/1",
-  "generated_ms": 1797958176865,
+  "generated_ms": 1797959095790,
   "activation": {
     "commit": "6894dff67e76ced349f0a137ffd6f664f639461a",
     "confirmed_ms": 1793152036181,
@@ -8,20 +8,20 @@
     "registration_sha": "de4f07467397f5339782ec934a41f71e30d3c14eaaf43964b721289ef488211a"
   },
   "state": "active",
-  "closed": 1334,
-  "captured": 829,
-  "pending_captured": 1,
+  "closed": 1335,
+  "captured": 830,
+  "pending_captured": 0,
   "horizons": {
     "7": {
       "paired": {
         "both": 723,
-        "gained": 101,
+        "gained": 102,
         "lost": 0,
         "neither": 5
       },
       "missing_capture": 505,
       "states": {
-        "nearest-eligible:ok": 824,
+        "nearest-eligible:ok": 825,
         "nearest-listed:ok": 723,
         "nearest-listed:1NOV26:no-25-delta-strike|6NOV26:ok": 2,
         "nearest-listed:1NOV26:low-oi|6NOV26:ok": 10,
@@ -49,7 +49,8 @@
         "nearest-listed:29NOV26:no-25-delta-strike|4DEC26:ok": 2,
         "nearest-listed:29NOV26:low-oi|4DEC26:ok": 3,
         "nearest-listed:30NOV26:low-oi|4DEC26:ok": 1,
-        "nearest-listed:30NOV26:no-25-delta-strike|4DEC26:ok": 1
+        "nearest-listed:30NOV26:no-25-delta-strike|4DEC26:ok": 1,
+        "nearest-listed:26DEC26:low-oi|1JAN27:ok": 1
       },
       "joint_value_difference": {
         "n": 723,
@@ -65,24 +66,24 @@
           "mean": 6.4204702627939145
         },
         "nearest-eligible": {
-          "n": 824,
+          "n": 825,
           "min": 3.9999999999999996,
           "max": 7.999999999999999,
-          "mean": 6.371359223300971
+          "mean": 6.372121212121212
         }
       }
     },
     "30": {
       "paired": {
-        "both": 350,
+        "both": 351,
         "gained": 29,
         "lost": 0,
         "neither": 450
       },
       "missing_capture": 505,
       "states": {
-        "nearest-eligible:ok": 379,
-        "nearest-listed:ok": 350,
+        "nearest-eligible:ok": 380,
+        "nearest-listed:ok": 351,
         "nearest-eligible:no-eligible-bracket": 450,
         "nearest-listed:no-bracketing-expiry": 447,
         "nearest-listed:27NOV26:ok|25DEC26:wide": 1,
@@ -93,58 +94,58 @@
         "nearest-listed:11DEC26:no-two-sided|25DEC26:no-two-sided": 1
       },
       "joint_value_difference": {
-        "n": 350,
+        "n": 351,
         "min": 0.0,
         "max": 0.0,
         "mean": 0.0
       },
       "span_days": {
         "nearest-listed": {
-          "n": 350,
+          "n": 351,
           "min": 13.999999999999996,
           "max": 28.000000000000004,
-          "mean": 19.6
+          "mean": 19.603988603988604
         },
         "nearest-eligible": {
-          "n": 379,
+          "n": 380,
           "min": 13.999999999999996,
           "max": 28.000000000000004,
-          "mean": 20.021108179419524
+          "mean": 20.023684210526316
         }
       }
     }
   },
   "books": {
-    "expected": 4804,
-    "attempted": 4520,
-    "usable": 4164,
+    "expected": 4812,
+    "attempted": 4528,
+    "usable": 4169,
     "states": {
-      "completed": 779,
+      "completed": 780,
       "source-too-old": 50
     },
     "quote_states": {
-      "ok": 4164,
-      "unavailable": 356
+      "ok": 4169,
+      "unavailable": 359
     },
     "source_to_book_ms": {
-      "n": 4172,
+      "n": 4177,
       "min": 128527,
       "max": 894941,
-      "mean": 233711.16922339404,
-      "median": 186937.5,
-      "p90": 360873
+      "mean": 233999.84007661,
+      "median": 187454,
+      "p90": 361083
     },
     "bid_size": {
-      "n": 4164,
+      "n": 4169,
       "min": 0.1,
       "max": 320.3,
-      "mean": 90.31870797310278
+      "mean": 90.28155432957543
     },
     "ask_size": {
-      "n": 4164,
+      "n": 4169,
       "min": 0.1,
       "max": 317.5,
-      "mean": 83.3409702209414
+      "mean": 83.32784840489326
     }
   },
   "interpretation": "Repeated horizons and contracts are dependent. A usability gain does not demonstrate predictive skill."
