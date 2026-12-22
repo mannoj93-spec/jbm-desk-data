@@ -32,6 +32,38 @@ unchanged from the README in revision 2.13; start at the [README](../README.md).
 Python's standard library is sufficient. There are no exchange keys or trading credentials.
 The GitHub workflows use the repository's scoped `GITHUB_TOKEN` for commits and issues.
 
+## Service status and incidents (2.33.0)
+
+`reports/service_status.md` is the one page to read: what has stopped, since when, what it affects, the last verified success
+and the next action. It is written by every collector run; `python service_status.py` prints it from any checkout.
+
+| word | meaning |
+|---|---|
+| stopped | its newest opportunities are failing |
+| recovering | its newest opportunity succeeded; older misses are still in the 24 h window and stay missed |
+| degraded | it runs, but a share, a deadline or a dependency needs attention |
+| unknown | the evidence is missing, malformed, stale or dated ahead. Never read it as healthy |
+
+**Turning notifications on** (operator): Settings > Secrets and variables > Actions > Variables > new variable `SERVICE_NOTIFY` =
+`live`. Until then the *Incident notifications* step in the `Collector watchdog` and `Recovery dispatcher` runs prints what it would
+do. Live, it opens one issue labelled `desk-incident` per stopped service; GitHub mails and pushes it. Acknowledge with the
+label `acknowledged` or a comment starting `ack`. Set the variable to anything else to turn it off.
+
+**What it cannot see.** `watchdog.yml` runs on GitHub's own schedule and reads the external timer's arrivals from GitHub, so a
+silent timer is reported without it. GitHub starts few of its scheduled runs (3 to 6 of about 95 slots a day in Dec 2026), so
+that can take hours. If neither scheduler starts anything, nothing in this repository can speak: only an outside dead-man
+service could, and the operator declined one on Nov 11 2026. The desk's own reads then find the reports stale.
+
+**Certifying a restored service** needs a complete 24-hour window that starts after the restoration:
+
+```sh
+python scripts/service_acceptance.py --from 2026-12-22T00:15:00Z --to 2026-12-23T00:15:00Z   # collector, range, PS1, timer
+python service_status.py                                                                      # studies: every line ok
+```
+
+For the Dec 21 2026 restoration of the market studies the earliest valid review is 2026-12-23T02:15Z (window end plus the
+checker's 120-minute evidence cutoff).
+
 ## Market-study recovery
 
 Market studies now participate in the external recovery dispatcher and receive an explicit follow-up after

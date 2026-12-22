@@ -52,12 +52,22 @@ jobs:
   # the stale limit; a native-only silence is a warning (watchdog.py).
   service-watch:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+      issues: write     # service_status.py only: incident issues, and only when SERVICE_NOTIFY is live (repo 2.33.0)
     timeout-minutes: 4
     steps:
       - uses: actions/checkout@v5
         with:
           ref: ${{ github.event.repository.default_branch }}
-          sparse-checkout: data/runs    # cone mode: root files plus the run records
+          sparse-checkout: |            # cone mode: root files plus the run records and the status reports
+            data/runs
+            reports
+            calendars
+            docs/acceptance
+            state
+            streams/rc1d-b1
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
@@ -65,6 +75,15 @@ jobs:
         env:
           WATCHDOG_STALE_MIN: ${{ vars.WATCHDOG_STALE_MIN || '90' }}
         run: python watchdog.py
+      # Repo 2.33.0: incidents as GitHub issues, so a stopped service reaches the owner without a Claude conversation.
+      # A DRY RUN until the repository variable SERVICE_NOTIFY is set to `live`: it prints what it would open or close.
+      - name: Incident notifications (dry run unless SERVICE_NOTIFY is live)
+        if: always()
+        continue-on-error: true      # it annotates its own failure; the watch above keeps its own verdict
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          SERVICE_NOTIFY: ${{ vars.SERVICE_NOTIFY }}
+        run: python service_status.py --notify
 
   study-watch:
     runs-on: ubuntu-latest

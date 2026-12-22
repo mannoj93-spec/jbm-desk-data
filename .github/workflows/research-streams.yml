@@ -83,10 +83,12 @@ jobs:
         if: steps.preflight.outcome == 'success'
         continue-on-error: true
         run: python desk/stream_ops.py run --stage companion-fit --required --semantic -- python desk/companion_job.py fit
+      # Repo 2.33.0: the range job registers B1 itself right after RC1D; this is the second chance. It waits, without
+      # recording a miss, while RC1D's forecast for the decision can still come (scripts/companion_when_ready.py).
       - name: Companion forecasts for the latest decision (only before the window start margin)
         if: steps.preflight.outcome == 'success'
         continue-on-error: true
-        run: python desk/stream_ops.py run --stage companion-forecast --required --semantic -- python desk/companion_job.py forecast
+        run: python desk/stream_ops.py run --stage companion-forecast --required --semantic -- python scripts/companion_when_ready.py
       - name: PS1 decision for the latest decision
         if: steps.preflight.outcome == 'success'
         continue-on-error: true

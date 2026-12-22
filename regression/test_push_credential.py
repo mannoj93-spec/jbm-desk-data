@@ -80,7 +80,7 @@ class PushCredentialTests(unittest.TestCase):
                 # repo 2.25: every persistence step names its writer (scripts/writers.json)
                 self.assertEqual(pushes, bool(re.search(r'\n\s*DESK_WRITER: [a-z-]+', step)), f'{wf.name}: {step[:60]}')
                 with_key += has_key
-        self.assertEqual(with_key, 12)   # + market-study registration and evidence publication
+        self.assertEqual(with_key, 15)   # 12 + repo 2.33.0: B1 in the range job, RC1E's own publication and its confirmation
 
 if __name__ == '__main__':
     unittest.main()

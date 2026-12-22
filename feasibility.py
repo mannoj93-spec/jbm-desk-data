@@ -279,6 +279,13 @@ def _counters(design, cov: dict) -> dict:
     return flat or {"note": "no counters recorded by the module"}
 
 
+def reached(first, n, need, rate) -> dict:
+    """When an accumulating count passed its checkpoint, from the mean rate so far; and why nothing follows from it."""
+    at = _t(first) + dt.timedelta(days=need / rate) if first and rate > 0 else None
+    return {"scored": n, "needed": need, "about_utc": at.strftime("%Y-%m-%d") if at else None, "basis": "mean rate since the stream start",
+            "review": "pending: the count is met; no review date or status change is registered for it"}
+
+
 def desk_streams(base, now) -> list:
     base = Path(base)
     out = []
@@ -294,7 +301,9 @@ def desk_streams(base, now) -> list:
                     "calendar_exposure": {"from": first, "days": round(days, 2), "basis": "calendar days since the stream start (one window per 4H decision)"}, "paired_scored": n,
                     "blocks": blocks, "checkpoint": {"need_blocks": 10, "block": 42},
                     "rate_per_day": round(rate, 2),
-                    "time_to_checkpoint": {"central": (need - n) / rate} if rate > 0 and n >= MIN_EVENTS_FOR_ETA else None,
+                    # repo 2.33.0: a count already met has a date, not a negative estimate (it read "~-10 d")
+                    "time_to_checkpoint": {"central": (need - n) / rate} if rate > 0 and MIN_EVENTS_FOR_ETA <= n < need else None,
+                    "checkpoint_reached": reached(first, n, need, rate) if n >= need else None,
                     "note": "one scored window per 4H decision when scoring keeps up; deterministic accumulation"})
     cb = _read(base / "reports/companion_b1.json")
     if cb:
@@ -357,6 +366,8 @@ def build(base=BASE, now=None) -> dict:
 def _fmt_eta(e):
     if not e:
         return "no ETA"
+    if e.get("central") is not None and e["central"] < 0:
+        return "already reached"
     parts = [f"~{e['central']:.0f} d"]
     if e.get("fast") is not None:
         parts.append(f"(90%: {e['fast']:.0f}–{e['slow']:.0f} d)" if e.get("slow") else f"(fast {e['fast']:.0f} d)")

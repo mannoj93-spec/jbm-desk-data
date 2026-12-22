@@ -5,7 +5,8 @@
       "workflow": ".github/workflows/collect.yml",
       "allow": ["data/", "registry/frozen/", "state/checkpoints.json", "state/liq_recent_keys.json",
                 "state/hl_cohort_fixed_v2.json", "state/incidents.jsonl", "state/recovery_yields.jsonl", "state/forecast_manifest.json",
-                "state/registered.json", "reports/health.json", "reports/health.md"]
+                "state/registered.json", "reports/health.json", "reports/health.md",
+                "reports/service_status.json", "reports/service_status.md"]
     },
     "range": {
       "workflow": ".github/workflows/range.yml",
@@ -13,7 +14,8 @@
                 "state/range_publications.jsonl", "state/range_runs.jsonl", "desk/fits/", "desk/inputs/",
                 "reports/range.md", "reports/range_status.json",
                 "streams/range-rc1e/fits/", "streams/range-rc1e/inputs/", "state/range_rc1e_attempts.jsonl",
-                "state/range_rc1e_publications.jsonl", "reports/range_rc1e.md", "reports/range_rc1e_status.json"],
+                "state/range_rc1e_publications.jsonl", "reports/range_rc1e.md", "reports/range_rc1e_status.json",
+                "streams/rc1d-b1/"],
       "add_only": ["^desk/calendars/[0-9a-f]{64}\\.csv$", "^streams/range-rc1e/calendars/[0-9a-f]{64}\\.json$"]
     },
     "range-score": {
