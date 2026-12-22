@@ -1,6 +1,6 @@
 # Service status
 
-Generated 2026-12-22T13:19:58Z by service-status-1.0.0. 1 unknown; 2 degraded; 6 recovering; 9 verified running.
+Generated 2026-12-22T13:31:14Z by service-status-1.0.0. 1 unknown; 2 degraded; 6 recovering; 9 verified running.
 
 Stopped: its newest opportunities fail; recovering: the newest succeeded and older misses remain in 24 h; unknown is never healthy; legacy is listed apart; missed opportunities stay missed.
 
@@ -15,14 +15,14 @@ Stopped: its newest opportunities fail; recovering: the newest succeeded and old
 | exchange stress capture | recovering |  | 2026-12-22T12:48:17Z | 26/47 | running again; 26 of 47 in the last 24 h, older misses remain |  |
 | liquidation revision capture | recovering |  | 2026-12-22T12:03:55Z | 52/92 | running again; 52 of 92 in the last 24 h, older misses remain |  |
 | B1 companion benchmark | recovering |  | 2026-12-22T12:00:00Z | 3/6 | 3 of 6 decisions registered in time in 24 h |  |
-| data collector | ok |  | 2026-12-22T13:18:03Z | 94/95 | last critical success 2 min ago |  |
-| external timer | ok |  | 2026-12-22T13:12:02Z |  | last arrival 8 min ago; 96 of 96 on time in 24 h |  |
+| data collector | ok |  | 2026-12-22T13:29:03Z | 94/95 | last critical success 2 min ago |  |
+| external timer | ok |  | 2026-12-22T13:27:01Z |  | last arrival 4 min ago; 96 of 96 on time in 24 h |  |
 | range forecasts (RC1D) | ok |  | 2026-12-22T12:00:00Z |  | all three horizons current |  |
 | range scoring | ok |  |  |  | no backlog |  |
 | range forecasts with calendar (RC1E) | ok |  | 2026-12-22T12:00:00Z |  | newest forecast is for 2026-12-22T12:00:00Z |  |
 | release calendar | ok |  | 2026-12-21T11:01:00Z |  | usable until 2027-01-25T11:01:00Z |  |
 | options capture | ok |  | 2026-12-22T12:16:42Z | 23/23 | 23 of 23 in the last 24 h |  |
-| paper sizing (PS1) | ok |  | 2026-12-22T08:00:00Z | 6/6 | 6 of 6 decisions handled in 24 h |  |
+| paper sizing (PS1) | ok |  | 2026-12-22T08:00:00Z | 7/7 | 7 of 7 decisions handled in 24 h |  |
 | stored records | ok |  |  |  | no malformed lines |  |
 | state v1 (legacy) | stopped |  |  | 0/23 | superseded by state v2; its misses are excused only for hours in which v2 made an eligible forecast (2.31.0), so an outage of both keeps it listed for 24 h |  |
 
