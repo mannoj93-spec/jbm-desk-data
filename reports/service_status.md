@@ -1,6 +1,6 @@
 # Service status
 
-Generated 2026-12-22T15:31:03Z by service-status-1.0.0. 1 unknown; 2 degraded; 6 recovering; 9 verified running.
+Generated 2026-12-22T15:45:56Z by service-status-1.0.0. 1 unknown; 2 degraded; 6 recovering; 9 verified running.
 
 Stopped: its newest opportunities fail; recovering: the newest succeeded and older misses remain in 24 h; unknown is never healthy; legacy is listed apart; missed opportunities stay missed.
 
@@ -10,13 +10,13 @@ Stopped: its newest opportunities fail; recovering: the newest succeeded and old
 | scheduled monitors | degraded |  |  |  | not running: native monitors | desk: run the named workflow by hand in GitHub Actions |
 | range calibration study | degraded | 2026-12-22T12:00:00Z | 2026-12-22T08:22:20Z | 3/6 | the last 1 missed | desk: watch the next opportunity |
 | turnover study | recovering |  | 2026-12-22T12:25:42Z | 4/6 | running again; 4 of 6 in the last 24 h, older misses remain until 2026-12-22T20:00:00Z |  |
-| state v2 study | recovering |  | 2026-12-22T14:03:30Z | 15/23 | running again; 15 of 23 in the last 24 h, older misses remain until 2026-12-22T23:00:00Z |  |
-| paired flow study | recovering |  | 2026-12-22T14:50:36Z | 61/94 | running again; 61 of 94 in the last 24 h, older misses remain until 2026-12-22T23:30:00Z |  |
-| exchange stress capture | recovering |  | 2026-12-22T14:33:37Z | 30/47 | running again; 30 of 47 in the last 24 h, older misses remain |  |
+| state v2 study | recovering |  | 2026-12-22T15:01:52Z | 16/24 | running again; 16 of 24 in the last 24 h, older misses remain until 2026-12-22T23:00:00Z |  |
+| paired flow study | recovering |  | 2026-12-22T14:50:36Z | 61/93 | running again; 61 of 93 in the last 24 h, older misses remain until 2026-12-22T23:30:00Z |  |
+| exchange stress capture | recovering |  | 2026-12-22T14:33:37Z | 30/46 | running again; 30 of 46 in the last 24 h, older misses remain |  |
 | liquidation revision capture | recovering |  | 2026-12-22T14:03:45Z | 60/92 | running again; 60 of 92 in the last 24 h, older misses remain |  |
 | B1 companion benchmark | recovering |  | 2026-12-22T12:00:00Z | 3/6 | 3 of 6 decisions registered in time in 24 h |  |
-| data collector | ok |  | 2026-12-22T15:29:13Z | 94/95 | last critical success 2 min ago |  |
-| external timer | ok |  | 2026-12-22T15:27:01Z |  | last arrival 4 min ago; 96 of 96 on time in 24 h |  |
+| data collector | ok |  | 2026-12-22T15:43:56Z | 94/95 | last critical success 2 min ago |  |
+| external timer | ok |  | 2026-12-22T15:42:02Z |  | last arrival 4 min ago; 96 of 96 on time in 24 h |  |
 | range forecasts (RC1D) | ok |  | 2026-12-22T12:00:00Z |  | all three horizons current |  |
 | range scoring | ok |  |  |  | no backlog |  |
 | range forecasts with calendar (RC1E) | ok |  | 2026-12-22T12:00:00Z |  | newest forecast is for 2026-12-22T12:00:00Z |  |
@@ -24,7 +24,7 @@ Stopped: its newest opportunities fail; recovering: the newest succeeded and old
 | options capture | ok |  | 2026-12-22T14:14:53Z | 23/23 | 23 of 23 in the last 24 h |  |
 | paper sizing (PS1) | ok |  | 2026-12-22T08:00:00Z | 6/6 | 6 of 6 decisions handled in 24 h |  |
 | stored records | ok |  |  |  | no malformed lines |  |
-| state v1 (legacy) | stopped |  |  | 0/23 | superseded by state v2; its misses are excused only for hours in which v2 made an eligible forecast (2.31.0), so an outage of both keeps it listed for 24 h |  |
+| state v1 (legacy) | stopped |  |  | 0/24 | superseded by state v2; its misses are excused only for hours in which v2 made an eligible forecast (2.31.0), so an outage of both keeps it listed for 24 h |  |
 
 ## What each registered review still needs
 
@@ -34,7 +34,7 @@ Stopped: its newest opportunities fail; recovering: the newest succeeded and old
 | turnover, 365-day review | 190/353 | 80% of 2191 = 1753 and at least 841 | 2027-10-24T21:12:42Z | 275 | reachable |
 | range calibration | 177/353 | at least 420 | 2027-04-24T04:19:34Z | 496 | reachable |
 | state v1 (legacy) | 421/1414 | at least 1680 | 2027-04-22T21:12:41Z | 1651 | reachable |
-| paired flow | 3537/5654 | at least 6720 | 2027-04-22T18:31:17Z | 8451 | reachable |
+| paired flow | 3538/5655 | at least 6720 | 2027-04-22T18:31:17Z | 8451 | reachable |
 | state v2 | 847/1360 | at least 1680 | 2027-04-25T00:00:00Z | 2127 | reachable |
 | PS1 paper sizing, C2 | 421/484 | 80% of 2190 = 1752 and at least 841 | 2027-10-03T00:00:00Z | 375 | reachable |
 | B1 companion, 4h interval | 198/451 | at least 420 | no date |  | reachable |
