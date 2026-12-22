@@ -1,6 +1,6 @@
 # Service status
 
-Generated 2026-12-22T17:46:08Z by service-status-1.0.0. 1 unknown; 1 degraded; 6 recovering; 10 verified running.
+Generated 2026-12-22T18:00:55Z by service-status-1.0.0. 1 unknown; 1 degraded; 6 recovering; 10 verified running.
 
 Stopped: its newest opportunities fail; recovering: the newest succeeded and older misses remain in 24 h; unknown is never healthy; legacy is listed apart; missed opportunities stay missed.
 
@@ -10,19 +10,19 @@ Stopped: its newest opportunities fail; recovering: the newest succeeded and old
 | scheduled monitors | degraded |  |  |  | not running: native monitors | desk: run the named workflow by hand in GitHub Actions |
 | range calibration study | recovering |  | 2026-12-22T16:22:38Z | 4/6 | running again; 4 of 6 in the last 24 h, older misses remain until 2026-12-23T12:00:00Z |  |
 | state v2 study | recovering |  | 2026-12-22T17:04:25Z | 18/24 | running again; 18 of 24 in the last 24 h, older misses remain until 2026-12-22T23:00:00Z |  |
-| paired flow study | recovering |  | 2026-12-22T17:04:23Z | 70/94 | running again; 70 of 94 in the last 24 h, older misses remain until 2026-12-22T23:30:00Z |  |
+| paired flow study | recovering |  | 2026-12-22T17:20:27Z | 71/94 | running again; 71 of 94 in the last 24 h, older misses remain until 2026-12-22T23:30:00Z |  |
 | exchange stress capture | recovering |  | 2026-12-22T17:04:36Z | 35/47 | running again; 35 of 47 in the last 24 h, older misses remain |  |
 | liquidation revision capture | recovering |  | 2026-12-22T17:04:38Z | 72/96 | running again; 72 of 96 in the last 24 h, older misses remain |  |
 | B1 companion benchmark | recovering |  | 2026-12-22T16:00:00Z | 4/6 | 4 of 6 decisions registered in time in 24 h |  |
-| data collector | ok |  | 2026-12-22T17:44:16Z | 94/95 | last critical success 2 min ago |  |
-| external timer | ok |  | 2026-12-22T17:42:02Z |  | last arrival 4 min ago; 96 of 96 on time in 24 h |  |
+| data collector | ok |  | 2026-12-22T17:58:59Z | 94/95 | last critical success 2 min ago |  |
+| external timer | ok |  | 2026-12-22T17:57:01Z |  | last arrival 4 min ago; 96 of 96 on time in 24 h |  |
 | range forecasts (RC1D) | ok |  | 2026-12-22T16:00:00Z |  | all three horizons current |  |
 | range scoring | ok |  |  |  | no backlog |  |
 | range forecasts with calendar (RC1E) | ok |  | 2026-12-22T16:00:00Z |  | newest forecast is for 2026-12-22T16:00:00Z |  |
 | release calendar | ok |  | 2026-12-21T11:01:00Z |  | usable until 2027-01-25T11:01:00Z |  |
 | turnover study | ok |  | 2026-12-22T16:22:54Z | 5/6 | 5 of 6 in the last 24 h |  |
 | options capture | ok |  | 2026-12-22T15:15:09Z | 22/23 | 22 of 23 in the last 24 h |  |
-| paper sizing (PS1) | ok |  | 2026-12-22T16:00:00Z | 7/7 | 7 of 7 decisions handled in 24 h |  |
+| paper sizing (PS1) | ok |  | 2026-12-22T16:00:00Z | 6/6 | 6 of 6 decisions handled in 24 h |  |
 | stored records | ok |  |  |  | no malformed lines |  |
 | state v1 (legacy) | stopped |  |  | 0/24 | superseded by state v2; its misses are excused only for hours in which v2 made an eligible forecast (2.31.0), so an outage of both keeps it listed for 24 h |  |
 
@@ -34,8 +34,8 @@ Stopped: its newest opportunities fail; recovering: the newest succeeded and old
 | turnover, 365-day review | 191/354 | 80% of 2191 = 1753 and at least 841 | 2027-10-24T21:12:42Z | 275 | reachable |
 | range calibration | 177/354 | at least 420 | 2027-04-24T04:19:34Z | 496 | reachable |
 | state v1 (legacy) | 421/1416 | at least 1680 | 2027-04-22T21:12:41Z | 1649 | reachable |
-| paired flow | 3546/5663 | at least 6720 | 2027-04-22T18:31:17Z | 8451 | reachable |
-| state v2 | 849/1362 | at least 1680 | 2027-04-25T00:00:00Z | 2127 | reachable |
+| paired flow | 3546/5664 | at least 6720 | 2027-04-22T18:31:17Z | 8451 | reachable |
+| state v2 | 850/1362 | at least 1680 | 2027-04-25T00:00:00Z | 2128 | reachable |
 | PS1 paper sizing, C2 | 422/485 | 80% of 2190 = 1752 and at least 841 | 2027-10-03T00:00:00Z | 375 | reachable |
 | B1 companion, 4h interval | 199/452 | at least 420 | no date |  | reachable |
 
