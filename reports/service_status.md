@@ -1,6 +1,6 @@
 # Service status
 
-Generated 2026-12-22T03:46:13Z by service-status-1.0.0. 1 stopped; 1 unknown; 1 degraded; 6 recovering; 9 verified running.
+Generated 2026-12-22T04:00:51Z by service-status-1.0.0. 1 stopped; 1 unknown; 1 degraded; 6 recovering; 9 verified running.
 
 Stopped: its newest opportunities fail; recovering: the newest succeeded and older misses remain in 24 h; unknown is never healthy; legacy is listed apart; missed opportunities stay missed.
 
@@ -15,8 +15,8 @@ Stopped: its newest opportunities fail; recovering: the newest succeeded and old
 | paired flow study | recovering |  | 2026-12-22T03:03:34Z | 14/94 | running again; 14 of 94 in the last 24 h, older misses remain until 2026-12-22T23:30:00Z |  |
 | exchange stress capture | recovering |  | 2026-12-22T03:03:46Z | 7/47 | running again; 7 of 47 in the last 24 h, older misses remain |  |
 | liquidation revision capture | recovering |  | 2026-12-22T03:03:49Z | 16/96 | running again; 16 of 96 in the last 24 h, older misses remain |  |
-| data collector | ok |  | 2026-12-22T03:44:23Z | 94/95 | last critical success 2 min ago |  |
-| external timer | ok |  | 2026-12-22T03:42:03Z |  | last arrival 4 min ago; 96 of 96 on time in 24 h |  |
+| data collector | ok |  | 2026-12-22T03:58:49Z | 94/95 | last critical success 2 min ago |  |
+| external timer | ok |  | 2026-12-22T03:57:01Z |  | last arrival 4 min ago; 96 of 96 on time in 24 h |  |
 | range forecasts (RC1D) | ok |  | 2026-12-22T00:00:00Z |  | all three horizons current |  |
 | range scoring | ok |  |  |  | no backlog |  |
 | range forecasts with calendar (RC1E) | ok |  | 2026-12-22T00:00:00Z |  | newest forecast is for 2026-12-22T00:00:00Z |  |
