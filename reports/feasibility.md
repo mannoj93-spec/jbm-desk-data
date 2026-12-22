@@ -1,6 +1,6 @@
 # Research feasibility
 
-Generated 2026-12-22T12:13:46Z by feasibility-1.3.0; source cutoff 2026-12-22T00:59Z. Read-only: it restates what the lab and the streams recorded and changes no definition. A zero the collection could not observe is marked **not observable**.
+Generated 2026-12-22T12:33:03Z by feasibility-1.3.0; source cutoff 2026-12-22T00:59Z. Read-only: it restates what the lab and the streams recorded and changes no definition. A zero the collection could not observe is marked **not observable**.
 
 ## Lab designs
 
@@ -103,9 +103,9 @@ Observable days = hours with a selected hourly control (the lab's coverage count
 
 | stream | limiting factor | detail |
 |---|---|---|
-| RC1D B2 vs B0 (24h) | time (accumulation) | {"blocks": 11, "calendar_exposure": {"basis": "calendar days since the stream start (one window per 4H decision)", "days": 87.34, "from": "2026-09-26T04:00:00Z"}, "checkpoint": {"block": 42, "need_blocks": 10}, "checkpoint_reached": {"about_utc": "2026-12-12", "basis": "mean rate since the stream start", "needed": 420, "review": "pending: the count is met; no review date or status change is regist |
-| RC1D B2 vs B0 (4h) | time (accumulation) | {"blocks": 11, "calendar_exposure": {"basis": "calendar days since the stream start (one window per 4H decision)", "days": 87.34, "from": "2026-09-26T04:00:00Z"}, "checkpoint": {"block": 42, "need_blocks": 10}, "checkpoint_reached": {"about_utc": "2026-12-11", "basis": "mean rate since the stream start", "needed": 420, "review": "pending: the count is met; no review date or status change is regist |
-| RC1D B2 vs B0 (72h) | time (accumulation) | {"blocks": 10, "calendar_exposure": {"basis": "calendar days since the stream start (one window per 4H decision)", "days": 87.34, "from": "2026-09-26T04:00:00Z"}, "checkpoint": {"block": 42, "need_blocks": 10}, "checkpoint_reached": {"about_utc": "2026-12-14", "basis": "mean rate since the stream start", "needed": 420, "review": "pending: the count is met; no review date or status change is regist |
+| RC1D B2 vs B0 (24h) | time (accumulation) | {"blocks": 11, "calendar_exposure": {"basis": "calendar days since the stream start (one window per 4H decision)", "days": 87.36, "from": "2026-09-26T04:00:00Z"}, "checkpoint": {"block": 42, "need_blocks": 10}, "checkpoint_reached": {"about_utc": "2026-12-12", "basis": "mean rate since the stream start", "needed": 420, "review": "pending: the count is met; no review date or status change is regist |
+| RC1D B2 vs B0 (4h) | time (accumulation) | {"blocks": 11, "calendar_exposure": {"basis": "calendar days since the stream start (one window per 4H decision)", "days": 87.36, "from": "2026-09-26T04:00:00Z"}, "checkpoint": {"block": 42, "need_blocks": 10}, "checkpoint_reached": {"about_utc": "2026-12-11", "basis": "mean rate since the stream start", "needed": 420, "review": "pending: the count is met; no review date or status change is regist |
+| RC1D B2 vs B0 (72h) | time (accumulation) | {"blocks": 10, "calendar_exposure": {"basis": "calendar days since the stream start (one window per 4H decision)", "days": 87.36, "from": "2026-09-26T04:00:00Z"}, "checkpoint": {"block": 42, "need_blocks": 10}, "checkpoint_reached": {"about_utc": "2026-12-14", "basis": "mean rate since the stream start", "needed": 420, "review": "pending: the count is met; no review date or status change is regist |
 | Companion B2 vs B1 (24h) | time (accumulation) | {"checkpoint": {"block": 42, "need_blocks": 10}, "late": 0, "missing": 249, "paired": 197} |
 | Companion B2 vs B1 (4h) | time (accumulation) | {"checkpoint": {"block": 42, "need_blocks": 10}, "late": 0, "missing": 253, "paired": 198} |
 | Companion B2 vs B1 (72h) | time (accumulation) | {"checkpoint": {"block": 42, "need_blocks": 10}, "late": 0, "missing": 238, "paired": 196} |
