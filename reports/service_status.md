@@ -1,6 +1,6 @@
 # Service status
 
-Generated 2026-12-22T20:53:26Z by service-status-1.0.0. 1 unknown; 1 degraded; 1 recovering; 15 verified running.
+Generated 2026-12-22T21:01:32Z by service-status-1.0.0. 1 unknown; 1 degraded; 1 recovering; 15 verified running.
 
 Stopped: its newest opportunities fail; recovering: the newest succeeded and older misses remain in 24 h; unknown is never healthy; legacy is listed apart; missed opportunities stay missed.
 
@@ -9,8 +9,8 @@ Stopped: its newest opportunities fail; recovering: the newest succeeded and old
 | timer credential | unknown |  |  |  | its expiry was never recorded; it could be as early as 2027-01-03T00:00:00Z | operator: read the expiry in GitHub (Settings > Developer settings > Fine-grained tokens) and record it in docs/acceptance/timer.json; never paste the token |
 | scheduled monitors | degraded |  |  |  | not running: native monitors | desk: run the named workflow by hand in GitHub Actions |
 | B1 companion benchmark | recovering |  | 2026-12-22T20:00:00Z | 4/6 | 4 of 6 decisions registered in time in 24 h |  |
-| data collector | ok |  | 2026-12-22T20:51:24Z | 94/95 | last critical success 2 min ago |  |
-| external timer | ok |  | 2026-12-22T20:42:02Z |  | last arrival 11 min ago; 96 of 96 on time in 24 h |  |
+| data collector | ok |  | 2026-12-22T20:59:43Z | 94/95 | last critical success 2 min ago |  |
+| external timer | ok |  | 2026-12-22T20:57:01Z |  | last arrival 5 min ago; 96 of 96 on time in 24 h |  |
 | range forecasts (RC1D) | ok |  | 2026-12-22T20:00:00Z |  | all three horizons current |  |
 | range scoring | ok |  |  |  | no backlog |  |
 | range forecasts with calendar (RC1E) | ok |  | 2026-12-22T20:00:00Z |  | newest forecast is for 2026-12-22T20:00:00Z |  |
@@ -18,7 +18,7 @@ Stopped: its newest opportunities fail; recovering: the newest succeeded and old
 | turnover study | ok |  | 2026-12-22T16:22:54Z | 5/5 | 5 of 5 in the last 24 h |  |
 | range calibration study | ok |  | 2026-12-22T20:23:03Z | 5/6 | 5 of 6 in the last 24 h |  |
 | state v2 study | ok |  | 2026-12-22T20:03:56Z | 21/24 | 21 of 24 in the last 24 h |  |
-| paired flow study | ok |  | 2026-12-22T20:03:55Z | 82/93 | 82 of 93 in the last 24 h |  |
+| paired flow study | ok |  | 2026-12-22T20:23:03Z | 83/94 | 83 of 94 in the last 24 h |  |
 | exchange stress capture | ok |  | 2026-12-22T20:04:11Z | 41/47 | 41 of 47 in the last 24 h |  |
 | liquidation revision capture | ok |  | 2026-12-22T20:04:13Z | 84/96 | 84 of 96 in the last 24 h |  |
 | options capture | ok |  | 2026-12-22T19:14:47Z | 21/23 | 21 of 23 in the last 24 h |  |
