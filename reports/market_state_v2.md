@@ -2,9 +2,9 @@
 
 Separate v2 prospective clock. No v1 pooling or retroactive repair; descriptive only.
 
-Generated 2026-12-23T20:22:37.070Z. Scheduled: 1389; recorded: 1389; eligible: 881; abstained: 4; scored: 876.
+Generated 2026-12-23T20:52:16.256Z. Scheduled: 1389; recorded: 1389; eligible: 881; abstained: 4; scored: 877.
 
-Primary paired Brier difference: 0.0020900874110733026. 90% block interval: None (null means insufficient evidence).
+Primary paired Brier difference: 0.0021302469661410002. 90% block interval: None (null means insufficient evidence).
 
 [Full report, clock, secondary contrasts and scheduled opportunities](market_state_v2.json)
 
