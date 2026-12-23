@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-23T06:34:19.927Z. Integrity: ok.
+Generated 2026-12-23T06:44:00.549Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-23T06:33:47.981Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-23T06:33:59.342Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-23T06:34:00.036Z
-- options_30d published report: fresh; last successful refresh: 2026-12-23T06:34:13.099Z
+- v1 published report: fresh; last successful refresh: 2026-12-23T06:43:08.698Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-23T06:43:25.379Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-23T06:43:26.416Z
+- options_30d published report: fresh; last successful refresh: 2026-12-23T06:43:49.572Z
 
 ## Coverage
 
@@ -28,10 +28,10 @@ None.
 | turnover | 6/6 | 100.0% | 0 |
 | range | 5/6 | 83.3% | 0 |
 | state | 7/24 | 29.2% | 0 |
-| paired | 93/93 | 100.0% | 0 |
+| paired | 94/94 | 100.0% | 0 |
 | state_v2 | 24/24 | 100.0% | 0 |
-| stress | 46/46 | 100.0% | 0 |
-| liquidations | 92/92 | 100.0% | 0 |
+| stress | 47/47 | 100.0% | 0 |
+| liquidations | 96/96 | 100.0% | 0 |
 | options capture | 23/23 | 100.0% | 0 |
 | options usability rr25_7d | 19/23 | 82.6% | 0 |
 | options usability rr25_30d | 23/23 | 100.0% | 0 |
@@ -42,7 +42,7 @@ range: scheduled 6; recorded 6; recorded on time 5; abstained 0; eligible 5. Abs
 
 state: scheduled 24; recorded 24; recorded on time 24; abstained 0; eligible 7. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-paired: scheduled 93; recorded 93; recorded on time 93; abstained 0; eligible 93. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+paired: scheduled 94; recorded 94; recorded on time 94; abstained 0; eligible 94. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 state_v2: scheduled 24; recorded 24; recorded on time 0; abstained 0; eligible 24. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
@@ -56,9 +56,9 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | turnover | 188/349 | 0 |
 | range | 184/349 | 0 |
 | state | 416/1398 | 0 |
-| paired | 3560/5588 | 3 |
-| stress | 1781/2794 | 2 |
-| liquidations | 3554/5588 | 4 |
+| paired | 3561/5589 | 2 |
+| stress | 1782/2795 | 1 |
+| liquidations | 3558/5592 | 0 |
 | options | 484/1397 | 1 |
 
 Primary external timer credential: expiry unknown; rotation check unknown. Status only, from docs/acceptance/timer.json; the credential is never read here.
@@ -95,9 +95,9 @@ Selected rr25_7d legs: 20 usable captures, 80 leg observations. Quote age median
 
 Selected rr25_30d legs: 24 usable captures, 96 leg observations. Quote age median (ms): 5087.5; relative spread median: 0.0384615384615385. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
-State v2 numerical replay: verified, 862 scores reproduced.
+State v2 numerical replay: verified, 863 scores reproduced.
 
-State v2 evidence: 862/1680 scored observations for the frozen minimum interval threshold; 5/10 block equivalents. Scheduled review: 2027-04-25T00:00:00.000Z. Block equivalents are not independent samples. Frozen interval and review rules; no automatic promotion.
+State v2 evidence: 863/1680 scored observations for the frozen minimum interval threshold; 5/10 block equivalents. Scheduled review: 2027-04-25T00:00:00.000Z. Block equivalents are not independent samples. Frozen interval and review rules; no automatic promotion.
 
 Immediate selected books: 13 usable / 192 attempted / 192 selected in 24h; median/p90 source lag (ms): 465 / 599.
 Immediate collector diagnostic, separate from both prospective pilots. Missing and budget-skipped captures are explicit; later sizes never replace original quotes.
