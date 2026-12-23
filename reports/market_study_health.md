@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-23T00:23:27.197Z. Integrity: ok.
+Generated 2026-12-23T00:30:48.887Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,21 +16,21 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-23T00:22:49.547Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-23T00:23:02.545Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-23T00:23:03.386Z
-- options_30d published report: fresh; last successful refresh: 2026-12-23T00:23:19.110Z
+- v1 published report: fresh; last successful refresh: 2026-12-23T00:30:16.753Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-23T00:30:28.236Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-23T00:30:28.933Z
+- options_30d published report: fresh; last successful refresh: 2026-12-23T00:30:42.022Z
 
 ## Coverage
 
 | Program | Successful / due | Coverage | Consecutive misses |
 |---|---:|---:|---:|
 | turnover | 5/5 | 100.0% | 0 |
-| range | 4/5 | 80.0% | 0 |
-| state | 0/23 | 0.0% | 23 |
-| paired | 94/94 | 100.0% | 0 |
-| state_v2 | 23/23 | 100.0% | 0 |
-| stress | 47/47 | 100.0% | 0 |
+| range | 5/6 | 83.3% | 0 |
+| state | 1/24 | 4.2% | 0 |
+| paired | 93/93 | 100.0% | 0 |
+| state_v2 | 24/24 | 100.0% | 0 |
+| stress | 46/46 | 100.0% | 0 |
 | liquidations | 92/92 | 100.0% | 0 |
 | options capture | 23/23 | 100.0% | 0 |
 | options usability rr25_7d | 19/23 | 82.6% | 2 |
@@ -38,15 +38,13 @@ None.
 
 turnover: scheduled 5; recorded 5; recorded on time 5; abstained 0; eligible 5. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-range: scheduled 5; recorded 5; recorded on time 4; abstained 0; eligible 4. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+range: scheduled 6; recorded 6; recorded on time 5; abstained 0; eligible 5. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state: scheduled 23; recorded 23; recorded on time 23; abstained 0; eligible 0. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+state: scheduled 24; recorded 24; recorded on time 24; abstained 0; eligible 1. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-paired: scheduled 94; recorded 94; recorded on time 94; abstained 0; eligible 94. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+paired: scheduled 93; recorded 93; recorded on time 93; abstained 0; eligible 93. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state_v2: scheduled 23; recorded 23; recorded on time 0; abstained 0; eligible 23. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
-
-state: newer verified success; the current miss alert is cleared. Historical misses remain.
+state_v2: scheduled 24; recorded 24; recorded on time 0; abstained 0; eligible 24. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 options: newer verified success; the current miss alert is cleared. Historical misses remain.
 
@@ -58,10 +56,10 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | Program | Successful / closed | Additional successes awaiting closure |
 |---|---:|---:|
 | turnover | 186/347 | 1 |
-| range | 182/347 | 1 |
-| state | 409/1391 | 1 |
+| range | 183/348 | 0 |
+| state | 410/1392 | 0 |
 | paired | 3536/5564 | 2 |
-| stress | 1769/2782 | 1 |
+| stress | 1769/2782 | 2 |
 | liquidations | 3530/5564 | 4 |
 | options | 478/1391 | 1 |
 
