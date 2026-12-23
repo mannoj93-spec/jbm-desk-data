@@ -1,10 +1,10 @@
 # Operational health
 
-Generated 2026-12-23T14:15:43Z by health-1.5.0 (runner UTC clock at the check (time.time)). this report is written by the collector run; older than 90 min means no collector run has persisted a newer report - the scheduler may have been silent, the run may not have executed (no runner), may have failed, or may have failed to persist; its contents are not current.
+Generated 2026-12-23T14:23:52Z by health-1.5.0 (runner UTC clock at the check (time.time)). this report is written by the collector run; older than 90 min means no collector run has persisted a newer report - the scheduler may have been silent, the run may not have executed (no runner), may have failed, or may have failed to persist; its contents are not current.
 
-**Native collector schedule (secondary trigger):** last scheduled collector run 2026-12-23T06:36:36Z (459.1 min); 13 silence(s) over 90 min in the last 72 h, longest 579 min. Native starts per closed day: 2026-12-20 6 of 97 automated runs; 2026-12-21 3 of 94 automated runs; 2026-12-22 4 of 97 automated runs. Each silence is in reports/health.json; incidents carry one summary row per day.
+**Native collector schedule (secondary trigger):** last scheduled collector run 2026-12-23T14:22:04Z (1.8 min); 13 silence(s) over 90 min in the last 72 h, longest 579 min. Native starts per closed day: 2026-12-20 6 of 97 automated runs; 2026-12-21 3 of 94 automated runs; 2026-12-22 4 of 97 automated runs. Each silence is in reports/health.json; incidents carry one summary row per day.
 
-**Service continuity:** healthy; last persisted critical success 2026-12-23T14:13:55Z (1.8 min); last automated activity 2026-12-23T14:13:55Z (critical success, recovery). 45-min acceptance target met now. Last 24 h: 96 slots; runs by source native-schedule 4, recovery 94; 95 of 95 slot intervals hold an automated critical success (95 hold any automated activity); longest gap between successes 21.5 min.
+**Service continuity:** healthy; last persisted critical success 2026-12-23T14:22:04Z (1.8 min); last automated activity 2026-12-23T14:22:04Z (critical success, native-schedule). 45-min acceptance target met now. Last 24 h: 96 slots; runs by source native-schedule 5, recovery 94; 95 of 95 slot intervals hold an automated critical success (95 hold any automated activity); longest gap between successes 21.5 min.
 
 **Range decisions:** 12-22T08:00 published; 12-22T12:00 published; 12-22T16:00 published; 12-22T20:00 published; 12-23T00:00 published; 12-23T04:00 published; 12-23T08:00 published; 12-23T12:00 published.
 
