@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-23T16:23:54.570Z. Integrity: ok.
+Generated 2026-12-23T16:28:12.812Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-23T16:23:04.684Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-23T16:23:21.382Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-23T16:23:22.402Z
-- options_30d published report: fresh; last successful refresh: 2026-12-23T16:23:43.348Z
+- v1 published report: fresh; last successful refresh: 2026-12-23T16:27:22.151Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-23T16:27:39.250Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-23T16:27:40.276Z
+- options_30d published report: fresh; last successful refresh: 2026-12-23T16:28:01.357Z
 
 ## Coverage
 
