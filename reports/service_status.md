@@ -1,14 +1,14 @@
 # Service status
 
-Generated 2026-12-23T08:34:28Z by service-status-1.0.0. 1 unknown; 17 verified running.
+Generated 2026-12-23T08:45:54Z by service-status-1.0.0. 1 unknown; 17 verified running.
 
 Stopped: its newest opportunities fail; recovering: the newest succeeded and older misses remain in 24 h; unknown is never healthy; legacy is listed apart; missed opportunities stay missed.
 
 | Service | State | Since | Last success | Last 24 h | Detail | Next action |
 |---|---|---|---|---|---|---|
 | timer credential | unknown |  |  |  | its expiry was never recorded; it could be as early as 2027-01-03T00:00:00Z | operator: read the expiry in GitHub (Settings > Developer settings > Fine-grained tokens) and record it in docs/acceptance/timer.json; never paste the token |
-| data collector | ok |  | 2026-12-23T08:32:28Z | 95/95 | last critical success 2 min ago |  |
-| external timer | ok |  | 2026-12-23T08:27:01Z |  | last arrival 7 min ago; 96 of 96 on time in 24 h |  |
+| data collector | ok |  | 2026-12-23T08:44:00Z | 95/95 | last critical success 2 min ago |  |
+| external timer | ok |  | 2026-12-23T08:42:03Z |  | last arrival 4 min ago; 96 of 96 on time in 24 h |  |
 | scheduled monitors | ok |  |  |  | running |  |
 | range forecasts (RC1D) | ok |  | 2026-12-23T08:00:00Z |  | all three horizons current |  |
 | range scoring | ok |  |  |  | no backlog |  |
