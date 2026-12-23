@@ -1,13 +1,13 @@
 # Market studies
 
-Generated 2026-12-23T09:04:19.155Z. Paper research only. Missing outcomes are never zero.
+Generated 2026-12-23T09:21:00.747Z. Paper research only. Missing outcomes are never zero.
 
 | Study | Status | Scheduled | On-time published | Scored / executed |
 |---|---|---:|---:|---:|
 | turnover | collecting (descriptive) | 358 | 195 | 195 |
-| range | collecting (descriptive) | 358 | 185 | 179 |
+| range | collecting (descriptive) | 358 | 185 | 180 |
 | state | collecting (descriptive) | 1432 | 430 | 426 |
-| paired | collecting (descriptive) | 5725 | 3613 | 3608 |
+| paired | collecting (descriptive) | 5726 | 3614 | 3608 |
 
 ## Primary comparisons
 
@@ -16,7 +16,7 @@ Turnover: higher is better. Range and probability scores: lower is better. A das
 | Study | Paired difference | 90% block interval | First verified launch |
 |---|---:|---|---|
 | turnover | 0.00203164 | — (insufficient blocks) | 2026-10-24T21:12:42.213Z |
-| range | 0.00429713 | — (insufficient blocks) | 2026-10-26T04:19:34.052Z |
+| range | 0.0043016 | — (insufficient blocks) | 2026-10-26T04:19:34.052Z |
 | state | 0.00226391 | — (insufficient blocks) | 2026-10-24T21:12:41.518Z |
 | paired | -0.0025291 | — (insufficient blocks) | 2026-10-24T18:31:17.940Z |
 
@@ -39,8 +39,8 @@ Returns, costs and turnover below cover closed intervals. Each latest trade open
 
 | Arm | 80% interval coverage | Mean interval width (ln H/L) |
 |---|---:|---:|
-| control | 72.07% | 0.0407832 |
-| calibrated | 74.30% | 0.0468962 |
+| control | 72.22% | 0.040927 |
+| calibrated | 74.44% | 0.0470343 |
 
 ## Paired-flow direction checks
 
@@ -57,7 +57,7 @@ Conditional hit rates exclude neutral signals. Scored and neutral counts stay vi
 
 ## Data usability pilots
 
-- Options: 1430 captures; usable 7d RR25 in 1257, usable 30d RR25 in 573; 1131 valid hourly changes.
+- Options: 1431 captures; usable 7d RR25 in 1258, usable 30d RR25 in 574; 1132 valid hourly changes.
 - Liquidations: 2639 comparable first/later vintage pairs; 0 direction changes. Capture states: `{"coverage-unknown": 14, "missed": 2078, "ok": 3607}`.
 - Exchange stress: 2863/2863 scheduled records. Capture states: `{"late-capture": 1, "missed": 1051, "ok": 1811}`. Ratings: `{"low": 1811}`.
 
