@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-23T18:34:52.570Z. Integrity: ok.
+Generated 2026-12-23T18:45:09.410Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-23T18:34:10.695Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-23T18:34:25.402Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-23T18:34:26.340Z
-- options_30d published report: fresh; last successful refresh: 2026-12-23T18:34:43.643Z
+- v1 published report: fresh; last successful refresh: 2026-12-23T18:44:40.560Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-23T18:44:51.187Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-23T18:44:51.841Z
+- options_30d published report: fresh; last successful refresh: 2026-12-23T18:45:03.321Z
 
 ## Coverage
 
@@ -30,8 +30,8 @@ None.
 | state | 16/24 | 66.7% | 0 |
 | paired | 93/93 | 100.0% | 0 |
 | state_v2 | 24/24 | 100.0% | 0 |
-| stress | 46/46 | 100.0% | 0 |
-| liquidations | 92/92 | 100.0% | 0 |
+| stress | 47/47 | 100.0% | 0 |
+| liquidations | 96/96 | 100.0% | 0 |
 | options capture | 23/23 | 100.0% | 0 |
 | options usability rr25_7d | 20/23 | 87.0% | 1 |
 | options usability rr25_30d | 23/23 | 100.0% | 0 |
@@ -56,9 +56,9 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | turnover | 191/352 | 0 |
 | range | 187/352 | 0 |
 | state | 425/1410 | 0 |
-| paired | 3608/5636 | 3 |
-| stress | 1805/2818 | 2 |
-| liquidations | 3602/5636 | 4 |
+| paired | 3609/5637 | 2 |
+| stress | 1806/2819 | 1 |
+| liquidations | 3606/5640 | 0 |
 | options | 495/1409 | 0 |
 
 Primary external timer credential: expiry unknown; rotation check unknown. Status only, from docs/acceptance/timer.json; the credential is never read here.
