@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-23T23:05:43.858Z. Integrity: ok.
+Generated 2026-12-23T23:21:26.335Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-23T23:04:53.767Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-23T23:05:10.427Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-23T23:05:11.452Z
-- options_30d published report: fresh; last successful refresh: 2026-12-23T23:05:32.656Z
+- v1 published report: fresh; last successful refresh: 2026-12-23T23:20:46.888Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-23T23:21:00.465Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-23T23:21:01.351Z
+- options_30d published report: fresh; last successful refresh: 2026-12-23T23:21:17.677Z
 
 ## Coverage
 
@@ -56,7 +56,7 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | turnover | 192/353 | 0 |
 | range | 188/353 | 0 |
 | state | 428/1414 | 0 |
-| paired | 3627/5655 | 2 |
+| paired | 3628/5656 | 2 |
 | stress | 1815/2828 | 1 |
 | liquidations | 3622/5656 | 4 |
 | options | 495/1414 | 0 |
@@ -94,7 +94,7 @@ State depth (state_v2_last_24h): 24 forecasts, 0 abstentions; 0 unavailable dept
 
 Selected rr25_7d legs: 17 usable captures, 68 leg observations. Quote age median (ms): 4493.5; relative spread median: 0.06896551724137925. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
-Selected rr25_30d legs: 24 usable captures, 96 leg observations. Quote age median (ms): 4697.0; relative spread median: 0.04013422818791943. Repeated legs and horizons are dependent; missing sizes stay unavailable.
+Selected rr25_30d legs: 24 usable captures, 96 leg observations. Quote age median (ms): 4521.0; relative spread median: 0.04054239145322562. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
 State v2 numerical replay: verified, 879 scores reproduced.
 
