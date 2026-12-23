@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-23T00:06:25.698Z. Integrity: ok.
+Generated 2026-12-23T00:23:27.197Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-23T00:05:47.051Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-23T00:06:00.992Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-23T00:06:01.846Z
-- options_30d published report: fresh; last successful refresh: 2026-12-23T00:06:17.480Z
+- v1 published report: fresh; last successful refresh: 2026-12-23T00:22:49.547Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-23T00:23:02.545Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-23T00:23:03.386Z
+- options_30d published report: fresh; last successful refresh: 2026-12-23T00:23:19.110Z
 
 ## Coverage
 
@@ -48,6 +48,8 @@ state_v2: scheduled 23; recorded 23; recorded on time 0; abstained 0; eligible 2
 
 state: newer verified success; the current miss alert is cleared. Historical misses remain.
 
+options: newer verified success; the current miss alert is cleared. Historical misses remain.
+
 ## Since recovery deployment
 
 Study recovery deployment (PR #53), 2026-10-26T00:58:03Z; commit `d03301c59ec95502e716faf06502c875298a2866`.
@@ -55,13 +57,13 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 
 | Program | Successful / closed | Additional successes awaiting closure |
 |---|---:|---:|
-| turnover | 186/347 | 0 |
-| range | 182/347 | 0 |
+| turnover | 186/347 | 1 |
+| range | 182/347 | 1 |
 | state | 409/1391 | 1 |
-| paired | 3535/5563 | 2 |
+| paired | 3536/5564 | 2 |
 | stress | 1769/2782 | 1 |
 | liquidations | 3530/5564 | 4 |
-| options | 478/1391 | 0 |
+| options | 478/1391 | 1 |
 
 Primary external timer credential: expiry unknown; rotation check unknown. Status only, from docs/acceptance/timer.json; the credential is never read here.
 
@@ -73,7 +75,7 @@ Warnings:
 - state: last-24h operational coverage below 80% (not a research threshold)
 - 3 retained source-quality incidents; affected score windows are listed without changing results
 
-Paired study: 3571 scored forecasts; 3102 unique entries; 792 windows in the largest disjoint subset. These are not independent-sample counts.
+Paired study: 3573 scored forecasts; 3103 unique entries; 793 windows in the largest disjoint subset. These are not independent-sample counts.
 Sensitivity only: average within each shared entry, then across entries. Overlapping windows remain dependent; no new primary, interval or support claim. Equal minute entry clocks cannot establish a subminute execution or latency advantage.
 
 State depth (last_24h): 24 forecasts, 0 abstentions; 0 unavailable depth ages. Median/max age in minutes: 29.758333333333333 / 30.283333333333335.
@@ -93,9 +95,9 @@ State depth (since_deployment): 1392 forecasts, 454 abstentions; 506 unavailable
 
 State depth (state_v2_last_24h): 24 forecasts, 0 abstentions; 0 unavailable depth ages. Median/max age in minutes: 19.85 / 29.966666666666665.
 
-Selected rr25_7d legs: 20 usable captures, 80 leg observations. Quote age median (ms): 4956.5; relative spread median: 0.06666666666666661. Repeated legs and horizons are dependent; missing sizes stay unavailable.
+Selected rr25_7d legs: 20 usable captures, 80 leg observations. Quote age median (ms): 5034.0; relative spread median: 0.06666666666666661. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
-Selected rr25_30d legs: 24 usable captures, 96 leg observations. Quote age median (ms): 4956.5; relative spread median: 0.03773584905660381. Repeated legs and horizons are dependent; missing sizes stay unavailable.
+Selected rr25_30d legs: 24 usable captures, 96 leg observations. Quote age median (ms): 5034.5; relative spread median: 0.03773584905660381. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
 State v2 numerical replay: verified, 856 scores reproduced.
 
