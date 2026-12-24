@@ -60,6 +60,15 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           DIR1_SHADOW: ${{ vars.DIR1_SHADOW }}
         run: python -m research_tools.dir1_capture dispatch
+      # Repo 2.35.0: the five spot books for the coming quarter hour, once per arrival. Runs from the merge on; the repository
+      # variable SPOT_BOOK set to `off` stops it. Its failure never touches the dispatch above.
+      - name: Start the next spot order-book record (unless SPOT_BOOK is off)
+        if: always() && !inputs.dry_run
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          SPOT_BOOK: ${{ vars.SPOT_BOOK }}
+        run: python -m research_tools.spot_book dispatch
   # The service watch runs on the same independent trigger, so a silent collector is reported even while GitHub's
   # scheduler starts no watchdog run. It fails when no automated (native or recovery) collector run is stored within
   # the stale limit; a native-only silence is a warning (watchdog.py).
