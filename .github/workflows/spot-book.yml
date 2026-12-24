@@ -1,0 +1,46 @@
+name: Spot order books
+run-name: Spot books ${{ inputs.slot || 'next quarter hour' }}
+# Repo 2.35.0. A RECORDER ONLY: the displayed spot books of five exchanges, once per quarter hour (research_tools/spot_book.py).
+# It pushes only to the branch spot-book-data - never to main - so it holds no repo-write lock and no other job waits for it,
+# reads it or is moved by it. Started by the recovery dispatcher on the external timer (:12, :27, :42, :57); it then waits on the
+# runner until 60 seconds before the quarter hour, so a slow start costs waiting time, not freshness.
+# Stop it with the repository variable SPOT_BOOK = off.
+on:
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'The quarter hour to record (ISO, UTC); blank = the next one'
+        required: false
+        type: string
+        default: ''
+permissions:
+  contents: write      # the data branch only (DataBranch refuses main)
+concurrency:
+  group: spot-book
+  cancel-in-progress: false
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22      # an arrival just after a quarter hour waits most of the next one
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          filter: blob:none
+          sparse-checkout: |            # cone mode: root files plus the code this needs; none of the records
+            research_tools
+            regression
+            .github
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Tests of the recorder (refuse to run untested code)
+        run: PYTHONDONTWRITEBYTECODE=1 python -m unittest regression.test_spot_book
+      - name: Record this quarter hour
+        env:
+          SPOT_BOOK_REMOTE: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+          SLOT: ${{ inputs.slot }}
+        run: |
+          args=()
+          if [ -n "$SLOT" ]; then args+=(--slot "$SLOT"); fi
+          python -m research_tools.spot_book run "${args[@]}"

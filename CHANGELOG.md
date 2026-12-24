@@ -1,3 +1,16 @@
+# Revision 2.35.0 — 2026-12-24 a recorder for the spot order book
+
+A recorder only, on top of 2.34.0. **No study, report, forecast, registration or protocol reads it or is changed by it.**
+
+- **Why:** a frozen test of the futures book (OB-1) demonstrated no effect, and could not speak to the spot book, for which no public
+  archive was found. The record has to be made forward (`docs/proposals/2026-12-24-spot-book-imbalance.md`; the test there is proposed, not frozen).
+- **Recorder** (`research_tools/spot_book.py`, `spot-book.yml`): Binance, Coinbase, OKX, Kraken and Bitstamp together, 60 s before each
+  quarter hour; displayed BTC in 10 bp steps to 2.5% a side; one sealed file per slot on the branch `spot-book-data`, never `main`,
+  confirmed by reading the branch back. Beyond an exchange's returned book is null, never zero; one failed exchange leaves the others.
+- **Started by** a last, `continue-on-error` step of the recovery dispatcher, once per arrival, **from the merge on**. The repository
+  variable `SPOT_BOOK` set to `off` stops it.
+- Tests: `regression/test_spot_book.py` (25). Not verified before the merge: whether every exchange answers GitHub's runners.
+
 # Revision 2.34.0 — 2026-12-22 DIR1's inputs: why the hour is empty, and an isolated shadow capture
 
 Research diagnostics only, on top of 2.33.0. **DIR1 stays prepared**: its protocol, `panel-1.1.0`, the 15-minute grid and the 900 s

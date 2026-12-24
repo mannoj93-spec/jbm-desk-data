@@ -726,3 +726,12 @@ calendar does not cover the decision: re-verify the schedules, update `calendars
 package's copy) with a new `retrieved_utc`, and RC1E resumes at the next decision. A changed RC1E module refuses to
 forecast until `streams/range-rc1e/registration.json` accepts its bytes (append to `modules` with the reason).
 Commands: `python -m research_tools.range_rc1e refit|forecast|confirm|score|status|replay <id>`.
+
+## Spot order-book recorder (2.35.0)
+
+`spot-book.yml` records the displayed spot books of five exchanges once per quarter hour on the branch `spot-book-data`; nothing in
+production reads it. **Stop it:** repository variable `SPOT_BOOK` = `off` (Settings > Secrets and variables > Actions > Variables).
+Remove the variable to start it again; the quarter hours in between are not recoverable. A red run means no exchange answered, the run
+started more than four minutes late, or the branch did not confirm the file; one failed exchange is a green run whose file says so.
+It adds about 96 runs a day, so a repository-wide run listing nears GitHub's 1,000-result limit sooner: a 24 h service acceptance
+window (33 h of runs) still fits.
