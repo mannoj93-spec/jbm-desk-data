@@ -1,6 +1,6 @@
 # Service status
 
-Generated 2026-12-24T02:16:18Z by service-status-1.0.0. 1 stopped; 1 unknown; 1 degraded; 15 verified running.
+Generated 2026-12-24T02:30:56Z by service-status-1.0.0. 1 stopped; 1 unknown; 1 degraded; 15 verified running.
 
 Stopped: its newest opportunities fail; recovering: the newest succeeded and older misses remain in 24 h; unknown is never healthy; legacy is listed apart; missed opportunities stay missed.
 
@@ -9,8 +9,8 @@ Stopped: its newest opportunities fail; recovering: the newest succeeded and old
 | options capture | stopped | 2026-12-23T16:15:14Z | 2026-12-23T16:15:14Z | 14/23 | 9 opportunities in a row missed | desk: open the Market studies runs in GitHub Actions and read the first failed step |
 | timer credential | unknown |  |  |  | its expiry was never recorded; it could be as early as 2027-01-03T00:00:00Z | operator: read the expiry in GitHub (Settings > Developer settings > Fine-grained tokens) and record it in docs/acceptance/timer.json; never paste the token |
 | range calibration study | degraded | 2026-12-24T00:00:00Z | 2026-12-23T20:22:06Z | 5/6 | the last 1 missed | desk: watch the next opportunity |
-| data collector | ok |  | 2026-12-24T02:14:14Z | 95/95 | last critical success 2 min ago |  |
-| external timer | ok |  | 2026-12-24T02:12:02Z |  | last arrival 4 min ago; 96 of 96 on time in 24 h |  |
+| data collector | ok |  | 2026-12-24T02:29:09Z | 95/95 | last critical success 2 min ago |  |
+| external timer | ok |  | 2026-12-24T02:27:01Z |  | last arrival 4 min ago; 96 of 96 on time in 24 h |  |
 | scheduled monitors | ok |  |  |  | running |  |
 | range forecasts (RC1D) | ok |  | 2026-12-24T00:00:00Z |  | all three horizons current |  |
 | range scoring | ok |  |  |  | no backlog |  |
