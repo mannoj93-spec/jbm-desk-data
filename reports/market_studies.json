@@ -1,5 +1,5 @@
 {
-  "generated_ms": 1798069711908,
+  "generated_ms": 1798070723108,
   "activation": {
     "commit": "c37fa7906c02ff9407e1a1bdf73f04f69d24a9ce",
     "confirmed_ms": 1792863369620,
@@ -8,13 +8,13 @@
   },
   "studies": {
     "turnover": {
-      "scheduled": 361,
+      "scheduled": 362,
       "recorded": 361,
       "states": {
         "ready": 198,
         "missed": 163
       },
-      "missing_run": 0,
+      "missing_run": 1,
       "on_time_published": 198,
       "late_publication": 0,
       "pending_confirmation": 0,
@@ -23,8 +23,8 @@
       "status": "collecting (descriptive)",
       "results": {
         "executed": 198,
-        "scheduled": 361,
-        "coverage": 0.5484764542936288,
+        "scheduled": 362,
+        "coverage": 0.5469613259668509,
         "primary_stressed_sharpe_difference": 0.008263061330366028,
         "primary_ci90": null,
         "arms": {
@@ -152,7 +152,7 @@
         "status": "collecting (descriptive)",
         "checkpoint_rules": "Descriptive only before 365 days and 20 blocks. Support requires stressed primary 90% block interval above zero, >=80% scheduled coverage, both B2 volatilities 10%-20%, and B2_10 drawdown no more than 2 percentage points worse. No automated promotion.",
         "review": {
-          "days_since_launch": 60.1082140625,
+          "days_since_launch": 60.119917766203706,
           "C1_due": false,
           "C2_due": false,
           "action": "operator review only; no automatic status change"
@@ -164,13 +164,13 @@
       }
     },
     "range": {
-      "scheduled": 361,
+      "scheduled": 362,
       "recorded": 361,
       "states": {
         "missed": 173,
         "ready": 188
       },
-      "missing_run": 0,
+      "missing_run": 1,
       "on_time_published": 188,
       "late_publication": 0,
       "pending_confirmation": 0,
@@ -199,12 +199,12 @@
       }
     },
     "state": {
-      "scheduled": 1446,
-      "recorded": 1446,
+      "scheduled": 1447,
+      "recorded": 1447,
       "states": {
         "missed": 523,
         "ready": 440,
-        "abstained": 459,
+        "abstained": 460,
         "warmup": 24
       },
       "missing_run": 0,
@@ -242,23 +242,23 @@
       }
     },
     "paired": {
-      "scheduled": 5784,
-      "recorded": 5784,
+      "scheduled": 5785,
+      "recorded": 5785,
       "states": {
         "missed": 2105,
-        "ready": 3676,
+        "ready": 3677,
         "abstained": 3
       },
       "missing_run": 0,
-      "on_time_published": 3672,
+      "on_time_published": 3673,
       "late_publication": 4,
       "pending_confirmation": 0,
-      "scored": 3667,
+      "scored": 3668,
       "launch_ms": 1792866677940,
       "status": "collecting (descriptive)",
       "results": {
-        "paired": 3667,
-        "mean_difference": -0.0027099809108262884,
+        "paired": 3668,
+        "mean_difference": -0.0027092420937840783,
         "block_size": 672,
         "complete_block_equivalents": 5,
         "ci90": null,
@@ -269,105 +269,105 @@
       "conditional_hits": {
         "60": {
           "perp_original_clock": {
-            "scored": 3667,
-            "directional": 2040,
+            "scored": 3668,
+            "directional": 2041,
             "neutral": 1627,
             "hits": 986,
-            "conditional_hit_rate": 0.48333333333333334
+            "conditional_hit_rate": 0.48309652131308184
           },
           "perp_synchronized_clock": {
-            "scored": 3667,
-            "directional": 2040,
+            "scored": 3668,
+            "directional": 2041,
             "neutral": 1627,
             "hits": 986,
-            "conditional_hit_rate": 0.48333333333333334
+            "conditional_hit_rate": 0.48309652131308184
           },
           "combined_synchronized_clock": {
-            "scored": 3667,
-            "directional": 1997,
+            "scored": 3668,
+            "directional": 1998,
             "neutral": 1670,
             "hits": 979,
-            "conditional_hit_rate": 0.4902353530295443
+            "conditional_hit_rate": 0.48998998998999
           }
         },
         "15": {
           "perp_original_clock": {
-            "scored": 3667,
-            "directional": 2040,
+            "scored": 3668,
+            "directional": 2041,
             "neutral": 1627,
             "hits": 979,
-            "conditional_hit_rate": 0.47990196078431374
+            "conditional_hit_rate": 0.4796668299853013
           },
           "perp_synchronized_clock": {
-            "scored": 3667,
-            "directional": 2040,
+            "scored": 3668,
+            "directional": 2041,
             "neutral": 1627,
             "hits": 979,
-            "conditional_hit_rate": 0.47990196078431374
+            "conditional_hit_rate": 0.4796668299853013
           },
           "combined_synchronized_clock": {
-            "scored": 3667,
-            "directional": 1997,
+            "scored": 3668,
+            "directional": 1998,
             "neutral": 1670,
             "hits": 944,
-            "conditional_hit_rate": 0.4727090635953931
+            "conditional_hit_rate": 0.4724724724724725
           }
         }
       },
       "equal_entry_clock_share": 1.0,
-      "secondary_15m_difference": 0.0011078538314698663,
+      "secondary_15m_difference": 0.0011075517993456925,
       "clock_only_60m_difference": 0.0
     }
   },
   "pilots": {
     "stress": {
-      "opportunities": 2892,
-      "records": 2892,
+      "opportunities": 2893,
+      "records": 2893,
       "states": {
         "missed": 1051,
-        "ok": 1840,
+        "ok": 1841,
         "late-capture": 1
       },
       "ratings": {
-        "low": 1840
+        "low": 1841
       },
       "rating_transitions": 0,
       "insurance_ranges": {
         "BNBUSDT,BTCUSDT,BTCUSDT_261225,BTCUSDT_270326,ETHBTC,ETHUSDT,ETHUSDT_261225,ETHUSDT_270326/LDUSDT": {
-          "n": 1840,
+          "n": 1841,
           "min": 1e-08,
           "max": 1e-08,
           "unique": 1
         },
         "BNBUSDT,BTCUSDT,BTCUSDT_261225,BTCUSDT_270326,ETHBTC,ETHUSDT,ETHUSDT_261225,ETHUSDT_270326/USDC": {
-          "n": 1840,
+          "n": 1841,
           "min": 199980383.58181804,
           "max": 499980383.5818181,
           "unique": 2
         },
         "BNBUSDT,BTCUSDT,BTCUSDT_261225,BTCUSDT_270326,ETHBTC,ETHUSDT,ETHUSDT_261225,ETHUSDT_270326/USDT": {
-          "n": 1840,
+          "n": 1841,
           "min": 649666759.4281832,
           "max": 799627277.7244676,
-          "unique": 41
+          "unique": 42
         },
         "BNBUSDT,BTCUSDT,BTCUSDT_261225,BTCUSDT_270326,ETHBTC,ETHUSDT,ETHUSDT_261225,ETHUSDT_270326/BTC": {
-          "n": 1840,
+          "n": 1841,
           "min": 69.00161004,
           "max": 69.65542334,
           "unique": 35
         },
         "BNBUSDT,BTCUSDT,BTCUSDT_261225,BTCUSDT_270326,ETHBTC,ETHUSDT,ETHUSDT_261225,ETHUSDT_270326/BNB": {
-          "n": 1840,
+          "n": 1841,
           "min": 1.45e-06,
           "max": 1.45e-06,
           "unique": 1
         },
         "BNBUSDT,BTCUSDT,BTCUSDT_261225,BTCUSDT_270326,ETHBTC,ETHUSDT,ETHUSDT_261225,ETHUSDT_270326/BNFCR": {
-          "n": 1840,
-          "min": 1861110.97479921,
+          "n": 1841,
+          "min": 1861107.08815731,
           "max": 1873252.52579221,
-          "unique": 41
+          "unique": 42
         }
       },
       "interpretation": "risk ratings, not realized ADL events; no predictive study"
@@ -375,7 +375,7 @@
     "liquidations": {
       "states": {
         "missed": 2078,
-        "ok": 3663,
+        "ok": 3667,
         "coverage-unknown": 14
       },
       "revisions": [
@@ -34646,10 +34646,10 @@
         {
           "end": 1798005600000,
           "vintage_hours": 18,
-          "comparable": false,
-          "size_revision": null,
-          "signal_flip": null,
-          "eligibility_flip": null
+          "comparable": true,
+          "size_revision": 0.0,
+          "signal_flip": false,
+          "eligibility_flip": false
         },
         {
           "end": 1798009200000,
@@ -34926,10 +34926,10 @@
         {
           "end": 1798048800000,
           "vintage_hours": 6,
-          "comparable": false,
-          "size_revision": null,
-          "signal_flip": null,
-          "eligibility_flip": null
+          "comparable": true,
+          "size_revision": 0.0,
+          "signal_flip": false,
+          "eligibility_flip": false
         },
         {
           "end": 1798048800000,
@@ -35038,10 +35038,10 @@
         {
           "end": 1798066800000,
           "vintage_hours": 1,
-          "comparable": false,
-          "size_revision": null,
-          "signal_flip": null,
-          "eligibility_flip": null
+          "comparable": true,
+          "size_revision": 0.0,
+          "signal_flip": false,
+          "eligibility_flip": false
         },
         {
           "end": 1798066800000,
@@ -35053,6 +35053,30 @@
         },
         {
           "end": 1798066800000,
+          "vintage_hours": 18,
+          "comparable": false,
+          "size_revision": null,
+          "signal_flip": null,
+          "eligibility_flip": null
+        },
+        {
+          "end": 1798070400000,
+          "vintage_hours": 1,
+          "comparable": false,
+          "size_revision": null,
+          "signal_flip": null,
+          "eligibility_flip": null
+        },
+        {
+          "end": 1798070400000,
+          "vintage_hours": 6,
+          "comparable": false,
+          "size_revision": null,
+          "signal_flip": null,
+          "eligibility_flip": null
+        },
+        {
+          "end": 1798070400000,
           "vintage_hours": 18,
           "comparable": false,
           "size_revision": null,
@@ -35064,7 +35088,7 @@
     },
     "options": {
       "captures": 1445,
-      "expected_hourly_slots": 1446,
+      "expected_hourly_slots": 1447,
       "rr25_7d_states": {
         "ok": 1265,
         "31OCT26:low-oi|6NOV26:ok": 5,
