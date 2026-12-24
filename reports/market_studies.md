@@ -1,13 +1,13 @@
 # Market studies
 
-Generated 2026-12-24T00:40:23.939Z. Paper research only. Missing outcomes are never zero.
+Generated 2026-12-24T00:50:53.045Z. Paper research only. Missing outcomes are never zero.
 
 | Study | Status | Scheduled | On-time published | Scored / executed |
 |---|---|---:|---:|---:|
 | turnover | collecting (descriptive) | 362 | 199 | 199 |
-| range | collecting (descriptive) | 362 | 188 | 182 |
+| range | collecting (descriptive) | 362 | 188 | 183 |
 | state | collecting (descriptive) | 1447 | 440 | 438 |
-| paired | collecting (descriptive) | 5787 | 3675 | 3670 |
+| paired | collecting (descriptive) | 5788 | 3676 | 3671 |
 
 ## Primary comparisons
 
@@ -16,9 +16,9 @@ Turnover: higher is better. Range and probability scores: lower is better. A das
 | Study | Paired difference | 90% block interval | First verified launch |
 |---|---:|---|---|
 | turnover | 0.00877277 | — (insufficient blocks) | 2026-10-24T21:12:42.213Z |
-| range | 0.0038052 | — (insufficient blocks) | 2026-10-26T04:19:34.052Z |
+| range | 0.00394145 | — (insufficient blocks) | 2026-10-26T04:19:34.052Z |
 | state | 0.00194401 | — (insufficient blocks) | 2026-10-24T21:12:41.518Z |
-| paired | -0.00270777 | — (insufficient blocks) | 2026-10-24T18:31:17.940Z |
+| paired | -0.00270703 | — (insufficient blocks) | 2026-10-24T18:31:17.940Z |
 
 ## Turnover accounts
 
@@ -39,8 +39,8 @@ Returns, costs and turnover below cover closed intervals. Each latest trade open
 
 | Arm | 80% interval coverage | Mean interval width (ln H/L) |
 |---|---:|---:|
-| control | 71.98% | 0.0411393 |
-| calibrated | 74.18% | 0.0472356 |
+| control | 71.58% | 0.0413559 |
+| calibrated | 73.77% | 0.0474361 |
 
 ## Paired-flow direction checks
 
@@ -48,12 +48,12 @@ Conditional hit rates exclude neutral signals. Scored and neutral counts stay vi
 
 | Horizon | Arm | Scored | Directional | Neutral | Conditional hit rate |
 |---|---|---:|---:|---:|---:|
-| 60m | perp_original_clock | 3670 | 2042 | 1628 | 48.33% |
-| 60m | perp_synchronized_clock | 3670 | 2042 | 1628 | 48.33% |
-| 60m | combined_synchronized_clock | 3670 | 1999 | 1671 | 49.02% |
-| 15m | perp_original_clock | 3670 | 2042 | 1628 | 47.99% |
-| 15m | perp_synchronized_clock | 3670 | 2042 | 1628 | 47.99% |
-| 15m | combined_synchronized_clock | 3670 | 1999 | 1671 | 47.27% |
+| 60m | perp_original_clock | 3671 | 2042 | 1629 | 48.33% |
+| 60m | perp_synchronized_clock | 3671 | 2042 | 1629 | 48.33% |
+| 60m | combined_synchronized_clock | 3671 | 1999 | 1672 | 49.02% |
+| 15m | perp_original_clock | 3671 | 2042 | 1629 | 47.99% |
+| 15m | perp_synchronized_clock | 3671 | 2042 | 1629 | 47.99% |
+| 15m | combined_synchronized_clock | 3671 | 1999 | 1672 | 47.27% |
 
 ## Data usability pilots
 
