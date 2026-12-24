@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-24T19:06:43.682Z. Integrity: ok.
+Generated 2026-12-24T19:20:25.066Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-24T19:06:04.005Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-24T19:06:17.676Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-24T19:06:18.523Z
-- options_30d published report: fresh; last successful refresh: 2026-12-24T19:06:34.857Z
+- v1 published report: fresh; last successful refresh: 2026-12-24T19:19:44.106Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-24T19:19:58.606Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-24T19:19:59.508Z
+- options_30d published report: fresh; last successful refresh: 2026-12-24T19:20:16.181Z
 
 ## Coverage
 
@@ -58,7 +58,7 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | turnover | 197/358 | 0 |
 | range | 192/358 | 0 |
 | state | 438/1434 | 1 |
-| paired | 3707/5735 | 2 |
+| paired | 3708/5736 | 2 |
 | stress | 1855/2868 | 1 |
 | liquidations | 3702/5736 | 4 |
 | options | 505/1434 | 0 |
@@ -75,7 +75,7 @@ Warnings:
 - options rr25_7d: 10/23 closed opportunities usable (<80%; quality warning, not a collection outage)
 - 3 retained source-quality incidents; affected score windows are listed without changing results
 
-Paired study: 3744 scored forecasts; 3246 unique entries; 829 windows in the largest disjoint subset. These are not independent-sample counts.
+Paired study: 3745 scored forecasts; 3247 unique entries; 829 windows in the largest disjoint subset. These are not independent-sample counts.
 Sensitivity only: average within each shared entry, then across entries. Overlapping windows remain dependent; no new primary, interval or support claim. Equal minute entry clocks cannot establish a subminute execution or latency advantage.
 
 State depth (last_24h): 24 forecasts, 11 abstentions; 0 unavailable depth ages. Median/max age in minutes: 29.93333333333333 / 30.316666666666666.
@@ -96,7 +96,7 @@ State depth (since_deployment): 1435 forecasts, 468 abstentions; 506 unavailable
 
 State depth (state_v2_last_24h): 24 forecasts, 0 abstentions; 0 unavailable depth ages. Median/max age in minutes: 18.700000000000003 / 29.966666666666665.
 
-Selected rr25_7d legs: 10 usable captures, 40 leg observations. Quote age median (ms): 4645.0; relative spread median: 0.0833333333333334. Repeated legs and horizons are dependent; missing sizes stay unavailable.
+Selected rr25_7d legs: 11 usable captures, 44 leg observations. Quote age median (ms): 4715.5; relative spread median: 0.07870370370370375. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
 Selected rr25_30d legs: 21 usable captures, 84 leg observations. Quote age median (ms): 4415.5; relative spread median: 0.041666666666666706. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
@@ -104,7 +104,7 @@ State v2 numerical replay: verified, 899 scores reproduced.
 
 State v2 evidence: 899/1680 scored observations for the frozen minimum interval threshold; 5/10 block equivalents. Scheduled review: 2027-04-25T00:00:00.000Z. Block equivalents are not independent samples. Frozen interval and review rules; no automatic promotion.
 
-Immediate selected books: 15 usable / 172 attempted / 172 selected in 24h; median/p90 source lag (ms): 525 / 648.
+Immediate selected books: 15 usable / 180 attempted / 180 selected in 24h; median/p90 source lag (ms): 525 / 648.
 Immediate collector diagnostic, separate from both prospective pilots. Missing and budget-skipped captures are explicit; later sizes never replace original quotes.
 
 ## Source quality
