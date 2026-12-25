@@ -1,8 +1,8 @@
 {
   "schema": "market-study-health/1",
-  "generated_utc": "2026-12-25T06:06:55.179Z",
-  "generated_ms": 1798178815179,
-  "window_start_ms": 1798092415179,
+  "generated_utc": "2026-12-25T06:20:11.557Z",
+  "generated_ms": 1798179611557,
+  "window_start_ms": 1798093211557,
   "stale_after_minutes": 45,
   "paused": false,
   "studies": {
@@ -455,7 +455,7 @@
         "ok": 94
       },
       "consecutive_misses": 0,
-      "last_success_ms": 1798176793801,
+      "last_success_ms": 1798177704287,
       "pending_successful": 2,
       "recovered_before_close": false,
       "active_consecutive_misses": 0,
@@ -470,21 +470,11 @@
       "publication_delay_minutes": {
         "n": 94,
         "min": 2.26215,
-        "median": 3.95115,
+        "median": 3.924875,
         "p90": 18.53355,
         "max": 23.58663333333333
       },
       "opportunities": [
-        {
-          "slot": 1798092900000,
-          "state": "ok",
-          "success_ms": 1798093274156,
-          "recorded": true,
-          "forecast_state": "ready",
-          "recorded_on_time": true,
-          "eligible_forecast": true,
-          "reason": null
-        },
         {
           "slot": 1798093800000,
           "state": "ok",
@@ -1414,6 +1404,16 @@
           "recorded_on_time": true,
           "eligible_forecast": true,
           "reason": null
+        },
+        {
+          "slot": 1798177500000,
+          "state": "ok",
+          "success_ms": 1798177704287,
+          "recorded": true,
+          "forecast_state": "ready",
+          "recorded_on_time": true,
+          "eligible_forecast": true,
+          "reason": null
         }
       ]
     },
@@ -1787,7 +1787,7 @@
         },
         "consecutive_misses": 0,
         "last_success_ms": 1798175891356,
-        "pending_successful": 0,
+        "pending_successful": 1,
         "recovered_before_close": false,
         "active_consecutive_misses": 0
       },
@@ -1831,31 +1831,31 @@
   "components": {
     "v1": {
       "integrity": "ok",
-      "verified_ms": 1798178815179
+      "verified_ms": 1798179611557
     },
     "state_v2": {
       "integrity": "ok",
-      "verified_ms": 1798178815179
+      "verified_ms": 1798179611557
     },
     "options_expiry": {
       "integrity": "ok",
-      "verified_ms": 1798178815179
+      "verified_ms": 1798179611557
     },
     "options_30d": {
       "integrity": "ok",
-      "verified_ms": 1798178815179
+      "verified_ms": 1798179611557
     },
     "immediate_books": {
       "integrity": "ok",
-      "verified_ms": 1798178815179
+      "verified_ms": 1798179611557
     },
     "source_quality": {
       "integrity": "ok",
-      "verified_ms": 1798178815179
+      "verified_ms": 1798179611557
     },
     "report_freshness": {
       "integrity": "ok",
-      "verified_ms": 1798178815179
+      "verified_ms": 1798179611557
     }
   },
   "depth_diagnostics": {
@@ -14486,26 +14486,26 @@
         "abstention_rate": 0.3273356401384083
       },
       "paired": {
-        "due": 5779,
-        "successful": 3751,
-        "coverage": 0.6490742342965911,
+        "due": 5780,
+        "successful": 3752,
+        "coverage": 0.6491349480968858,
         "states": {
-          "ok": 3751,
+          "ok": 3752,
           "abstained": 3,
           "missed": 2021,
           "late-publication": 4
         },
         "consecutive_misses": 0,
-        "last_success_ms": 1798176793801,
+        "last_success_ms": 1798177704287,
         "pending_successful": 2,
         "recovered_before_close": false,
         "active_consecutive_misses": 0,
-        "recorded": 5779,
-        "eligible_forecasts": 3751,
-        "recorded_on_time": 3759,
-        "scheduled": 5779,
+        "recorded": 5780,
+        "eligible_forecasts": 3752,
+        "recorded_on_time": 3760,
+        "scheduled": 5780,
         "abstained": 3,
-        "abstention_rate": 0.0005191209551825575
+        "abstention_rate": 0.0005190311418685121
       }
     },
     "pilots": {
@@ -14556,47 +14556,47 @@
       }
     }
   },
-  "last_prepare_ms": 1798178724625,
+  "last_prepare_ms": 1798179512003,
   "paired_diagnostics": {
-    "scored_forecasts": 3788,
-    "unique_entries": 3283,
+    "scored_forecasts": 3789,
+    "unique_entries": 3284,
     "repeated_entry_groups": 505,
     "largest_disjoint_60m_subset": 839,
     "equal_entry_clock_share": 1,
-    "entry_grouped_mean_difference": -0.002798507462686567,
+    "entry_grouped_mean_difference": -0.0027976552984165654,
     "interpretation": "Sensitivity only: average within each shared entry, then across entries. Overlapping windows remain dependent; no new primary, interval or support claim. Equal minute entry clocks cannot establish a subminute execution or latency advantage."
   },
   "options_quality": {
     "captures": 24,
-    "legs": 21179,
+    "legs": 21202,
     "rejection_counts": {
-      "delta-distance": 19142,
-      "wide": 1462,
-      "missing-or-malformed": 1687,
-      "low-oi": 2647,
-      "maturity": 14313
+      "delta-distance": 19152,
+      "wide": 1443,
+      "low-oi": 2689,
+      "missing-or-malformed": 1589,
+      "maturity": 14430
     },
     "size_states": {
-      "not-in-source": 21179
+      "not-in-source": 21202
     },
     "quote_age_ms": {
-      "n": 19492,
+      "n": 19613,
       "min": 2831,
-      "median": 4579.0,
+      "median": 4577,
       "p90": 6141,
       "max": 20689
     },
     "relative_spread": {
-      "n": 19492,
+      "n": 19613,
       "min": 0.0010432968179447063,
-      "median": 0.024390243902439046,
-      "p90": 0.20689655172413804,
-      "max": 1.9906651108518088
+      "median": 0.024096385542168693,
+      "p90": 0.2068965517241379,
+      "max": 1.772020725388601
     },
     "delta_distance": {
-      "n": 21179,
+      "n": 21202,
       "min": 5.091524735933994e-06,
-      "median": 0.2499999878879034,
+      "median": 0.24999999501710818,
       "p90": 0.7369710863981308,
       "max": 0.75
     },
@@ -14609,7 +14609,7 @@
       "26DEC26": 9,
       "1JAN27": 8,
       "8JAN27": 7,
-      "29JAN27": 6,
+      "29JAN27": 7,
       "28DEC26": 1
     },
     "bracketing_expiry_changes": 1,
@@ -14620,7 +14620,7 @@
         "quote_age_ms": {
           "n": 80,
           "min": 2831,
-          "median": 4580.0,
+          "median": 4577.0,
           "p90": 6088,
           "max": 6540
         },
@@ -14628,14 +14628,14 @@
           "n": 80,
           "min": 0.02985074626865674,
           "median": 0.08333333333333341,
-          "p90": 0.15384615384615383,
+          "p90": 0.14285714285714288,
           "max": 0.18181818181818182
         },
         "delta_distance": {
           "n": 80,
           "min": 0.0005580708724869932,
-          "median": 0.023121084234938694,
-          "p90": 0.05140853509551996,
+          "median": 0.024051621271021395,
+          "p90": 0.04569587385981477,
           "max": 0.07563043133529823
         },
         "size_states": {
@@ -14644,31 +14644,31 @@
         "diagnostic_reasons": {}
       },
       "rr25_30d": {
-        "usable_captures": 11,
-        "legs": 44,
+        "usable_captures": 10,
+        "legs": 40,
         "quote_age_ms": {
-          "n": 44,
+          "n": 40,
           "min": 3555,
-          "median": 4580.0,
-          "p90": 5702,
+          "median": 4498.5,
+          "p90": 4876,
           "max": 20688
         },
         "relative_spread": {
-          "n": 44,
+          "n": 40,
           "min": 0.014388489208633105,
           "median": 0.04444444444444449,
-          "p90": 0.05714285714285699,
+          "p90": 0.058823529411764754,
           "max": 0.0714285714285715
         },
         "delta_distance": {
-          "n": 44,
+          "n": 40,
           "min": 0.0002519334133556095,
           "median": 0.00981519075615725,
-          "p90": 0.0244662667759859,
+          "p90": 0.025084930899756497,
           "max": 0.04532537542049431
         },
         "size_states": {
-          "not-in-source": 44
+          "not-in-source": 40
         },
         "diagnostic_reasons": {}
       }
@@ -14704,7 +14704,7 @@
   },
   "options_expiry_pilot": {
     "schema": "options-expiry-pilot/1",
-    "generated_ms": 1798178815179,
+    "generated_ms": 1798179611557,
     "activation": {
       "commit": "6894dff67e76ced349f0a137ffd6f664f639461a",
       "confirmed_ms": 1793152036181,
@@ -14714,7 +14714,7 @@
     "state": "active",
     "closed": 1396,
     "captured": 891,
-    "pending_captured": 0,
+    "pending_captured": 1,
     "horizons": {
       "7": {
         "paired": {
@@ -14861,7 +14861,7 @@
   },
   "options_30d_pilot": {
     "schema": "options-30d-maturity/1",
-    "generated_ms": 1798178815179,
+    "generated_ms": 1798179611557,
     "activation": {
       "commit": "1bdff0904c4de8cbe7ebd8bab9ddcb2849f745a8",
       "confirmed_ms": 1793981977420,
@@ -14871,7 +14871,7 @@
     "state": "active",
     "closed": 1165,
     "captured": 660,
-    "pending_captured": 0,
+    "pending_captured": 1,
     "horizons": {
       "30": {
         "paired": {
@@ -14948,14 +14948,14 @@
     "records_last_24h": 24,
     "expected": 180,
     "attempted": 180,
-    "usable": 14,
+    "usable": 13,
     "source_to_book_ms": {
-      "n": 14,
+      "n": 13,
       "min": 279,
       "max": 705,
-      "mean": 487.7857142857143,
-      "median": 483.0,
-      "p90": 648
+      "mean": 471.46153846153845,
+      "median": 479,
+      "p90": 604
     },
     "states": {
       "completed": 24
@@ -14964,7 +14964,7 @@
   },
   "source_quality": {
     "schema": "source-quality/1",
-    "generated_ms": 1798178815179,
+    "generated_ms": 1798179611557,
     "minimum_consecutive_minutes": 5,
     "incidents": [
       {
@@ -15231,23 +15231,23 @@
   "report_freshness": {
     "v1": {
       "state": "fresh",
-      "last_success_ms": 1798178772894,
-      "age_minutes": 0.70475
+      "last_success_ms": 1798179559044,
+      "age_minutes": 0.8752166666666666
     },
     "state_v2": {
       "state": "fresh",
-      "last_success_ms": 1798178787766,
-      "age_minutes": 0.4568833333333333
+      "last_success_ms": 1798179576892,
+      "age_minutes": 0.57775
     },
     "options_expiry": {
       "state": "fresh",
-      "last_success_ms": 1798178789294,
-      "age_minutes": 0.43141666666666667
+      "last_success_ms": 1798179577968,
+      "age_minutes": 0.5598166666666666
     },
     "options_30d": {
       "state": "fresh",
-      "last_success_ms": 1798178806073,
-      "age_minutes": 0.15176666666666666
+      "last_success_ms": 1798179599682,
+      "age_minutes": 0.19791666666666666
     }
   },
   "timer_credential": {
