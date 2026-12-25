@@ -1,5 +1,5 @@
 {
-  "generated_ms": 1798236262255,
+  "generated_ms": 1798236851388,
   "activation": {
     "commit": "c37fa7906c02ff9407e1a1bdf73f04f69d24a9ce",
     "confirmed_ms": 1792863369620,
@@ -152,7 +152,7 @@
         "status": "collecting (descriptive)",
         "checkpoint_rules": "Descriptive only before 365 days and 20 blocks. Support requires stressed primary 90% block interval above zero, >=80% scheduled coverage, both B2 volatilities 10%-20%, and B2_10 drawdown no more than 2 percentage points worse. No automated promotion.",
         "review": {
-          "days_since_launch": 62.03588011574074,
+          "days_since_launch": 62.04269878472222,
           "C1_due": false,
           "C2_due": false,
           "action": "operator review only; no automatic status change"
@@ -253,12 +253,12 @@
       "on_time_published": 3857,
       "late_publication": 4,
       "pending_confirmation": 0,
-      "scored": 3851,
+      "scored": 3852,
       "launch_ms": 1792866677940,
       "status": "collecting (descriptive)",
       "results": {
-        "paired": 3851,
-        "mean_difference": -0.0029050895871202283,
+        "paired": 3852,
+        "mean_difference": -0.0029043354101765317,
         "block_size": 672,
         "complete_block_equivalents": 5,
         "ci90": null,
@@ -269,53 +269,53 @@
       "conditional_hits": {
         "60": {
           "perp_original_clock": {
-            "scored": 3851,
-            "directional": 2120,
+            "scored": 3852,
+            "directional": 2121,
             "neutral": 1731,
-            "hits": 1018,
-            "conditional_hit_rate": 0.480188679245283
+            "hits": 1019,
+            "conditional_hit_rate": 0.48043375766148044
           },
           "perp_synchronized_clock": {
-            "scored": 3851,
-            "directional": 2120,
+            "scored": 3852,
+            "directional": 2121,
             "neutral": 1731,
-            "hits": 1018,
-            "conditional_hit_rate": 0.480188679245283
+            "hits": 1019,
+            "conditional_hit_rate": 0.48043375766148044
           },
           "combined_synchronized_clock": {
-            "scored": 3851,
-            "directional": 2073,
+            "scored": 3852,
+            "directional": 2074,
             "neutral": 1778,
-            "hits": 1011,
-            "conditional_hit_rate": 0.487698986975398
+            "hits": 1012,
+            "conditional_hit_rate": 0.4879459980713597
           }
         },
         "15": {
           "perp_original_clock": {
-            "scored": 3851,
-            "directional": 2120,
+            "scored": 3852,
+            "directional": 2121,
             "neutral": 1731,
-            "hits": 1011,
-            "conditional_hit_rate": 0.47688679245283017
+            "hits": 1012,
+            "conditional_hit_rate": 0.47713342762847716
           },
           "perp_synchronized_clock": {
-            "scored": 3851,
-            "directional": 2120,
+            "scored": 3852,
+            "directional": 2121,
             "neutral": 1731,
-            "hits": 1011,
-            "conditional_hit_rate": 0.47688679245283017
+            "hits": 1012,
+            "conditional_hit_rate": 0.47713342762847716
           },
           "combined_synchronized_clock": {
-            "scored": 3851,
-            "directional": 2073,
+            "scored": 3852,
+            "directional": 2074,
             "neutral": 1778,
-            "hits": 973,
-            "conditional_hit_rate": 0.4693680656054028
+            "hits": 974,
+            "conditional_hit_rate": 0.46962391513982643
           }
         }
       },
       "equal_entry_clock_share": 1.0,
-      "secondary_15m_difference": 0.001119839002856401,
+      "secondary_15m_difference": 0.0011195482866043613,
       "clock_only_60m_difference": 0.0
     }
   },
@@ -36263,10 +36263,10 @@
       "interpretation": "source-specific retrospective diagnostic; first observations stay immutable"
     },
     "options": {
-      "captures": 1491,
+      "captures": 1492,
       "expected_hourly_slots": 1493,
       "rr25_7d_states": {
-        "ok": 1302,
+        "ok": 1303,
         "31OCT26:low-oi|6NOV26:ok": 5,
         "1NOV26:no-25-delta-strike|6NOV26:ok": 2,
         "1NOV26:low-oi|6NOV26:ok": 10,
@@ -36313,7 +36313,7 @@
         "28DEC26:low-oi|1JAN27:ok": 2
       },
       "rr25_30d_states": {
-        "ok": 611,
+        "ok": 612,
         "no-bracketing-expiry": 792,
         "27NOV26:ok|25DEC26:wide": 1,
         "4DEC26:low-oi|25DEC26:ok": 17,
@@ -36327,11 +36327,11 @@
         "15JAN27:low-oi|29JAN27:ok": 20
       },
       "rejections": {
-        "delta-distance": 1098061,
-        "low-oi": 173456,
-        "maturity": 736924,
-        "missing-or-malformed": 80374,
-        "wide": 115766,
+        "delta-distance": 1098776,
+        "low-oi": 173573,
+        "maturity": 737433,
+        "missing-or-malformed": 80387,
+        "wide": 115871,
         "stale-or-future": 726,
         "no-two-sided-or-crossed": 20
       },
@@ -41015,6 +41015,10 @@
         {
           "t": 1798229697414,
           "change_7d": 0.7658000000000005
+        },
+        {
+          "t": 1798236620177,
+          "change_7d": 0.6363000000000003
         }
       ],
       "term_structure": [
@@ -43185,6 +43189,10 @@
         {
           "t": 1798232469946,
           "rr25_30d_minus_7d": -4.371199999999999
+        },
+        {
+          "t": 1798236620177,
+          "rr25_30d_minus_7d": -4.3235
         }
       ],
       "interpretation": "usability only; no predictive admission"
