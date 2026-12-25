@@ -1,6 +1,6 @@
 {
  "availability": {
-  "generated_utc": "2026-12-25T08:22:59.222Z",
+  "generated_utc": "2026-12-25T09:32:52.067Z",
   "horizons": {
    "24h": {
     "recorded_state": "valid-current",
@@ -551,7 +551,7 @@
   "rule": "recorded state only; later runs, backfills and recovered bars never complete an earlier decision"
  },
  "freshness_rule": "this report is written by the collector run; older than 90 min means no collector run has persisted a newer report - the scheduler may have been silent, the run may not have executed (no runner), may have failed, or may have failed to persist; its contents are not current",
- "generated_utc": "2026-12-25T09:30:49Z",
+ "generated_utc": "2026-12-25T09:45:50Z",
  "integrity": {
   "malformed_lines": {},
   "rule": "lines this evaluation skipped as unparseable or non-object, by file; such a line is malformed, not absent, and the figures above exclude it"
@@ -563,7 +563,7 @@
   "external_timer": {
    "absent": [],
    "delayed": [],
-   "last_arrival_utc": "2026-12-25T09:27:01Z",
+   "last_arrival_utc": "2026-12-25T09:42:02Z",
    "on_time": 96,
    "on_time_max_lag_s": 3,
    "opportunities": 96,
@@ -577,19 +577,19 @@
    "service-watch": {
     "age_min": 3.6,
     "last_check": "passed",
-    "last_completed_utc": "2026-12-25T09:27:15Z",
+    "last_completed_utc": "2026-12-25T09:42:14Z",
     "last_executed": true,
-    "run_id": 51762866797,
+    "run_id": 51764775860,
     "run_result": "success",
     "stale_after_min": 45,
     "state": "fresh"
    },
    "study-watch": {
-    "age_min": 1.2,
+    "age_min": 1.4,
     "last_check": "passed",
-    "last_completed_utc": "2026-12-25T09:29:40Z",
+    "last_completed_utc": "2026-12-25T09:44:29Z",
     "last_executed": true,
-    "run_id": 51762866797,
+    "run_id": 51764775860,
     "run_result": "success",
     "stale_after_min": 45,
     "state": "fresh"
@@ -650,11 +650,11 @@
      "schedule",
      "workflow_dispatch"
     ],
-    "last_completed_utc": "2026-12-25T09:29:43Z",
+    "last_completed_utc": "2026-12-25T09:44:31Z",
     "last_result": "success",
-    "last_run_id": 51762866797,
-    "last_scheduled_start_utc": "2026-12-25T09:27:01Z",
-    "last_success_utc": "2026-12-25T09:27:01Z",
+    "last_run_id": 51764775860,
+    "last_scheduled_start_utc": "2026-12-25T09:42:02Z",
+    "last_success_utc": "2026-12-25T09:42:02Z",
     "native": {
      "last_completed_utc": "2026-12-25T07:19:46Z",
      "last_result": "success",
@@ -694,7 +694,7 @@
  },
  "ps1_coverage": {
   "not_covered": [],
-  "report_age_min": 58.0,
+  "report_age_min": 73.0,
   "report_coverage": 0.8703,
   "report_generated_utc": "2026-12-25T08:32:49.615Z",
   "report_scheduled_decisions": 501,
@@ -704,13 +704,13 @@
  "schema": "health-1",
  "scoring_backlog": {},
  "source": {
-  "age_min": 364.7,
+  "age_min": 379.8,
   "coverage_24h": {
    "automated_critical_failures": 0,
    "automated_runs": 96,
    "expected_slots": 96,
-   "from_ms": 1798104649090,
-   "from_utc": "2026-12-24T09:30:49Z",
+   "from_ms": 1798105550687,
+   "from_utc": "2026-12-24T09:45:50Z",
    "intervals": 95,
    "intervals_with_automated_run": 95,
    "intervals_with_successful_automated_run": 95,
@@ -721,8 +721,8 @@
     "native-schedule": 4,
     "recovery": 92
    },
-   "to_ms": 1798191049090,
-   "to_utc": "2026-12-25T09:30:49Z"
+   "to_ms": 1798191950687,
+   "to_utc": "2026-12-25T09:45:50Z"
   },
   "gaps": [
    {
@@ -812,7 +812,7 @@
    {
     "end_ms": null,
     "end_utc": null,
-    "minutes": 364.74,
+    "minutes": 379.76,
     "start_ms": 1798169164927,
     "start_utc": "2026-12-25T03:26:04Z"
    }
@@ -863,10 +863,10 @@
    "data_state": "fresh",
    "gaps": [],
    "last_activity_result": "critical success",
-   "last_activity_utc": "2026-12-25T09:28:58Z",
-   "last_automated_utc": "2026-12-25T09:28:58Z",
+   "last_activity_utc": "2026-12-25T09:44:00Z",
+   "last_automated_utc": "2026-12-25T09:44:00Z",
    "last_source": "recovery",
-   "last_success_utc": "2026-12-25T09:28:58Z",
+   "last_success_utc": "2026-12-25T09:44:00Z",
    "rule": "native schedule or the authenticated recovery dispatcher; a person's dispatch never counts; gaps and data freshness use critical successes only (2.27)",
    "state": "healthy"
   },
