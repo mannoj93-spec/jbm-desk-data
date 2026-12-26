@@ -556,7 +556,7 @@
   "rule": "recorded state only; later runs, backfills and recovered bars never complete an earlier decision"
  },
  "freshness_rule": "this report is written by the collector run; older than 90 min means no collector run has persisted a newer report - the scheduler may have been silent, the run may not have executed (no runner), may have failed, or may have failed to persist; its contents are not current",
- "generated_utc": "2026-12-26T06:15:43Z",
+ "generated_utc": "2026-12-26T06:30:50Z",
  "integrity": {
   "malformed_lines": {},
   "rule": "lines this evaluation skipped as unparseable or non-object, by file; such a line is malformed, not absent, and the figures above exclude it"
@@ -568,7 +568,7 @@
   "external_timer": {
    "absent": [],
    "delayed": [],
-   "last_arrival_utc": "2026-12-26T06:12:02Z",
+   "last_arrival_utc": "2026-12-26T06:27:01Z",
    "on_time": 96,
    "on_time_max_lag_s": 3,
    "opportunities": 96,
@@ -580,21 +580,21 @@
   "problems_detected_by": [],
   "recovery_checks": {
    "service-watch": {
-    "age_min": 3.3,
+    "age_min": 3.6,
     "last_check": "passed",
-    "last_completed_utc": "2026-12-26T06:12:26Z",
+    "last_completed_utc": "2026-12-26T06:27:13Z",
     "last_executed": true,
-    "run_id": 51907547420,
+    "run_id": 51909131106,
     "run_result": "success",
     "stale_after_min": 45,
     "state": "fresh"
    },
    "study-watch": {
-    "age_min": 1.2,
+    "age_min": 1.7,
     "last_check": "passed",
-    "last_completed_utc": "2026-12-26T06:14:32Z",
+    "last_completed_utc": "2026-12-26T06:29:09Z",
     "last_executed": true,
-    "run_id": 51907547420,
+    "run_id": 51909131106,
     "run_result": "success",
     "stale_after_min": 45,
     "state": "fresh"
@@ -655,11 +655,11 @@
      "schedule",
      "workflow_dispatch"
     ],
-    "last_completed_utc": "2026-12-26T06:14:35Z",
+    "last_completed_utc": "2026-12-26T06:29:11Z",
     "last_result": "success",
-    "last_run_id": 51907547420,
-    "last_scheduled_start_utc": "2026-12-26T06:12:02Z",
-    "last_success_utc": "2026-12-26T06:12:02Z",
+    "last_run_id": 51909131106,
+    "last_scheduled_start_utc": "2026-12-26T06:27:01Z",
+    "last_success_utc": "2026-12-26T06:27:01Z",
     "native": {
      "last_completed_utc": "2026-12-26T00:36:42Z",
      "last_result": "success",
@@ -699,7 +699,7 @@
  },
  "ps1_coverage": {
   "not_covered": [],
-  "report_age_min": 60.8,
+  "report_age_min": 75.9,
   "report_coverage": 0.8696,
   "report_generated_utc": "2026-12-26T05:14:57.362Z",
   "report_scheduled_decisions": 506,
@@ -709,13 +709,13 @@
  "schema": "health-1",
  "scoring_backlog": {},
  "source": {
-  "age_min": 232.1,
+  "age_min": 247.2,
   "coverage_24h": {
    "automated_critical_failures": 0,
    "automated_runs": 96,
    "expected_slots": 96,
-   "from_ms": 1798179343883,
-   "from_utc": "2026-12-25T06:15:43Z",
+   "from_ms": 1798180250340,
+   "from_utc": "2026-12-25T06:30:50Z",
    "intervals": 95,
    "intervals_with_automated_run": 94,
    "intervals_with_successful_automated_run": 94,
@@ -726,8 +726,8 @@
     "native-schedule": 4,
     "recovery": 92
    },
-   "to_ms": 1798265743883,
-   "to_utc": "2026-12-26T06:15:43Z"
+   "to_ms": 1798266650340,
+   "to_utc": "2026-12-26T06:30:50Z"
   },
   "gaps": [
    {
@@ -824,7 +824,7 @@
    {
     "end_ms": null,
     "end_utc": null,
-    "minutes": 232.1,
+    "minutes": 247.21,
     "start_ms": 1798251817944,
     "start_utc": "2026-12-26T02:23:37Z"
    }
@@ -875,10 +875,10 @@
    "data_state": "fresh",
    "gaps": [],
    "last_activity_result": "critical success",
-   "last_activity_utc": "2026-12-26T06:13:53Z",
-   "last_automated_utc": "2026-12-26T06:13:53Z",
+   "last_activity_utc": "2026-12-26T06:29:00Z",
+   "last_automated_utc": "2026-12-26T06:29:00Z",
    "last_source": "recovery",
-   "last_success_utc": "2026-12-26T06:13:53Z",
+   "last_success_utc": "2026-12-26T06:29:00Z",
    "rule": "native schedule or the authenticated recovery dispatcher; a person's dispatch never counts; gaps and data freshness use critical successes only (2.27)",
    "state": "healthy"
   },
