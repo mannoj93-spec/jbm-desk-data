@@ -1,6 +1,6 @@
 # Service status
 
-Generated 2026-12-26T21:34:56Z by service-status-1.0.0. 1 unknown; 3 degraded; 14 verified running.
+Generated 2026-12-26T21:45:48Z by service-status-1.0.0. 1 unknown; 3 degraded; 14 verified running.
 
 Stopped: its newest opportunities fail; recovering: the newest succeeded and older misses remain in 24 h; unknown is never healthy; legacy is listed apart; missed opportunities stay missed.
 
@@ -10,8 +10,8 @@ Stopped: its newest opportunities fail; recovering: the newest succeeded and old
 | scheduled monitors | degraded |  |  |  | not running: native monitors | desk: run the named workflow by hand in GitHub Actions |
 | range calibration study | degraded | 2026-12-26T20:00:00Z | 2026-12-26T16:21:48Z | 4/6 | the last 1 missed | desk: watch the next opportunity |
 | state v2 study | degraded | 2026-12-26T21:00:00Z | 2026-12-26T20:03:28Z | 23/24 | the last 1 missed | desk: watch the next opportunity |
-| data collector | ok |  | 2026-12-26T21:32:58Z | 92/95 | last critical success 2 min ago |  |
-| external timer | ok |  | 2026-12-26T21:27:01Z |  | last arrival 8 min ago; 96 of 96 on time in 24 h |  |
+| data collector | ok |  | 2026-12-26T21:44:06Z | 92/95 | last critical success 2 min ago |  |
+| external timer | ok |  | 2026-12-26T21:42:02Z |  | last arrival 4 min ago; 96 of 96 on time in 24 h |  |
 | range forecasts (RC1D) | ok |  | 2026-12-26T20:00:00Z |  | all three horizons current |  |
 | range scoring | ok |  |  |  | no backlog |  |
 | range forecasts with calendar (RC1E) | ok |  | 2026-12-26T20:00:00Z |  | newest forecast is for 2026-12-26T20:00:00Z |  |
