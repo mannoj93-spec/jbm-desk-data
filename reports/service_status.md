@@ -1,16 +1,16 @@
 # Service status
 
-Generated 2026-12-26T08:35:46Z by service-status-1.0.0. 1 unknown; 1 degraded; 1 recovering; 15 verified running.
+Generated 2026-12-26T08:45:48Z by service-status-1.0.0. 1 unknown; 1 recovering; 16 verified running.
 
 Stopped: its newest opportunities fail; recovering: the newest succeeded and older misses remain in 24 h; unknown is never healthy; legacy is listed apart; missed opportunities stay missed.
 
 | Service | State | Since | Last success | Last 24 h | Detail | Next action |
 |---|---|---|---|---|---|---|
 | timer credential | unknown |  |  |  | its expiry was never recorded; it could be as early as 2027-01-03T00:00:00Z | operator: read the expiry in GitHub (Settings > Developer settings > Fine-grained tokens) and record it in docs/acceptance/timer.json; never paste the token |
-| scheduled monitors | degraded |  |  |  | not running: native monitors | desk: run the named workflow by hand in GitHub Actions |
 | options capture | recovering |  | 2026-12-26T07:14:49Z | 16/23 | running again; 16 of 23 in the last 24 h, older misses remain |  |
-| data collector | ok |  | 2026-12-26T08:33:49Z | 94/95 | last critical success 2 min ago |  |
-| external timer | ok |  | 2026-12-26T08:27:01Z |  | last arrival 9 min ago; 96 of 96 on time in 24 h |  |
+| data collector | ok |  | 2026-12-26T08:43:50Z | 94/95 | last critical success 2 min ago |  |
+| external timer | ok |  | 2026-12-26T08:42:02Z |  | last arrival 4 min ago; 96 of 96 on time in 24 h |  |
+| scheduled monitors | ok |  |  |  | running |  |
 | range forecasts (RC1D) | ok |  | 2026-12-26T08:00:00Z |  | all three horizons current |  |
 | range scoring | ok |  |  |  | no backlog |  |
 | range forecasts with calendar (RC1E) | ok |  | 2026-12-26T08:00:00Z |  | newest forecast is for 2026-12-26T08:00:00Z |  |
