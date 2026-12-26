@@ -1,13 +1,13 @@
 # Market studies
 
-Generated 2026-12-26T23:09:39.044Z. Paper research only. Missing outcomes are never zero.
+Generated 2026-12-26T23:33:44.515Z. Paper research only. Missing outcomes are never zero.
 
 | Study | Status | Scheduled | On-time published | Scored / executed |
 |---|---|---:|---:|---:|
 | turnover | collecting (descriptive) | 379 | 216 | 216 |
 | range | collecting (descriptive) | 379 | 202 | 198 |
 | state | collecting (descriptive) | 1518 | 475 | 472 |
-| paired | collecting (descriptive) | 6069 | 3957 | 3952 |
+| paired | collecting (descriptive) | 6071 | 3959 | 3954 |
 
 ## Primary comparisons
 
@@ -18,7 +18,7 @@ Turnover: higher is better. Range and probability scores: lower is better. A das
 | turnover | 0.22137 | — (insufficient blocks) | 2026-10-24T21:12:42.213Z |
 | range | 0.00427308 | — (insufficient blocks) | 2026-10-26T04:19:34.052Z |
 | state | 0.00142461 | — (insufficient blocks) | 2026-10-24T21:12:41.518Z |
-| paired | -0.00265688 | — (insufficient blocks) | 2026-10-24T18:31:17.940Z |
+| paired | -0.00260812 | — (insufficient blocks) | 2026-10-24T18:31:17.940Z |
 
 ## Turnover accounts
 
@@ -48,18 +48,18 @@ Conditional hit rates exclude neutral signals. Scored and neutral counts stay vi
 
 | Horizon | Arm | Scored | Directional | Neutral | Conditional hit rate |
 |---|---|---:|---:|---:|---:|
-| 60m | perp_original_clock | 3952 | 2175 | 1777 | 48.32% |
-| 60m | perp_synchronized_clock | 3952 | 2175 | 1777 | 48.32% |
-| 60m | combined_synchronized_clock | 3952 | 2127 | 1825 | 48.99% |
-| 15m | perp_original_clock | 3952 | 2175 | 1777 | 47.86% |
-| 15m | perp_synchronized_clock | 3952 | 2175 | 1777 | 47.86% |
-| 15m | combined_synchronized_clock | 3952 | 2127 | 1825 | 47.01% |
+| 60m | perp_original_clock | 3954 | 2177 | 1777 | 48.32% |
+| 60m | perp_synchronized_clock | 3954 | 2177 | 1777 | 48.32% |
+| 60m | combined_synchronized_clock | 3954 | 2128 | 1826 | 48.97% |
+| 15m | perp_original_clock | 3954 | 2177 | 1777 | 47.86% |
+| 15m | perp_synchronized_clock | 3954 | 2177 | 1777 | 47.86% |
+| 15m | combined_synchronized_clock | 3954 | 2128 | 1826 | 47.04% |
 
 ## Data usability pilots
 
-- Options: 1516 captures; usable 7d RR25 in 1327, usable 30d RR25 in 636; 1189 valid hourly changes.
+- Options: 1517 captures; usable 7d RR25 in 1328, usable 30d RR25 in 637; 1189 valid hourly changes.
 - Liquidations: 2897 comparable first/later vintage pairs; 0 direction changes. Capture states: `{"coverage-unknown": 14, "missed": 2078, "ok": 3951}`.
-- Exchange stress: 3035/3035 scheduled records. Capture states: `{"late-capture": 1, "missed": 1051, "ok": 1983}`. Ratings: `{"low": 1983}`.
+- Exchange stress: 3036/3036 scheduled records. Capture states: `{"late-capture": 1, "missed": 1051, "ok": 1984}`. Ratings: `{"low": 1984}`.
 
 These pilots measure availability and revisions; they are not predictive evidence. Unknown source coverage is never zero activity.
 
