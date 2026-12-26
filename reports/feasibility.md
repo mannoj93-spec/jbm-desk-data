@@ -1,6 +1,6 @@
 # Research feasibility
 
-Generated 2026-12-26T21:01:30Z by feasibility-1.3.0; source cutoff 2026-12-26T13:40Z. Read-only: it restates what the lab and the streams recorded and changes no definition. A zero the collection could not observe is marked **not observable**.
+Generated 2026-12-26T21:08:21Z by feasibility-1.3.0; source cutoff 2026-12-26T13:40Z. Read-only: it restates what the lab and the streams recorded and changes no definition. A zero the collection could not observe is marked **not observable**.
 
 ## Lab designs
 
