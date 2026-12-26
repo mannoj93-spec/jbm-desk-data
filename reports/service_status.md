@@ -1,6 +1,6 @@
 # Service status
 
-Generated 2026-12-26T05:18:37Z by service-status-1.0.0. 1 unknown; 1 degraded; 1 recovering; 15 verified running.
+Generated 2026-12-26T05:30:51Z by service-status-1.0.0. 1 unknown; 1 degraded; 1 recovering; 15 verified running.
 
 Stopped: its newest opportunities fail; recovering: the newest succeeded and older misses remain in 24 h; unknown is never healthy; legacy is listed apart; missed opportunities stay missed.
 
@@ -9,8 +9,8 @@ Stopped: its newest opportunities fail; recovering: the newest succeeded and old
 | timer credential | unknown |  |  |  | its expiry was never recorded; it could be as early as 2027-01-03T00:00:00Z | operator: read the expiry in GitHub (Settings > Developer settings > Fine-grained tokens) and record it in docs/acceptance/timer.json; never paste the token |
 | scheduled monitors | degraded |  |  |  | not running: native monitors | desk: run the named workflow by hand in GitHub Actions |
 | options capture | recovering |  | 2026-12-26T04:15:00Z | 13/23 | running again; 13 of 23 in the last 24 h, older misses remain |  |
-| data collector | ok |  | 2026-12-26T05:16:42Z | 94/95 | last critical success 2 min ago |  |
-| external timer | ok |  | 2026-12-26T05:12:02Z |  | last arrival 7 min ago; 96 of 96 on time in 24 h |  |
+| data collector | ok |  | 2026-12-26T05:28:54Z | 94/95 | last critical success 2 min ago |  |
+| external timer | ok |  | 2026-12-26T05:27:01Z |  | last arrival 4 min ago; 96 of 96 on time in 24 h |  |
 | range forecasts (RC1D) | ok |  | 2026-12-26T04:00:00Z |  | all three horizons current |  |
 | range scoring | ok |  |  |  | no backlog |  |
 | range forecasts with calendar (RC1E) | ok |  | 2026-12-26T04:00:00Z |  | newest forecast is for 2026-12-26T04:00:00Z |  |
@@ -22,7 +22,7 @@ Stopped: its newest opportunities fail; recovering: the newest succeeded and old
 | exchange stress capture | ok |  | 2026-12-26T04:48:39Z | 47/47 | 47 of 47 in the last 24 h |  |
 | liquidation revision capture | ok |  | 2026-12-26T04:03:44Z | 92/92 | 92 of 92 in the last 24 h |  |
 | B1 companion benchmark | ok |  | 2026-12-26T04:00:00Z | 6/6 | 6 of 6 decisions registered in time in 24 h |  |
-| paper sizing (PS1) | ok |  | 2026-12-26T00:00:00Z | 6/6 | 6 of 6 decisions handled in 24 h |  |
+| paper sizing (PS1) | ok |  | 2026-12-26T04:00:00Z | 7/7 | 7 of 7 decisions handled in 24 h |  |
 | stored records | ok |  |  |  | no malformed lines |  |
 | state v1 (legacy) | ok |  |  | 9/23 | superseded by state v2; its misses are excused only for hours in which v2 made an eligible forecast (2.31.0), so an outage of both keeps it listed for 24 h |  |
 
