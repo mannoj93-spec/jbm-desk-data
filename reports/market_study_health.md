@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-26T06:19:00.641Z. Integrity: ok.
+Generated 2026-12-26T06:34:38.533Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-26T06:18:27.397Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-26T06:18:39.786Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-26T06:18:40.516Z
-- options_30d published report: fresh; last successful refresh: 2026-12-26T06:18:53.584Z
+- v1 published report: fresh; last successful refresh: 2026-12-26T06:34:02.840Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-26T06:34:15.423Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-26T06:34:16.183Z
+- options_30d published report: fresh; last successful refresh: 2026-12-26T06:34:30.611Z
 
 ## Coverage
 
@@ -27,10 +27,10 @@ None.
 |---|---:|---:|---:|
 | turnover | 6/6 | 100.0% | 0 |
 | range | 5/6 | 83.3% | 0 |
-| state | 10/23 | 43.5% | 0 |
+| state | 10/24 | 41.7% | 1 |
 | paired | 93/93 | 100.0% | 0 |
-| state_v2 | 23/23 | 100.0% | 0 |
-| stress | 47/47 | 100.0% | 0 |
+| state_v2 | 24/24 | 100.0% | 0 |
+| stress | 46/46 | 100.0% | 0 |
 | liquidations | 92/92 | 100.0% | 0 |
 | options capture | 23/23 | 100.0% | 0 |
 | options usability rr25_7d | 23/23 | 100.0% | 0 |
@@ -40,11 +40,11 @@ turnover: scheduled 6; recorded 6; recorded on time 6; abstained 0; eligible 6. 
 
 range: scheduled 6; recorded 6; recorded on time 5; abstained 0; eligible 5. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state: scheduled 23; recorded 23; recorded on time 23; abstained 13; eligible 10. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+state: scheduled 24; recorded 24; recorded on time 24; abstained 14; eligible 10. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 paired: scheduled 93; recorded 93; recorded on time 93; abstained 0; eligible 93. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state_v2: scheduled 23; recorded 23; recorded on time 0; abstained 0; eligible 23. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+state_v2: scheduled 24; recorded 24; recorded on time 0; abstained 0; eligible 24. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 ## Since recovery deployment
 
@@ -55,9 +55,9 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 |---|---:|---:|
 | turnover | 206/367 | 0 |
 | range | 200/367 | 0 |
-| state | 454/1469 | 0 |
-| paired | 3847/5875 | 3 |
-| stress | 1925/2938 | 1 |
+| state | 454/1470 | 0 |
+| paired | 3848/5876 | 3 |
+| stress | 1925/2938 | 2 |
 | liquidations | 3842/5876 | 4 |
 | options | 519/1469 | 1 |
 
@@ -68,7 +68,7 @@ Primary external timer credential: expiry unknown; rotation check unknown. Statu
 Training readiness, per-opportunity reasons and source confirmations, publication delays, pending/overdue scores, per-vintage collection, paired unique-entry sensitivity and options quality are in [the JSON report](market_study_health.json).
 
 Warnings:
-- state: 13/23 recorded closed opportunities abstained in 24h (>20%; operational warning only)
+- state: 14/24 recorded closed opportunities abstained in 24h (>20%; operational warning only)
 - state: last-24h operational coverage below 80% (not a research threshold)
 - options rr25_30d: 14/23 closed opportunities usable (<80%; quality warning, not a collection outage)
 - 3 retained source-quality incidents; affected score windows are listed without changing results
