@@ -8,13 +8,13 @@
    "b0_point_lr": 0.046815105403,
    "contract": "RC1D/contract-12.0.0/175a4dd4c6c0",
    "decision_utc": "2026-12-26T12:00:00Z",
-   "elapsed_fraction": 0.0,
+   "elapsed_fraction": 0.0264,
    "end_utc": "2026-12-27T12:25:00Z",
    "frozen_sha256": "865143d2c41819ee17a4f5375d19e0f3a6195a8ffd31e4cff80fc80bd2c501c6",
    "horizon": "24h",
    "id": "range-rc1d-24h-20261226T1200Z",
-   "label": "range-rc1d-24h-20261226T1200Z - full-window range forecast for [2026-12-26T12:25:00Z, 2026-12-27T12:25:00Z) (0% elapsed; not a remaining-range forecast), contract RC1D/contract-12.0.0/175a4dd4c6c0",
-   "now_utc": "2026-12-26T12:19:20.784Z",
+   "label": "range-rc1d-24h-20261226T1200Z - full-window range forecast for [2026-12-26T12:25:00Z, 2026-12-27T12:25:00Z) (3% elapsed; not a remaining-range forecast), contract RC1D/contract-12.0.0/175a4dd4c6c0",
+   "now_utc": "2026-12-26T13:03:00.781Z",
    "point_lr": 0.030484409818,
    "points_at_decision_close": {
     "point": 1524.8,
@@ -43,13 +43,13 @@
    "b0_point_lr": 0.017763884882,
    "contract": "RC1D/contract-12.0.0/175a4dd4c6c0",
    "decision_utc": "2026-12-26T12:00:00Z",
-   "elapsed_fraction": 0.0,
+   "elapsed_fraction": 0.1584,
    "end_utc": "2026-12-26T16:25:00Z",
    "frozen_sha256": "293367330473f26851d4bb86403408e8aff5a1f5010736b368014605e2d79599",
    "horizon": "4h",
    "id": "range-rc1d-4h-20261226T1200Z",
-   "label": "range-rc1d-4h-20261226T1200Z - full-window range forecast for [2026-12-26T12:25:00Z, 2026-12-26T16:25:00Z) (0% elapsed; not a remaining-range forecast), contract RC1D/contract-12.0.0/175a4dd4c6c0",
-   "now_utc": "2026-12-26T12:19:20.784Z",
+   "label": "range-rc1d-4h-20261226T1200Z - full-window range forecast for [2026-12-26T12:25:00Z, 2026-12-26T16:25:00Z) (16% elapsed; not a remaining-range forecast), contract RC1D/contract-12.0.0/175a4dd4c6c0",
+   "now_utc": "2026-12-26T13:03:00.781Z",
    "point_lr": 0.011551112777,
    "points_at_decision_close": {
     "point": 572.3,
@@ -78,13 +78,13 @@
    "b0_point_lr": 0.100936536656,
    "contract": "RC1D/contract-12.0.0/175a4dd4c6c0",
    "decision_utc": "2026-12-26T12:00:00Z",
-   "elapsed_fraction": 0.0,
+   "elapsed_fraction": 0.0088,
    "end_utc": "2026-12-29T12:25:00Z",
    "frozen_sha256": "96cf21a69347bcade2910049208d0aa0efbfce8bd8d98d3e26ffa6f2dd95ab3b",
    "horizon": "72h",
    "id": "range-rc1d-72h-20261226T1200Z",
-   "label": "range-rc1d-72h-20261226T1200Z - full-window range forecast for [2026-12-26T12:25:00Z, 2026-12-29T12:25:00Z) (0% elapsed; not a remaining-range forecast), contract RC1D/contract-12.0.0/175a4dd4c6c0",
-   "now_utc": "2026-12-26T12:19:20.784Z",
+   "label": "range-rc1d-72h-20261226T1200Z - full-window range forecast for [2026-12-26T12:25:00Z, 2026-12-29T12:25:00Z) (1% elapsed; not a remaining-range forecast), contract RC1D/contract-12.0.0/175a4dd4c6c0",
+   "now_utc": "2026-12-26T13:03:00.781Z",
    "point_lr": 0.072878428682,
    "points_at_decision_close": {
     "point": 3724.0,
@@ -123,94 +123,94 @@
   "block_decisions": 42,
   "horizons": {
    "24h": {
-    "b2_better": 307,
+    "b2_better": 308,
     "b2_worse": 190,
     "blocks": 11,
     "coverage_b0": 0.765,
     "coverage_b2": 0.803,
-    "diff_mean": -0.07593,
+    "diff_mean": -0.07648,
     "diff_mean_ci95": [
-     -0.13093,
-     -0.0262
+     -0.13303,
+     -0.02417
     ],
-    "diff_median": -0.05119,
+    "diff_median": -0.05215,
     "first_decision_utc": "2026-09-26T04:00:00Z",
-    "last_decision_utc": "2026-12-25T08:00:00Z",
-    "mae_b0": 0.44071,
-    "mae_b2": 0.36478,
+    "last_decision_utc": "2026-12-25T12:00:00Z",
+    "mae_b0": 0.44056,
+    "mae_b2": 0.36408,
     "metric": "mean absolute error of ln range (log units), B2 vs B0 persistence",
-    "n": 497,
-    "reduction_vs_b0": 0.1723,
+    "n": 498,
+    "reduction_vs_b0": 0.1736,
     "ties": 0,
     "width_b0": 1.3055,
     "width_b2": 1.1143,
     "window_overlap": {
      "basis": "actual registered [start, end) windows of the scored pairs; every eligible pair stays in the analysis - the disjoint count describes dependence, it is not an effective sample size and selects nothing",
      "largest_disjoint_subset": 83,
-     "overlapping_another": 497,
-     "windows": 497
+     "overlapping_another": 498,
+     "windows": 498
     },
-    "windows": "24h windows, one per 4H decision; actual registered [start, end) windows: 497 of 497 overlap another, largest disjoint subset 83"
+    "windows": "24h windows, one per 4H decision; actual registered [start, end) windows: 498 of 498 overlap another, largest disjoint subset 83"
    },
    "4h": {
     "b2_better": 296,
-    "b2_worse": 206,
+    "b2_worse": 207,
     "blocks": 11,
     "coverage_b0": 0.773,
     "coverage_b2": 0.793,
-    "diff_mean": -0.08358,
+    "diff_mean": -0.08263,
     "diff_mean_ci95": [
-     -0.12893,
-     -0.04849
+     -0.12875,
+     -0.0482
     ],
-    "diff_median": -0.05126,
+    "diff_median": -0.05058,
     "first_decision_utc": "2026-09-26T04:00:00Z",
-    "last_decision_utc": "2026-12-26T04:00:00Z",
-    "mae_b0": 0.4891,
-    "mae_b2": 0.40552,
+    "last_decision_utc": "2026-12-26T08:00:00Z",
+    "mae_b0": 0.48823,
+    "mae_b2": 0.4056,
     "metric": "mean absolute error of ln range (log units), B2 vs B0 persistence",
-    "n": 502,
-    "reduction_vs_b0": 0.1709,
+    "n": 503,
+    "reduction_vs_b0": 0.1692,
     "ties": 0,
     "width_b0": 1.4453,
     "width_b2": 1.2451,
     "window_overlap": {
      "basis": "actual registered [start, end) windows of the scored pairs; every eligible pair stays in the analysis - the disjoint count describes dependence, it is not an effective sample size and selects nothing",
-     "largest_disjoint_subset": 445,
+     "largest_disjoint_subset": 446,
      "overlapping_another": 114,
-     "windows": 502
+     "windows": 503
     },
-    "windows": "4h windows, one per 4H decision; actual registered [start, end) windows: 114 of 502 overlap another, largest disjoint subset 445"
+    "windows": "4h windows, one per 4H decision; actual registered [start, end) windows: 114 of 503 overlap another, largest disjoint subset 446"
    },
    "72h": {
-    "b2_better": 274,
+    "b2_better": 275,
     "b2_worse": 211,
     "blocks": 11,
-    "coverage_b0": 0.814,
-    "coverage_b2": 0.81,
-    "diff_mean": -0.02984,
+    "coverage_b0": 0.815,
+    "coverage_b2": 0.811,
+    "diff_mean": -0.03004,
     "diff_mean_ci95": [
-     -0.06248,
-     0.00288
+     -0.06202,
+     0.00268
     ],
-    "diff_median": -0.03106,
+    "diff_median": -0.03188,
     "first_decision_utc": "2026-09-26T04:00:00Z",
-    "last_decision_utc": "2026-12-23T08:00:00Z",
-    "mae_b0": 0.36,
-    "mae_b2": 0.33015,
+    "last_decision_utc": "2026-12-23T12:00:00Z",
+    "mae_b0": 0.35979,
+    "mae_b2": 0.32975,
     "metric": "mean absolute error of ln range (log units), B2 vs B0 persistence",
-    "n": 485,
-    "reduction_vs_b0": 0.0829,
+    "n": 486,
+    "reduction_vs_b0": 0.0835,
     "ties": 0,
     "width_b0": 1.1936,
     "width_b2": 1.0366,
     "window_overlap": {
      "basis": "actual registered [start, end) windows of the scored pairs; every eligible pair stays in the analysis - the disjoint count describes dependence, it is not an effective sample size and selects nothing",
      "largest_disjoint_subset": 28,
-     "overlapping_another": 485,
-     "windows": 485
+     "overlapping_another": 486,
+     "windows": 486
     },
-    "windows": "72h windows, one per 4H decision; actual registered [start, end) windows: 485 of 485 overlap another, largest disjoint subset 28"
+    "windows": "72h windows, one per 4H decision; actual registered [start, end) windows: 486 of 486 overlap another, largest disjoint subset 28"
    }
   },
   "method": "rc1d-eval-1 (2026-09-30)",
@@ -219,7 +219,7 @@
  },
  "expected_decisions": 548,
  "freshness_rule": "This file describes the stream as of generated_utc. After status_expires_utc it cannot tell you what is current; before then, re-check every current[h] on your own clock with range_reader.revalidate (valid only while now < valid_until_utc).",
- "generated_utc": "2026-12-26T12:19:20.784Z",
+ "generated_utc": "2026-12-26T13:03:00.781Z",
  "integrity_failures": [],
  "legacy_2_14_registrations": [],
  "non_production_attempts": 0,
@@ -228,8 +228,8 @@
  "outcomes": {
   "failed": 36,
   "missing": 5,
-  "registered-pending": 18,
-  "scored": 485,
+  "registered-pending": 17,
+  "scored": 486,
   "skipped": 4
  },
  "provenance_corrections": [
@@ -251,8 +251,8 @@
     "range-rc1d-24h-20261223T1200Z",
     "range-rc1d-72h-20261223T1200Z"
    ],
-   "outcome": "registered-pending",
-   "reason": "eligible; 2/3 scored"
+   "outcome": "scored",
+   "reason": "all horizons scored"
   },
   {
    "decision_utc": "2026-12-23T16:00:00Z",
@@ -372,7 +372,7 @@
     "range-rc1d-72h-20261225T1200Z"
    ],
    "outcome": "registered-pending",
-   "reason": "eligible; 1/3 scored"
+   "reason": "eligible; 2/3 scored"
   },
   {
    "decision_utc": "2026-12-25T16:00:00Z",
@@ -422,7 +422,7 @@
     "range-rc1d-72h-20261226T0800Z"
    ],
    "outcome": "registered-pending",
-   "reason": "eligible; 0/3 scored"
+   "reason": "eligible; 1/3 scored"
   }
  ],
  "release": {
@@ -436,26 +436,26 @@
   "24h": {
    "coverage_b0": 0.765,
    "coverage_b2": 0.803,
-   "mae_b0": 0.44071,
-   "mae_b2": 0.36478,
-   "n": 497,
-   "skill": 0.1723
+   "mae_b0": 0.44056,
+   "mae_b2": 0.36408,
+   "n": 498,
+   "skill": 0.1736
   },
   "4h": {
    "coverage_b0": 0.773,
    "coverage_b2": 0.793,
-   "mae_b0": 0.4891,
-   "mae_b2": 0.40552,
-   "n": 502,
-   "skill": 0.1709
+   "mae_b0": 0.48823,
+   "mae_b2": 0.4056,
+   "n": 503,
+   "skill": 0.1692
   },
   "72h": {
-   "coverage_b0": 0.814,
-   "coverage_b2": 0.81,
-   "mae_b0": 0.36,
-   "mae_b2": 0.33015,
-   "n": 485,
-   "skill": 0.0829
+   "coverage_b0": 0.815,
+   "coverage_b2": 0.811,
+   "mae_b0": 0.35979,
+   "mae_b2": 0.32975,
+   "n": 486,
+   "skill": 0.0835
   }
  },
  "scoring": {
@@ -464,27 +464,27 @@
    "ineligible": 0,
    "overdue": 0,
    "ready": 0,
-   "scored": 497,
+   "scored": 498,
    "scoring-failed": 0,
-   "waiting-maturity": 7
+   "waiting-maturity": 6
   },
   "4h": {
    "backlog": [],
    "ineligible": 0,
    "overdue": 0,
    "ready": 0,
-   "scored": 502,
+   "scored": 503,
    "scoring-failed": 0,
-   "waiting-maturity": 2
+   "waiting-maturity": 1
   },
   "72h": {
    "backlog": [],
    "ineligible": 0,
    "overdue": 0,
    "ready": 0,
-   "scored": 485,
+   "scored": 486,
    "scoring-failed": 0,
-   "waiting-maturity": 19
+   "waiting-maturity": 18
   }
  },
  "status_expires_utc": "2026-12-26T16:25:00Z"
