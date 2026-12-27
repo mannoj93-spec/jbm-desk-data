@@ -561,7 +561,7 @@
   "rule": "recorded state only; later runs, backfills and recovered bars never complete an earlier decision"
  },
  "freshness_rule": "this report is written by the collector run; older than 90 min means no collector run has persisted a newer report - the scheduler may have been silent, the run may not have executed (no runner), may have failed, or may have failed to persist; its contents are not current",
- "generated_utc": "2026-12-27T00:45:43Z",
+ "generated_utc": "2026-12-27T01:00:56Z",
  "integrity": {
   "malformed_lines": {},
   "rule": "lines this evaluation skipped as unparseable or non-object, by file; such a line is malformed, not absent, and the figures above exclude it"
@@ -573,7 +573,7 @@
   "external_timer": {
    "absent": [],
    "delayed": [],
-   "last_arrival_utc": "2026-12-27T00:42:02Z",
+   "last_arrival_utc": "2026-12-27T00:57:01Z",
    "on_time": 96,
    "on_time_max_lag_s": 3,
    "opportunities": 96,
@@ -587,11 +587,11 @@
   ],
   "recovery_checks": {
    "service-watch": {
-    "age_min": 3.5,
+    "age_min": 3.7,
     "last_check": "passed",
-    "last_completed_utc": "2026-12-27T00:42:16Z",
+    "last_completed_utc": "2026-12-27T00:57:15Z",
     "last_executed": true,
-    "run_id": 52033063075,
+    "run_id": 52034720428,
     "run_result": "success",
     "stale_after_min": 45,
     "state": "fresh"
@@ -599,9 +599,9 @@
    "study-watch": {
     "age_min": 1.4,
     "last_check": "passed",
-    "last_completed_utc": "2026-12-27T00:44:20Z",
+    "last_completed_utc": "2026-12-27T00:59:33Z",
     "last_executed": true,
-    "run_id": 52033063075,
+    "run_id": 52034720428,
     "run_result": "success",
     "stale_after_min": 45,
     "state": "fresh"
@@ -665,11 +665,11 @@
      "schedule",
      "workflow_dispatch"
     ],
-    "last_completed_utc": "2026-12-27T00:44:24Z",
+    "last_completed_utc": "2026-12-27T00:59:36Z",
     "last_result": "success",
-    "last_run_id": 52033063075,
-    "last_scheduled_start_utc": "2026-12-27T00:42:02Z",
-    "last_success_utc": "2026-12-27T00:42:02Z",
+    "last_run_id": 52034720428,
+    "last_scheduled_start_utc": "2026-12-27T00:57:01Z",
+    "last_success_utc": "2026-12-27T00:57:01Z",
     "native": {
      "last_completed_utc": "2026-12-26T22:28:21Z",
      "last_result": "success",
@@ -714,7 +714,7 @@
     "recorded_state": "no-rebalance"
    }
   ],
-  "report_age_min": 14.0,
+  "report_age_min": 29.2,
   "report_coverage": 0.8689,
   "report_generated_utc": "2026-12-27T00:31:43.541Z",
   "report_scheduled_decisions": 511,
@@ -724,13 +724,13 @@
  "schema": "health-1",
  "scoring_backlog": {},
  "source": {
-  "age_min": 106.7,
+  "age_min": 121.9,
   "coverage_24h": {
    "automated_critical_failures": 0,
    "automated_runs": 94,
    "expected_slots": 96,
-   "from_ms": 1798245943475,
-   "from_utc": "2026-12-26T00:45:43Z",
+   "from_ms": 1798246856381,
+   "from_utc": "2026-12-26T01:00:56Z",
    "intervals": 95,
    "intervals_with_automated_run": 92,
    "intervals_with_successful_automated_run": 92,
@@ -741,8 +741,8 @@
     "native-schedule": 5,
     "recovery": 89
    },
-   "to_ms": 1798332343475,
-   "to_utc": "2026-12-27T00:45:43Z"
+   "to_ms": 1798333256381,
+   "to_utc": "2026-12-27T01:00:56Z"
   },
   "gaps": [
    {
@@ -839,7 +839,7 @@
    {
     "end_ms": null,
     "end_utc": null,
-    "minutes": 106.72,
+    "minutes": 121.94,
     "start_ms": 1798325939976,
     "start_utc": "2026-12-26T22:58:59Z"
    }
@@ -890,10 +890,10 @@
    "data_state": "fresh",
    "gaps": [],
    "last_activity_result": "critical success",
-   "last_activity_utc": "2026-12-27T00:43:55Z",
-   "last_automated_utc": "2026-12-27T00:43:55Z",
+   "last_activity_utc": "2026-12-27T00:59:08Z",
+   "last_automated_utc": "2026-12-27T00:59:08Z",
    "last_source": "recovery",
-   "last_success_utc": "2026-12-27T00:43:55Z",
+   "last_success_utc": "2026-12-27T00:59:08Z",
    "rule": "native schedule or the authenticated recovery dispatcher; a person's dispatch never counts; gaps and data freshness use critical successes only (2.27)",
    "state": "healthy"
   },
