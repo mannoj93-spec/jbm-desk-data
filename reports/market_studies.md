@@ -1,13 +1,13 @@
 # Market studies
 
-Generated 2026-12-27T06:04:09.203Z. Paper research only. Missing outcomes are never zero.
+Generated 2026-12-27T06:18:58.552Z. Paper research only. Missing outcomes are never zero.
 
 | Study | Status | Scheduled | On-time published | Scored / executed |
 |---|---|---:|---:|---:|
 | turnover | collecting (descriptive) | 381 | 218 | 218 |
 | range | collecting (descriptive) | 381 | 204 | 200 |
 | state | collecting (descriptive) | 1525 | 478 | 476 |
-| paired | collecting (descriptive) | 6097 | 3985 | 3980 |
+| paired | collecting (descriptive) | 6098 | 3986 | 3980 |
 
 ## Primary comparisons
 
@@ -57,7 +57,7 @@ Conditional hit rates exclude neutral signals. Scored and neutral counts stay vi
 
 ## Data usability pilots
 
-- Options: 1523 captures; usable 7d RR25 in 1334, usable 30d RR25 in 643; 1194 valid hourly changes.
+- Options: 1524 captures; usable 7d RR25 in 1335, usable 30d RR25 in 644; 1194 valid hourly changes.
 - Liquidations: 2918 comparable first/later vintage pairs; 0 direction changes. Capture states: `{"coverage-unknown": 14, "missed": 2078, "ok": 3979}`.
 - Exchange stress: 3049/3049 scheduled records. Capture states: `{"late-capture": 1, "missed": 1051, "ok": 1997}`. Ratings: `{"low": 1997}`.
 
