@@ -1,13 +1,13 @@
 # Market studies
 
-Generated 2026-12-27T11:33:55.836Z. Paper research only. Missing outcomes are never zero.
+Generated 2026-12-27T11:50:50.860Z. Paper research only. Missing outcomes are never zero.
 
 | Study | Status | Scheduled | On-time published | Scored / executed |
 |---|---|---:|---:|---:|
 | turnover | collecting (descriptive) | 382 | 219 | 219 |
 | range | collecting (descriptive) | 382 | 204 | 200 |
-| state | collecting (descriptive) | 1530 | 482 | 478 |
-| paired | collecting (descriptive) | 6119 | 4007 | 4002 |
+| state | collecting (descriptive) | 1530 | 482 | 479 |
+| paired | collecting (descriptive) | 6120 | 4008 | 4003 |
 
 ## Primary comparisons
 
@@ -17,8 +17,8 @@ Turnover: higher is better. Range and probability scores: lower is better. A das
 |---|---:|---|---|
 | turnover | 0.209832 | — (insufficient blocks) | 2026-10-24T21:12:42.213Z |
 | range | 0.00430191 | — (insufficient blocks) | 2026-10-26T04:19:34.052Z |
-| state | 0.00133497 | — (insufficient blocks) | 2026-10-24T21:12:41.518Z |
-| paired | -0.0024519 | — (insufficient blocks) | 2026-10-24T18:31:17.940Z |
+| state | 0.00133941 | — (insufficient blocks) | 2026-10-24T21:12:41.518Z |
+| paired | -0.00245129 | — (insufficient blocks) | 2026-10-24T18:31:17.940Z |
 
 ## Turnover accounts
 
@@ -48,12 +48,12 @@ Conditional hit rates exclude neutral signals. Scored and neutral counts stay vi
 
 | Horizon | Arm | Scored | Directional | Neutral | Conditional hit rate |
 |---|---|---:|---:|---:|---:|
-| 60m | perp_original_clock | 4002 | 2206 | 1796 | 48.32% |
-| 60m | perp_synchronized_clock | 4002 | 2206 | 1796 | 48.32% |
-| 60m | combined_synchronized_clock | 4002 | 2157 | 1845 | 48.91% |
-| 15m | perp_original_clock | 4002 | 2206 | 1796 | 47.82% |
-| 15m | perp_synchronized_clock | 4002 | 2206 | 1796 | 47.82% |
-| 15m | combined_synchronized_clock | 4002 | 2157 | 1845 | 47.01% |
+| 60m | perp_original_clock | 4003 | 2207 | 1796 | 48.35% |
+| 60m | perp_synchronized_clock | 4003 | 2207 | 1796 | 48.35% |
+| 60m | combined_synchronized_clock | 4003 | 2158 | 1845 | 48.93% |
+| 15m | perp_original_clock | 4003 | 2207 | 1796 | 47.80% |
+| 15m | perp_synchronized_clock | 4003 | 2207 | 1796 | 47.80% |
+| 15m | combined_synchronized_clock | 4003 | 2158 | 1845 | 46.99% |
 
 ## Data usability pilots
 
