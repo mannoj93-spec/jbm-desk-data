@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-27T15:04:54.483Z. Integrity: ok.
+Generated 2026-12-27T15:18:47.549Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-27T15:03:58.349Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-27T15:04:17.172Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-27T15:04:18.284Z
-- options_30d published report: fresh; last successful refresh: 2026-12-27T15:04:41.601Z
+- v1 published report: fresh; last successful refresh: 2026-12-27T15:17:50.485Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-27T15:18:09.647Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-27T15:18:10.789Z
+- options_30d published report: fresh; last successful refresh: 2026-12-27T15:18:34.535Z
 
 ## Coverage
 
@@ -30,11 +30,11 @@ None.
 | state | 14/23 | 60.9% | 1 |
 | paired | 93/93 | 100.0% | 0 |
 | state_v2 | 22/23 | 95.7% | 0 |
-| stress | 46/46 | 100.0% | 0 |
+| stress | 47/47 | 100.0% | 0 |
 | liquidations | 92/92 | 100.0% | 0 |
-| options capture | 22/22 | 100.0% | 0 |
-| options usability rr25_7d | 22/22 | 100.0% | 0 |
-| options usability rr25_30d | 22/22 | 100.0% | 0 |
+| options capture | 23/23 | 100.0% | 0 |
+| options usability rr25_7d | 23/23 | 100.0% | 0 |
+| options usability rr25_30d | 23/23 | 100.0% | 0 |
 
 turnover: scheduled 6; recorded 6; recorded on time 6; abstained 0; eligible 6. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
@@ -56,10 +56,10 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | turnover | 214/375 | 0 |
 | range | 205/375 | 0 |
 | state | 471/1502 | 0 |
-| paired | 3978/6006 | 3 |
-| stress | 1990/3003 | 2 |
+| paired | 3979/6007 | 3 |
+| stress | 1991/3004 | 1 |
 | liquidations | 3974/6008 | 4 |
-| options | 551/1501 | 1 |
+| options | 552/1502 | 0 |
 
 Primary external timer credential: expiry unknown; rotation check unknown. Status only, from docs/acceptance/timer.json; the credential is never read here.
 
