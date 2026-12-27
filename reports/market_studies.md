@@ -1,13 +1,13 @@
 # Market studies
 
-Generated 2026-12-27T01:18:35.418Z. Paper research only. Missing outcomes are never zero.
+Generated 2026-12-27T01:35:43.570Z. Paper research only. Missing outcomes are never zero.
 
 | Study | Status | Scheduled | On-time published | Scored / executed |
 |---|---|---:|---:|---:|
 | turnover | collecting (descriptive) | 380 | 217 | 217 |
-| range | collecting (descriptive) | 380 | 203 | 198 |
+| range | collecting (descriptive) | 380 | 203 | 199 |
 | state | collecting (descriptive) | 1520 | 476 | 473 |
-| paired | collecting (descriptive) | 6078 | 3966 | 3961 |
+| paired | collecting (descriptive) | 6079 | 3967 | 3961 |
 
 ## Primary comparisons
 
@@ -16,7 +16,7 @@ Turnover: higher is better. Range and probability scores: lower is better. A das
 | Study | Paired difference | 90% block interval | First verified launch |
 |---|---:|---|---|
 | turnover | 0.220704 | — (insufficient blocks) | 2026-10-24T21:12:42.213Z |
-| range | 0.00427308 | — (insufficient blocks) | 2026-10-26T04:19:34.052Z |
+| range | 0.00428757 | — (insufficient blocks) | 2026-10-26T04:19:34.052Z |
 | state | 0.00139585 | — (insufficient blocks) | 2026-10-24T21:12:41.518Z |
 | paired | -0.00260351 | — (insufficient blocks) | 2026-10-24T18:31:17.940Z |
 
@@ -39,8 +39,8 @@ Returns, costs and turnover below cover closed intervals. Each latest trade open
 
 | Arm | 80% interval coverage | Mean interval width (ln H/L) |
 |---|---:|---:|
-| control | 73.23% | 0.0425289 |
-| calibrated | 74.75% | 0.048587 |
+| control | 73.37% | 0.0424582 |
+| calibrated | 74.87% | 0.0485217 |
 
 ## Paired-flow direction checks
 
@@ -59,7 +59,7 @@ Conditional hit rates exclude neutral signals. Scored and neutral counts stay vi
 
 - Options: 1519 captures; usable 7d RR25 in 1330, usable 30d RR25 in 639; 1191 valid hourly changes.
 - Liquidations: 2903 comparable first/later vintage pairs; 0 direction changes. Capture states: `{"coverage-unknown": 14, "missed": 2078, "ok": 3959}`.
-- Exchange stress: 3039/3039 scheduled records. Capture states: `{"late-capture": 1, "missed": 1051, "ok": 1987}`. Ratings: `{"low": 1987}`.
+- Exchange stress: 3040/3040 scheduled records. Capture states: `{"late-capture": 1, "missed": 1051, "ok": 1988}`. Ratings: `{"low": 1988}`.
 
 These pilots measure availability and revisions; they are not predictive evidence. Unknown source coverage is never zero activity.
 
