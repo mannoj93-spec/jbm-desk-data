@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-27T11:04:59.824Z. Integrity: ok.
+Generated 2026-12-27T11:19:37.483Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-27T11:04:23.023Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-27T11:04:35.879Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-27T11:04:36.649Z
-- options_30d published report: fresh; last successful refresh: 2026-12-27T11:04:51.726Z
+- v1 published report: fresh; last successful refresh: 2026-12-27T11:19:00.588Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-27T11:19:13.342Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-27T11:19:14.114Z
+- options_30d published report: fresh; last successful refresh: 2026-12-27T11:19:29.216Z
 
 ## Coverage
 
@@ -30,11 +30,11 @@ None.
 | state | 13/23 | 56.5% | 0 |
 | paired | 93/93 | 100.0% | 0 |
 | state_v2 | 22/23 | 95.7% | 0 |
-| stress | 46/46 | 100.0% | 0 |
+| stress | 47/47 | 100.0% | 0 |
 | liquidations | 92/92 | 100.0% | 0 |
-| options capture | 22/22 | 100.0% | 0 |
-| options usability rr25_7d | 22/22 | 100.0% | 0 |
-| options usability rr25_30d | 22/22 | 100.0% | 0 |
+| options capture | 23/23 | 100.0% | 0 |
+| options usability rr25_7d | 23/23 | 100.0% | 0 |
+| options usability rr25_30d | 23/23 | 100.0% | 0 |
 
 turnover: scheduled 6; recorded 6; recorded on time 6; abstained 0; eligible 6. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
@@ -56,10 +56,10 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | turnover | 213/374 | 0 |
 | range | 204/374 | 0 |
 | state | 469/1498 | 1 |
-| paired | 3962/5990 | 3 |
-| stress | 1982/2995 | 2 |
+| paired | 3963/5991 | 3 |
+| stress | 1983/2996 | 1 |
 | liquidations | 3958/5992 | 4 |
-| options | 547/1497 | 1 |
+| options | 548/1498 | 1 |
 
 Primary external timer credential: expiry unknown; rotation check unknown. Status only, from docs/acceptance/timer.json; the credential is never read here.
 
@@ -73,7 +73,7 @@ Warnings:
 - state: last-24h operational coverage below 80% (not a research threshold)
 - 3 retained source-quality incidents; affected score windows are listed without changing results
 
-Paired study: 4000 scored forecasts; 3458 unique entries; 884 windows in the largest disjoint subset. These are not independent-sample counts.
+Paired study: 4001 scored forecasts; 3459 unique entries; 884 windows in the largest disjoint subset. These are not independent-sample counts.
 Sensitivity only: average within each shared entry, then across entries. Overlapping windows remain dependent; no new primary, interval or support claim. Equal minute entry clocks cannot establish a subminute execution or latency advantage.
 
 State depth (last_24h): 24 forecasts, 10 abstentions; 0 unavailable depth ages. Median/max age in minutes: 28.31666666666667 / 31.833333333333332.
@@ -98,7 +98,7 @@ State depth (state_v2_last_24h): 24 forecasts, 1 abstentions; 1 unavailable dept
 
 Selected rr25_7d legs: 24 usable captures, 96 leg observations. Quote age median (ms): 4099.5; relative spread median: 0.06250000000000006. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
-Selected rr25_30d legs: 24 usable captures, 96 leg observations. Quote age median (ms): 4098.5; relative spread median: 0.04255319148936174. Repeated legs and horizons are dependent; missing sizes stay unavailable.
+Selected rr25_30d legs: 24 usable captures, 96 leg observations. Quote age median (ms): 4098.5; relative spread median: 0.042109929078014224. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
 State v2 numerical replay: verified, 962 scores reproduced.
 
