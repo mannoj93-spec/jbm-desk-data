@@ -563,7 +563,7 @@
   "rule": "recorded state only; later runs, backfills and recovered bars never complete an earlier decision"
  },
  "freshness_rule": "this report is written by the collector run; older than 90 min means no collector run has persisted a newer report - the scheduler may have been silent, the run may not have executed (no runner), may have failed, or may have failed to persist; its contents are not current",
- "generated_utc": "2026-12-27T09:25:50Z",
+ "generated_utc": "2026-12-27T09:45:49Z",
  "integrity": {
   "malformed_lines": {},
   "rule": "lines this evaluation skipped as unparseable or non-object, by file; such a line is malformed, not absent, and the figures above exclude it"
@@ -575,7 +575,7 @@
   "external_timer": {
    "absent": [],
    "delayed": [],
-   "last_arrival_utc": "2026-12-27T09:12:02Z",
+   "last_arrival_utc": "2026-12-27T09:42:02Z",
    "on_time": 96,
    "on_time_max_lag_s": 3,
    "opportunities": 96,
@@ -583,27 +583,27 @@
    "state": "arriving",
    "window_h": 24
   },
-  "newest_scheduled_start_utc": "2026-12-27T09:24:43Z",
+  "newest_scheduled_start_utc": "2026-12-27T09:27:53Z",
   "problems_detected_by": [
    "range-monitor.yml"
   ],
   "recovery_checks": {
    "service-watch": {
-    "age_min": 13.5,
+    "age_min": 3.6,
     "last_check": "passed",
-    "last_completed_utc": "2026-12-27T09:12:23Z",
+    "last_completed_utc": "2026-12-27T09:42:15Z",
     "last_executed": true,
-    "run_id": 52086295501,
+    "run_id": 52089689300,
     "run_result": "success",
     "stale_after_min": 45,
     "state": "fresh"
    },
    "study-watch": {
-    "age_min": 11.4,
+    "age_min": 1.5,
     "last_check": "passed",
-    "last_completed_utc": "2026-12-27T09:14:27Z",
+    "last_completed_utc": "2026-12-27T09:44:18Z",
     "last_executed": true,
-    "run_id": 52086295501,
+    "run_id": 52089689300,
     "run_result": "success",
     "stale_after_min": 45,
     "state": "fresh"
@@ -611,21 +611,21 @@
   },
   "rule": "state is the heartbeat (last completed run, any result); last_result is how that run ended; last_check is what its check step did (2.28): only a check that ran and reported a finding detected a problem - setup running, a skipped check or no runner detected nothing",
   "source": "GitHub Actions API, scheduled runs",
-  "state": "stale",
+  "state": "fresh",
   "workflows": {
    "collect.yml": {
-    "last_completed_utc": "2026-12-27T02:26:23Z",
+    "last_completed_utc": "2026-12-27T09:26:25Z",
     "last_result": "success",
-    "last_run_id": 52043849345,
+    "last_run_id": 52086909100,
     "last_scheduled_start_utc": "2026-12-27T09:17:24Z",
-    "last_success_utc": "2026-12-27T02:22:34Z"
+    "last_success_utc": "2026-12-27T09:17:24Z"
    },
    "dashboard.yml": {
-    "last_completed_utc": "2026-12-27T02:32:06Z",
+    "last_completed_utc": "2026-12-27T09:26:35Z",
     "last_result": "success",
-    "last_run_id": 52044632411,
+    "last_run_id": 52087751476,
     "last_scheduled_start_utc": "2026-12-27T09:24:43Z",
-    "last_success_utc": "2026-12-27T02:30:05Z"
+    "last_success_utc": "2026-12-27T09:24:43Z"
    },
    "range-monitor.yml": {
     "last_check": "found a problem",
@@ -667,11 +667,11 @@
      "schedule",
      "workflow_dispatch"
     ],
-    "last_completed_utc": "2026-12-27T09:14:30Z",
+    "last_completed_utc": "2026-12-27T09:44:20Z",
     "last_result": "success",
-    "last_run_id": 52086295501,
-    "last_scheduled_start_utc": "2026-12-27T09:12:02Z",
-    "last_success_utc": "2026-12-27T09:12:02Z",
+    "last_run_id": 52089689300,
+    "last_scheduled_start_utc": "2026-12-27T09:42:02Z",
+    "last_success_utc": "2026-12-27T09:42:02Z",
     "native": {
      "last_completed_utc": "2026-12-27T08:04:02Z",
      "last_result": "success",
@@ -699,19 +699,19 @@
     "last_success_utc": "2026-12-27T06:25:49Z"
    },
    "watchdog.yml": {
-    "last_completed_utc": "2026-12-27T02:35:29Z",
+    "last_completed_utc": "2026-12-27T09:28:11Z",
     "last_result": "success",
-    "last_run_id": 52045182109,
-    "last_scheduled_start_utc": "2026-12-27T02:35:09Z",
-    "last_success_utc": "2026-12-27T02:35:09Z",
+    "last_run_id": 52088110311,
+    "last_scheduled_start_utc": "2026-12-27T09:27:53Z",
+    "last_success_utc": "2026-12-27T09:27:53Z",
     "stale_after_min": 90,
-    "state": "stale"
+    "state": "fresh"
    }
   }
  },
  "ps1_coverage": {
   "not_covered": [],
-  "report_age_min": 54.7,
+  "report_age_min": 74.7,
   "report_coverage": 0.8694,
   "report_generated_utc": "2026-12-27T08:31:06.097Z",
   "report_scheduled_decisions": 513,
@@ -721,13 +721,13 @@
  "schema": "health-1",
  "scoring_backlog": {},
  "source": {
-  "age_min": 1.6,
+  "age_min": 21.6,
   "coverage_24h": {
    "automated_critical_failures": 0,
-   "automated_runs": 95,
+   "automated_runs": 94,
    "expected_slots": 96,
-   "from_ms": 1798277150886,
-   "from_utc": "2026-12-26T09:25:50Z",
+   "from_ms": 1798278349493,
+   "from_utc": "2026-12-26T09:45:49Z",
    "intervals": 95,
    "intervals_with_automated_run": 92,
    "intervals_with_successful_automated_run": 92,
@@ -736,10 +736,10 @@
    "rule": "activity = any automated stored record (heartbeat); success = critical_success records only",
    "runs_by_source": {
     "native-schedule": 5,
-    "recovery": 90
+    "recovery": 89
    },
-   "to_ms": 1798363550886,
-   "to_utc": "2026-12-27T09:25:50Z"
+   "to_ms": 1798364749493,
+   "to_utc": "2026-12-27T09:45:49Z"
   },
   "gaps": [
    {
@@ -887,10 +887,10 @@
    "data_state": "fresh",
    "gaps": [],
    "last_activity_result": "critical success",
-   "last_activity_utc": "2026-12-27T09:24:12Z",
-   "last_automated_utc": "2026-12-27T09:24:12Z",
-   "last_source": "native-schedule",
-   "last_success_utc": "2026-12-27T09:24:12Z",
+   "last_activity_utc": "2026-12-27T09:44:16Z",
+   "last_automated_utc": "2026-12-27T09:44:16Z",
+   "last_source": "recovery",
+   "last_success_utc": "2026-12-27T09:44:16Z",
    "rule": "native schedule or the authenticated recovery dispatcher; a person's dispatch never counts; gaps and data freshness use critical successes only (2.27)",
    "state": "healthy"
   },
