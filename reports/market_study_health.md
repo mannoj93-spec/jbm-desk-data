@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-27T08:10:46.863Z. Integrity: ok.
+Generated 2026-12-27T08:15:17.425Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-27T08:09:51.509Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-27T08:10:09.775Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-27T08:10:10.878Z
-- options_30d published report: fresh; last successful refresh: 2026-12-27T08:10:34.187Z
+- v1 published report: fresh; last successful refresh: 2026-12-27T08:14:22.009Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-27T08:14:40.759Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-27T08:14:41.878Z
+- options_30d published report: fresh; last successful refresh: 2026-12-27T08:15:04.917Z
 
 ## Coverage
 
@@ -28,7 +28,7 @@ None.
 | turnover | 5/5 | 100.0% | 0 |
 | range | 4/5 | 80.0% | 0 |
 | state | 12/23 | 52.2% | 0 |
-| paired | 94/94 | 100.0% | 0 |
+| paired | 93/93 | 100.0% | 0 |
 | state_v2 | 22/23 | 95.7% | 0 |
 | stress | 47/47 | 100.0% | 0 |
 | liquidations | 92/92 | 100.0% | 0 |
@@ -42,7 +42,7 @@ range: scheduled 5; recorded 5; recorded on time 4; abstained 0; eligible 4. Abs
 
 state: scheduled 23; recorded 23; recorded on time 23; abstained 11; eligible 12. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-paired: scheduled 94; recorded 94; recorded on time 94; abstained 0; eligible 94. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+paired: scheduled 93; recorded 93; recorded on time 93; abstained 0; eligible 93. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 state_v2: scheduled 23; recorded 23; recorded on time 0; abstained 1; eligible 22. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
@@ -95,15 +95,15 @@ State depth (since_deployment): 1496 forecasts, 501 abstentions; 506 unavailable
 State depth (state_v2_last_24h): 24 forecasts, 1 abstentions; 1 unavailable depth ages. Median/max age in minutes: 15.25 / 29.85.
 - 1: flow_per_depth: no-eligible-depth: misaligned, stale
 
-Selected rr25_7d legs: 24 usable captures, 96 leg observations. Quote age median (ms): 4191.0; relative spread median: 0.060606060606060656. Repeated legs and horizons are dependent; missing sizes stay unavailable.
+Selected rr25_7d legs: 23 usable captures, 92 leg observations. Quote age median (ms): 4189.0; relative spread median: 0.060606060606060656. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
-Selected rr25_30d legs: 24 usable captures, 96 leg observations. Quote age median (ms): 4194.5; relative spread median: 0.04255319148936174. Repeated legs and horizons are dependent; missing sizes stay unavailable.
+Selected rr25_30d legs: 23 usable captures, 92 leg observations. Quote age median (ms): 4193.0; relative spread median: 0.04255319148936174. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
 State v2 numerical replay: verified, 959 scores reproduced.
 
 State v2 evidence: 959/1680 scored observations for the frozen minimum interval threshold; 5/10 block equivalents. Scheduled review: 2027-04-25T00:00:00.000Z. Block equivalents are not independent samples. Frozen interval and review rules; no automatic promotion.
 
-Immediate selected books: 15 usable / 192 attempted / 192 selected in 24h; median/p90 source lag (ms): 463 / 622.
+Immediate selected books: 15 usable / 184 attempted / 184 selected in 24h; median/p90 source lag (ms): 463 / 622.
 Immediate collector diagnostic, separate from both prospective pilots. Missing and budget-skipped captures are explicit; later sizes never replace original quotes.
 
 ## Source quality
