@@ -1,13 +1,13 @@
 # Market studies
 
-Generated 2026-12-27T00:04:23.108Z. Paper research only. Missing outcomes are never zero.
+Generated 2026-12-27T00:24:23.616Z. Paper research only. Missing outcomes are never zero.
 
 | Study | Status | Scheduled | On-time published | Scored / executed |
 |---|---|---:|---:|---:|
-| turnover | collecting (descriptive) | 380 | 216 | 216 |
-| range | collecting (descriptive) | 380 | 202 | 198 |
+| turnover | collecting (descriptive) | 380 | 217 | 217 |
+| range | collecting (descriptive) | 380 | 203 | 198 |
 | state | collecting (descriptive) | 1519 | 475 | 473 |
-| paired | collecting (descriptive) | 6073 | 3961 | 3956 |
+| paired | collecting (descriptive) | 6074 | 3962 | 3957 |
 
 ## Primary comparisons
 
@@ -15,10 +15,10 @@ Turnover: higher is better. Range and probability scores: lower is better. A das
 
 | Study | Paired difference | 90% block interval | First verified launch |
 |---|---:|---|---|
-| turnover | 0.22137 | — (insufficient blocks) | 2026-10-24T21:12:42.213Z |
+| turnover | 0.220704 | — (insufficient blocks) | 2026-10-24T21:12:42.213Z |
 | range | 0.00427308 | — (insufficient blocks) | 2026-10-26T04:19:34.052Z |
 | state | 0.00139585 | — (insufficient blocks) | 2026-10-24T21:12:41.518Z |
-| paired | -0.0026068 | — (insufficient blocks) | 2026-10-24T18:31:17.940Z |
+| paired | -0.00260614 | — (insufficient blocks) | 2026-10-24T18:31:17.940Z |
 
 ## Turnover accounts
 
@@ -26,14 +26,14 @@ Returns, costs and turnover below cover closed intervals. Each latest trade open
 
 | Scenario / arm | Net return | Annualized risk | Exposure | Drawdown | Annual turnover | Costs (USDT) |
 |---|---:|---:|---:|---:|---:|---:|
-| ordinary/B2_05 | -16.22% | 15.76% | 36.32% | 18.38% | 53.4839 | 1130.89 |
-| ordinary/B2_10 | -14.78% | 14.53% | 33.67% | 16.89% | 34.2575 | 911.774 |
-| ordinary/VOL_05 | -13.74% | 15.81% | 29.51% | 15.94% | 5.55331 | 98.0562 |
-| ordinary/VOL_10 | -14.14% | 16.56% | 32.40% | 16.57% | 3.71459 | 65.5761 |
-| stressed/B2_05 | -16.90% | 15.76% | 36.32% | 18.94% | 53.5509 | 1881.68 |
-| stressed/B2_10 | -15.21% | 14.52% | 33.68% | 17.24% | 34.3011 | 1394.71 |
-| stressed/VOL_05 | -13.81% | 15.81% | 29.51% | 15.97% | 5.55672 | 178.068 |
-| stressed/VOL_10 | -14.19% | 16.55% | 32.41% | 16.58% | 3.71944 | 119.284 |
+| ordinary/B2_05 | -16.24% | 15.72% | 36.34% | 18.38% | 53.3701 | 1130.89 |
+| ordinary/B2_10 | -14.79% | 14.50% | 33.70% | 16.89% | 34.1824 | 911.774 |
+| ordinary/VOL_05 | -13.75% | 15.78% | 29.49% | 15.94% | 5.5412 | 98.0562 |
+| ordinary/VOL_10 | -14.15% | 16.52% | 32.38% | 16.57% | 3.70659 | 65.5761 |
+| stressed/B2_05 | -16.91% | 15.72% | 36.34% | 18.94% | 53.4377 | 1881.68 |
+| stressed/B2_10 | -15.23% | 14.49% | 33.70% | 17.24% | 34.2262 | 1394.71 |
+| stressed/VOL_05 | -13.82% | 15.77% | 29.49% | 15.97% | 5.5446 | 178.068 |
+| stressed/VOL_10 | -14.20% | 16.51% | 32.39% | 16.58% | 3.71143 | 119.284 |
 
 ## Range calibration
 
@@ -48,16 +48,16 @@ Conditional hit rates exclude neutral signals. Scored and neutral counts stay vi
 
 | Horizon | Arm | Scored | Directional | Neutral | Conditional hit rate |
 |---|---|---:|---:|---:|---:|
-| 60m | perp_original_clock | 3956 | 2179 | 1777 | 48.32% |
-| 60m | perp_synchronized_clock | 3956 | 2179 | 1777 | 48.32% |
-| 60m | combined_synchronized_clock | 3956 | 2130 | 1826 | 48.97% |
-| 15m | perp_original_clock | 3956 | 2179 | 1777 | 47.87% |
-| 15m | perp_synchronized_clock | 3956 | 2179 | 1777 | 47.87% |
-| 15m | combined_synchronized_clock | 3956 | 2130 | 1826 | 47.04% |
+| 60m | perp_original_clock | 3957 | 2180 | 1777 | 48.30% |
+| 60m | perp_synchronized_clock | 3957 | 2180 | 1777 | 48.30% |
+| 60m | combined_synchronized_clock | 3957 | 2131 | 1826 | 48.94% |
+| 15m | perp_original_clock | 3957 | 2180 | 1777 | 47.89% |
+| 15m | perp_synchronized_clock | 3957 | 2180 | 1777 | 47.89% |
+| 15m | combined_synchronized_clock | 3957 | 2131 | 1826 | 47.07% |
 
 ## Data usability pilots
 
-- Options: 1517 captures; usable 7d RR25 in 1328, usable 30d RR25 in 637; 1189 valid hourly changes.
+- Options: 1518 captures; usable 7d RR25 in 1329, usable 30d RR25 in 638; 1190 valid hourly changes.
 - Liquidations: 2900 comparable first/later vintage pairs; 0 direction changes. Capture states: `{"coverage-unknown": 14, "missed": 2078, "ok": 3955}`.
 - Exchange stress: 3037/3037 scheduled records. Capture states: `{"late-capture": 1, "missed": 1051, "ok": 1985}`. Ratings: `{"low": 1985}`.
 
