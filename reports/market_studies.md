@@ -1,13 +1,13 @@
 # Market studies
 
-Generated 2026-12-28T00:31:31.760Z. Paper research only. Missing outcomes are never zero.
+Generated 2026-12-28T00:54:12.546Z. Paper research only. Missing outcomes are never zero.
 
 | Study | Status | Scheduled | On-time published | Scored / executed |
 |---|---|---:|---:|---:|
 | turnover | collecting (descriptive) | 386 | 223 | 223 |
-| range | collecting (descriptive) | 386 | 208 | 202 |
+| range | collecting (descriptive) | 386 | 208 | 203 |
 | state | collecting (descriptive) | 1543 | 488 | 486 |
-| paired | collecting (descriptive) | 6171 | 4059 | 4054 |
+| paired | collecting (descriptive) | 6172 | 4060 | 4054 |
 
 ## Primary comparisons
 
@@ -16,7 +16,7 @@ Turnover: higher is better. Range and probability scores: lower is better. A das
 | Study | Paired difference | 90% block interval | First verified launch |
 |---|---:|---|---|
 | turnover | 0.207105 | — (insufficient blocks) | 2026-10-24T21:12:42.213Z |
-| range | 0.00433017 | — (insufficient blocks) | 2026-10-26T04:19:34.052Z |
+| range | 0.00434409 | — (insufficient blocks) | 2026-10-26T04:19:34.052Z |
 | state | 0.00126906 | — (insufficient blocks) | 2026-10-24T21:12:41.518Z |
 | paired | -0.00232795 | — (insufficient blocks) | 2026-10-24T18:31:17.940Z |
 
@@ -39,8 +39,8 @@ Returns, costs and turnover below cover closed intervals. Each latest trade open
 
 | Arm | 80% interval coverage | Mean interval width (ln H/L) |
 |---|---:|---:|
-| control | 73.76% | 0.0423542 |
-| calibrated | 75.25% | 0.0484339 |
+| control | 73.89% | 0.0423637 |
+| calibrated | 75.37% | 0.0484487 |
 
 ## Paired-flow direction checks
 
