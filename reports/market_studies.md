@@ -1,13 +1,13 @@
 # Market studies
 
-Generated 2026-12-28T23:34:22.622Z. Paper research only. Missing outcomes are never zero.
+Generated 2026-12-28T23:49:21.642Z. Paper research only. Missing outcomes are never zero.
 
 | Study | Status | Scheduled | On-time published | Scored / executed |
 |---|---|---:|---:|---:|
 | turnover | collecting (descriptive) | 391 | 228 | 228 |
 | range | collecting (descriptive) | 391 | 212 | 207 |
-| state | collecting (descriptive) | 1566 | 503 | 500 |
-| paired | collecting (descriptive) | 6263 | 4150 | 4145 |
+| state | collecting (descriptive) | 1566 | 503 | 501 |
+| paired | collecting (descriptive) | 6264 | 4151 | 4145 |
 
 ## Primary comparisons
 
@@ -17,7 +17,7 @@ Turnover: higher is better. Range and probability scores: lower is better. A das
 |---|---:|---|---|
 | turnover | 0.211098 | — (insufficient blocks) | 2026-10-24T21:12:42.213Z |
 | range | 0.00439842 | — (insufficient blocks) | 2026-10-26T04:19:34.052Z |
-| state | 0.00121234 | — (insufficient blocks) | 2026-10-24T21:12:41.518Z |
+| state | 0.0012118 | — (insufficient blocks) | 2026-10-24T21:12:41.518Z |
 | paired | -0.00218637 | — (insufficient blocks) | 2026-10-24T18:31:17.940Z |
 
 ## Turnover accounts
