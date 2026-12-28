@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-28T21:05:00.822Z. Integrity: ok.
+Generated 2026-12-28T21:23:26.500Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-28T21:04:15.312Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-28T21:04:30.569Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-28T21:04:31.510Z
-- options_30d published report: fresh; last successful refresh: 2026-12-28T21:04:50.490Z
+- v1 published report: fresh; last successful refresh: 2026-12-28T21:22:41.615Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-28T21:22:56.614Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-28T21:22:57.528Z
+- options_30d published report: fresh; last successful refresh: 2026-12-28T21:23:16.063Z
 
 ## Coverage
 
@@ -60,10 +60,10 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | turnover | 221/382 | 1 |
 | range | 212/383 | 0 |
 | state | 489/1532 | 1 |
-| paired | 4098/6127 | 2 |
+| paired | 4099/6128 | 2 |
 | stress | 2051/3064 | 1 |
 | liquidations | 4094/6128 | 4 |
-| options | 582/1532 | 0 |
+| options | 582/1532 | 1 |
 
 Primary external timer credential: expiry unknown; rotation check unknown. Status only, from docs/acceptance/timer.json; the credential is never read here.
 
@@ -107,7 +107,7 @@ State v2 numerical replay: verified, 996 scores reproduced.
 
 State v2 evidence: 996/1680 scored observations for the frozen minimum interval threshold; 5/10 block equivalents. Scheduled review: 2027-04-25T00:00:00.000Z. Block equivalents are not independent samples. Frozen interval and review rules; no automatic promotion.
 
-Immediate selected books: 15 usable / 192 attempted / 192 selected in 24h; median/p90 source lag (ms): 678 / 2062.
+Immediate selected books: 14 usable / 192 attempted / 192 selected in 24h; median/p90 source lag (ms): 708.5 / 2062.
 Immediate collector diagnostic, separate from both prospective pilots. Missing and budget-skipped captures are explicit; later sizes never replace original quotes.
 
 ## Source quality
