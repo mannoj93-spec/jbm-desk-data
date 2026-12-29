@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-29T13:49:27.175Z. Integrity: ok.
+Generated 2026-12-29T14:05:09.328Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-29T13:48:52.238Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-29T13:49:04.741Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-29T13:49:05.480Z
-- options_30d published report: fresh; last successful refresh: 2026-12-29T13:49:19.370Z
+- v1 published report: fresh; last successful refresh: 2026-12-29T14:04:09.364Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-29T14:04:29.090Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-29T14:04:30.247Z
+- options_30d published report: fresh; last successful refresh: 2026-12-29T14:04:55.422Z
 
 ## Coverage
 
@@ -27,11 +27,11 @@ None.
 |---|---:|---:|---:|
 | turnover | 6/6 | 100.0% | 0 |
 | range | 3/6 | 50.0% | 1 |
-| state | 13/24 | 54.2% | 2 |
-| paired | 92/93 | 98.9% | 0 |
-| state_v2 | 23/24 | 95.8% | 0 |
+| state | 12/23 | 52.2% | 2 |
+| paired | 93/94 | 98.9% | 0 |
+| state_v2 | 22/23 | 95.7% | 0 |
 | stress | 47/47 | 100.0% | 0 |
-| liquidations | 96/96 | 100.0% | 0 |
+| liquidations | 92/92 | 100.0% | 0 |
 | options capture | 23/23 | 100.0% | 0 |
 | options usability rr25_7d | 23/23 | 100.0% | 0 |
 | options usability rr25_30d | 23/23 | 100.0% | 0 |
@@ -40,11 +40,13 @@ turnover: scheduled 6; recorded 6; recorded on time 6; abstained 0; eligible 6. 
 
 range: scheduled 6; recorded 6; recorded on time 4; abstained 0; eligible 3. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state: scheduled 24; recorded 24; recorded on time 23; abstained 10; eligible 13. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+state: scheduled 23; recorded 23; recorded on time 22; abstained 10; eligible 12. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-paired: scheduled 93; recorded 93; recorded on time 93; abstained 0; eligible 92. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+paired: scheduled 94; recorded 94; recorded on time 94; abstained 0; eligible 93. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state_v2: scheduled 24; recorded 24; recorded on time 0; abstained 0; eligible 23. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+state_v2: scheduled 23; recorded 23; recorded on time 0; abstained 0; eligible 22. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+
+state: newer verified success; the current miss alert is cleared. Historical misses remain.
 
 ## Since recovery deployment
 
@@ -55,11 +57,11 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 |---|---:|---:|
 | turnover | 226/387 | 0 |
 | range | 214/387 | 0 |
-| state | 498/1549 | 0 |
-| paired | 4164/6193 | 3 |
-| stress | 2084/3097 | 1 |
-| liquidations | 4162/6196 | 0 |
-| options | 598/1548 | 1 |
+| state | 498/1549 | 1 |
+| paired | 4166/6195 | 2 |
+| stress | 2085/3098 | 1 |
+| liquidations | 4162/6196 | 4 |
+| options | 599/1549 | 0 |
 
 Primary external timer credential: expiry unknown; rotation check unknown. Status only, from docs/acceptance/timer.json; the credential is never read here.
 
@@ -69,19 +71,18 @@ Training readiness, per-opportunity reasons and source confirmations, publicatio
 
 Warnings:
 - range: last-24h operational coverage below 80% (not a research threshold)
-- state: 2 consecutive closed opportunities abstained on time in v1 while state-v2 made an eligible forecast in each of those slots (v1 depth selection; warning, not an alert; nothing is credited to v1)
-- state: 10/24 recorded closed opportunities abstained in 24h (>20%; operational warning only)
+- state: 10/23 recorded closed opportunities abstained in 24h (>20%; operational warning only)
 - state: last-24h operational coverage below 80% (not a research threshold)
 - 3 retained source-quality incidents; affected score windows are listed without changing results
 
-Paired study: 4202 scored forecasts; 3637 unique entries; 926 windows in the largest disjoint subset. These are not independent-sample counts.
+Paired study: 4203 scored forecasts; 3638 unique entries; 926 windows in the largest disjoint subset. These are not independent-sample counts.
 Sensitivity only: average within each shared entry, then across entries. Overlapping windows remain dependent; no new primary, interval or support claim. Equal minute entry clocks cannot establish a subminute execution or latency advantage.
 
-State depth (last_24h): 24 forecasts, 10 abstentions; 1 unavailable depth ages. Median/max age in minutes: 29.866666666666667 / 45.18333333333333.
+State depth (last_24h): 24 forecasts, 10 abstentions; 1 unavailable depth ages. Median/max age in minutes: 29.883333333333333 / 45.18333333333333.
 - 9: flow_per_depth: stale-depth: measured 30 min before T (limit 30)
 - 1: flow_per_depth: stale-depth: measured 45 min before T (limit 30)
 
-State depth (since_deployment): 1549 forecasts, 522 abstentions; 507 unavailable depth ages. Median/max age in minutes: 30.033333333333335 / 45.85.
+State depth (since_deployment): 1550 forecasts, 522 abstentions; 507 unavailable depth ages. Median/max age in minutes: 30.033333333333335 / 45.85.
 - 22: flow_per_depth: stale-depth: measured 31 min before T (limit 30)
 - 492: flow_per_depth: stale-depth: measured 30 min before T (limit 30)
 - 2: ret_15m_bp: stale-inputs: latest perp bar closed 47 min before T
