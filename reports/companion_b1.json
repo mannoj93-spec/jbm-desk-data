@@ -5,8 +5,8 @@
   "processed_utc": "latest scoring time of an included pair (processing, not observation)",
   "source_cutoff_utc": "latest market observation the figures depend on: the latest outcome-window end of an included verified pair (repo 2.23; 2.20-2.22 put the scoring time here)"
  },
- "confirmed": 720,
- "eligible": 720,
+ "confirmed": 723,
+ "eligible": 723,
  "evaluation": {
   "baselines": {
    "B1_vs_B0": "HAR/calendar vs persistence",
@@ -16,57 +16,57 @@
   "horizons": {
    "24h": {
     "B1_vs_B0": {
-     "diff_mean": -0.09415,
+     "diff_mean": -0.09286,
      "diff_mean_ci95": null,
-     "diff_median": -0.09217,
+     "diff_median": -0.08927,
      "effect": {
-      "mae_first": 0.33104,
-      "mae_second": 0.42519,
-      "relative_mae_reduction": 0.2214,
-      "standardized_mean_diff": -0.4224
+      "mae_first": 0.33134,
+      "mae_second": 0.4242,
+      "relative_mae_reduction": 0.2189,
+      "standardized_mean_diff": -0.4159
      },
      "first": "B1",
      "first_better": 150,
-     "first_worse": 83,
-     "n": 233,
+     "first_worse": 84,
+     "n": 234,
      "resampling_blocks": 5,
      "second": "B0",
      "ties": 0,
      "uncertainty": "unavailable: 5 complete resampling block(s) of 42; needs 10"
     },
     "B2_vs_B0": {
-     "diff_mean": -0.10246,
+     "diff_mean": -0.10141,
      "diff_mean_ci95": null,
-     "diff_median": -0.08468,
+     "diff_median": -0.08436,
      "effect": {
-      "mae_first": 0.32273,
-      "mae_second": 0.42519,
-      "relative_mae_reduction": 0.241,
-      "standardized_mean_diff": -0.4316
+      "mae_first": 0.32279,
+      "mae_second": 0.4242,
+      "relative_mae_reduction": 0.2391,
+      "standardized_mean_diff": -0.4271
      },
      "first": "B2",
      "first_better": 148,
-     "first_worse": 85,
-     "n": 233,
+     "first_worse": 86,
+     "n": 234,
      "resampling_blocks": 5,
      "second": "B0",
      "ties": 0,
      "uncertainty": "unavailable: 5 complete resampling block(s) of 42; needs 10"
     },
     "B2_vs_B1": {
-     "diff_mean": -0.00831,
+     "diff_mean": -0.00855,
      "diff_mean_ci95": null,
-     "diff_median": -0.00362,
+     "diff_median": -0.00379,
      "effect": {
-      "mae_first": 0.32273,
-      "mae_second": 0.33104,
-      "relative_mae_reduction": 0.0251,
-      "standardized_mean_diff": -0.1459
+      "mae_first": 0.32279,
+      "mae_second": 0.33134,
+      "relative_mae_reduction": 0.0258,
+      "standardized_mean_diff": -0.1502
      },
      "first": "B2",
-     "first_better": 123,
+     "first_better": 124,
      "first_worse": 110,
-     "n": 233,
+     "n": 234,
      "resampling_blocks": 5,
      "second": "B1",
      "ties": 0,
@@ -76,71 +76,71 @@
     "late_companion": 0,
     "metric": "absolute error of ln range (log units); a negative difference favours the first model",
     "missing_companion": 253,
-    "overlap_warning": "226 of 233 windows overlap another; the largest disjoint subset has 52",
-    "paired": 233,
+    "overlap_warning": "227 of 234 windows overlap another; the largest disjoint subset has 52",
+    "paired": 234,
     "rc1d_not_eligible": 0,
-    "rc1d_scored_since_start": 486,
+    "rc1d_scored_since_start": 487,
     "unscored": 0,
     "windows": {
      "basis": "actual [start, end) windows of the verified pairs; all valid pairs stay in the registered analysis - the disjoint count describes dependence, it selects nothing",
      "largest_disjoint_subset": 52,
-     "overlapping_another": 226,
-     "verified_pairs": 233
+     "overlapping_another": 227,
+     "verified_pairs": 234
     }
    },
    "4h": {
     "B1_vs_B0": {
-     "diff_mean": -0.068,
+     "diff_mean": -0.06775,
      "diff_mean_ci95": null,
-     "diff_median": -0.05965,
+     "diff_median": -0.05952,
      "effect": {
-      "mae_first": 0.43329,
-      "mae_second": 0.50129,
-      "relative_mae_reduction": 0.1356,
-      "standardized_mean_diff": -0.2588
+      "mae_first": 0.43251,
+      "mae_second": 0.50026,
+      "relative_mae_reduction": 0.1354,
+      "standardized_mean_diff": -0.2584
      },
      "first": "B1",
-     "first_better": 139,
+     "first_better": 140,
      "first_worse": 99,
-     "n": 238,
+     "n": 239,
      "resampling_blocks": 5,
      "second": "B0",
      "ties": 0,
      "uncertainty": "unavailable: 5 complete resampling block(s) of 42; needs 10"
     },
     "B2_vs_B0": {
-     "diff_mean": -0.07353,
+     "diff_mean": -0.07349,
      "diff_mean_ci95": null,
-     "diff_median": -0.041,
+     "diff_median": -0.04282,
      "effect": {
-      "mae_first": 0.42776,
-      "mae_second": 0.50129,
-      "relative_mae_reduction": 0.1467,
-      "standardized_mean_diff": -0.2736
+      "mae_first": 0.42677,
+      "mae_second": 0.50026,
+      "relative_mae_reduction": 0.1469,
+      "standardized_mean_diff": -0.274
      },
      "first": "B2",
-     "first_better": 143,
+     "first_better": 144,
      "first_worse": 95,
-     "n": 238,
+     "n": 239,
      "resampling_blocks": 5,
      "second": "B0",
      "ties": 0,
      "uncertainty": "unavailable: 5 complete resampling block(s) of 42; needs 10"
     },
     "B2_vs_B1": {
-     "diff_mean": -0.00553,
+     "diff_mean": -0.00574,
      "diff_mean_ci95": null,
-     "diff_median": -0.00329,
+     "diff_median": -0.00352,
      "effect": {
-      "mae_first": 0.42776,
-      "mae_second": 0.43329,
-      "relative_mae_reduction": 0.0128,
-      "standardized_mean_diff": -0.134
+      "mae_first": 0.42677,
+      "mae_second": 0.43251,
+      "relative_mae_reduction": 0.0133,
+      "standardized_mean_diff": -0.1389
      },
      "first": "B2",
-     "first_better": 128,
+     "first_better": 129,
      "first_worse": 110,
-     "n": 238,
+     "n": 239,
      "resampling_blocks": 5,
      "second": "B1",
      "ties": 0,
@@ -150,71 +150,71 @@
     "late_companion": 0,
     "metric": "absolute error of ln range (log units); a negative difference favours the first model",
     "missing_companion": 253,
-    "overlap_warning": "59 of 238 windows overlap another; the largest disjoint subset has 209",
-    "paired": 238,
+    "overlap_warning": "59 of 239 windows overlap another; the largest disjoint subset has 210",
+    "paired": 239,
     "rc1d_not_eligible": 0,
-    "rc1d_scored_since_start": 491,
+    "rc1d_scored_since_start": 492,
     "unscored": 0,
     "windows": {
      "basis": "actual [start, end) windows of the verified pairs; all valid pairs stay in the registered analysis - the disjoint count describes dependence, it selects nothing",
-     "largest_disjoint_subset": 209,
+     "largest_disjoint_subset": 210,
      "overlapping_another": 59,
-     "verified_pairs": 238
+     "verified_pairs": 239
     }
    },
    "72h": {
     "B1_vs_B0": {
-     "diff_mean": -0.06375,
+     "diff_mean": -0.06454,
      "diff_mean_ci95": null,
-     "diff_median": -0.06264,
+     "diff_median": -0.06403,
      "effect": {
-      "mae_first": 0.24751,
-      "mae_second": 0.31125,
-      "relative_mae_reduction": 0.2048,
-      "standardized_mean_diff": -0.3832
+      "mae_first": 0.24784,
+      "mae_second": 0.31238,
+      "relative_mae_reduction": 0.2066,
+      "standardized_mean_diff": -0.3879
      },
      "first": "B1",
-     "first_better": 148,
+     "first_better": 149,
      "first_worse": 73,
-     "n": 221,
+     "n": 222,
      "resampling_blocks": 5,
      "second": "B0",
      "ties": 0,
      "uncertainty": "unavailable: 5 complete resampling block(s) of 42; needs 10"
     },
     "B2_vs_B0": {
-     "diff_mean": -0.0808,
+     "diff_mean": -0.08206,
      "diff_mean_ci95": null,
-     "diff_median": -0.07601,
+     "diff_median": -0.07604,
      "effect": {
-      "mae_first": 0.23045,
-      "mae_second": 0.31125,
-      "relative_mae_reduction": 0.2596,
-      "standardized_mean_diff": -0.4488
+      "mae_first": 0.23032,
+      "mae_second": 0.31238,
+      "relative_mae_reduction": 0.2627,
+      "standardized_mean_diff": -0.4543
      },
      "first": "B2",
-     "first_better": 146,
+     "first_better": 147,
      "first_worse": 75,
-     "n": 221,
+     "n": 222,
      "resampling_blocks": 5,
      "second": "B0",
      "ties": 0,
      "uncertainty": "unavailable: 5 complete resampling block(s) of 42; needs 10"
     },
     "B2_vs_B1": {
-     "diff_mean": -0.01706,
+     "diff_mean": -0.01752,
      "diff_mean_ci95": null,
-     "diff_median": -0.02073,
+     "diff_median": -0.0209,
      "effect": {
-      "mae_first": 0.23045,
-      "mae_second": 0.24751,
-      "relative_mae_reduction": 0.0689,
-      "standardized_mean_diff": -0.2826
+      "mae_first": 0.23032,
+      "mae_second": 0.24784,
+      "relative_mae_reduction": 0.0707,
+      "standardized_mean_diff": -0.2891
      },
      "first": "B2",
-     "first_better": 144,
+     "first_better": 145,
      "first_worse": 77,
-     "n": 221,
+     "n": 222,
      "resampling_blocks": 5,
      "second": "B1",
      "ties": 0,
@@ -224,31 +224,31 @@
     "late_companion": 0,
     "metric": "absolute error of ln range (log units); a negative difference favours the first model",
     "missing_companion": 253,
-    "overlap_warning": "221 of 221 windows overlap another; the largest disjoint subset has 22",
-    "paired": 221,
+    "overlap_warning": "222 of 222 windows overlap another; the largest disjoint subset has 22",
+    "paired": 222,
     "rc1d_not_eligible": 0,
-    "rc1d_scored_since_start": 474,
+    "rc1d_scored_since_start": 475,
     "unscored": 0,
     "windows": {
      "basis": "actual [start, end) windows of the verified pairs; all valid pairs stay in the registered analysis - the disjoint count describes dependence, it selects nothing",
      "largest_disjoint_subset": 22,
-     "overlapping_another": 221,
-     "verified_pairs": 221
+     "overlapping_another": 222,
+     "verified_pairs": 222
     }
    }
   },
   "integrity_failures_now": [],
   "method": "companion-eval-1 (2026-09-30): rc1d-eval-1 applied to B2 vs B1 on eligible paired windows",
   "note": "Descriptive. B2 vs B0 here is restricted to windows with an eligible companion, so it can differ from reports/range_status.json (all eligible RC1D windows). Overlapping windows are dependent.",
-  "outcome_window_end_ms": 1798504200000,
-  "processed_ms": 1798507982751,
+  "outcome_window_end_ms": 1798518600000,
+  "processed_ms": 1798520297214,
   "schema": "companion-eval-2",
   "stream_start_decision_utc": "2026-10-01T00:00:00Z",
   "uncertainty_method": "moving-block bootstrap of paired differences, blocks of 42 decisions (a resampling device for dependence, not a measured effective sample size), 2000 resamples, seed 20260930, 95% interval; reported only from 10 blocks"
  },
  "evidence_class": "descriptive",
  "evidence_class_rule": "no pre-registered success threshold exists for the companion, so its ceiling is 'exploratory' (an interval with no decision rule); 'descriptive' below the block minimum; 'unavailable' with no scored pair or any integrity failure; 'retired' once terminated",
- "generated_utc": "2026-12-29T04:35:38.260Z",
+ "generated_utc": "2026-12-29T08:32:42.104Z",
  "integrity": {
   "failures_now": [],
   "ok": true,
@@ -264,12 +264,12 @@
   "late": 702,
   "rc1d-unavailable": 168
  },
- "outcome_window_end_utc": "2026-12-29T00:30:00.000Z",
- "processed_utc": "2026-12-29T01:33:02.751Z",
- "registered": 720,
+ "outcome_window_end_utc": "2026-12-29T04:30:00.000Z",
+ "processed_utc": "2026-12-29T04:58:17.214Z",
+ "registered": 723,
  "report": "companion_b1",
  "schema": "companion-report-3",
- "source_cutoff_utc": "2026-12-29T00:30:00.000Z",
+ "source_cutoff_utc": "2026-12-29T04:30:00.000Z",
  "status": "prospective record only; descriptive until rc1d-eval-1 block minimums are met",
  "stream": "rc1d-b1"
 }
