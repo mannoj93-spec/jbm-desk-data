@@ -4,7 +4,7 @@
 
 Badges show the latest workflow run (recent operation), not what is current: current availability is the table below, on your own clock.
 
-Generated 2026-12-29T04:19:22.216Z by reader-12.4.6; contract `RC1D/contract-12.0.0/175a4dd4c6c0`. **Expires 2026-12-29T08:25:00Z**: after that this page cannot say what is current; before then re-check each row's valid-until on your own clock. Machine-readable twin: `reports/range_status.json`. Scores: `registry/scores.jsonl` (scored hourly by `range-score.yml`; the weekly report only summarises).
+Generated 2026-12-29T04:58:17.214Z by reader-12.4.6; contract `RC1D/contract-12.0.0/175a4dd4c6c0`. **Expires 2026-12-29T08:25:00Z**: after that this page cannot say what is current; before then re-check each row's valid-until on your own clock. Machine-readable twin: `reports/range_status.json`. Scores: `registry/scores.jsonl` (scored hourly by `range-score.yml`; the weekly report only summarises).
 
 ## Current availability
 
@@ -14,7 +14,7 @@ Generated 2026-12-29T04:19:22.216Z by reader-12.4.6; contract `RC1D/contract-12.
 | 24h | valid-current | range-rc1d-24h-20261229T0400Z | 2026-12-29T04:25:00Z → 2026-12-30T04:25:00Z | 2026-12-29T09:15:00Z | eligible and current |
 | 72h | valid-current | range-rc1d-72h-20261229T0400Z | 2026-12-29T04:25:00Z → 2027-01-01T04:25:00Z | 2026-12-29T09:15:00Z | eligible and current |
 
-Current decision 2026-12-29T04:00:00Z: registered-pending (eligible; 0/3 scored). Due production decisions: 564; outcomes: failed 36, missing 5, registered-pending 18, scored 501, skipped 4.
+Current decision 2026-12-29T04:00:00Z: registered-pending (eligible; 0/3 scored). Due production decisions: 564; outcomes: failed 36, missing 5, registered-pending 17, scored 502, skipped 4.
 Non-production attempts (tests, local runs): 0. Orphan source files: 0. Integrity failures: 0. Legacy 2.14 registrations (q50-scored, pre-contract): 0.
 Valid-current rows are current only until their valid_until_utc (see the JSON twin).
 
@@ -26,9 +26,9 @@ Mean absolute error of the ln-range forecast, B2 against B0 persistence, on scor
 
 | horizon | n | MAE B2 | MAE B0 | reduction | mean d | median d | B2 better/tie/worse | coverage B2 / B0 | mean 10–90 width B2 / B0 (log) | blocks | 95% interval of mean d | overlap |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 4h | 518 | 0.40173 | 0.48549 | 17.2% | -0.08376 | -0.05126 | 306/0/212 | 80% / 78% | 1.2451 / 1.4454 | 12 | [-0.12616, -0.04609] | 4h windows, one per 4H decision; actual registered [start, end) windows: 123 of 518 overlap another, largest disjoint subset 457 |
-| 24h | 513 | 0.36009 | 0.43879 | 17.9% | -0.0787 | -0.05311 | 317/0/196 | 81% / 77% | 1.1143 / 1.3056 | 12 | [-0.12727, -0.02474] | 24h windows, one per 4H decision; actual registered [start, end) windows: 513 of 513 overlap another, largest disjoint subset 85 |
-| 72h | 501 | 0.32576 | 0.36817 | 11.5% | -0.04241 | -0.03955 | 290/0/211 | 81% / 80% | 1.0366 / 1.1936 | 11 | [-0.06429, -0.00071] | 72h windows, one per 4H decision; actual registered [start, end) windows: 501 of 501 overlap another, largest disjoint subset 29 |
+| 4h | 519 | 0.40132 | 0.48505 | 17.3% | -0.08373 | -0.05193 | 307/0/212 | 80% / 78% | 1.2451 / 1.4454 | 12 | [-0.12784, -0.04442] | 4h windows, one per 4H decision; actual registered [start, end) windows: 123 of 519 overlap another, largest disjoint subset 458 |
+| 24h | 514 | 0.36004 | 0.43831 | 17.9% | -0.07827 | -0.05215 | 317/0/197 | 81% / 77% | 1.1144 / 1.3056 | 12 | [-0.12691, -0.02662] | 24h windows, one per 4H decision; actual registered [start, end) windows: 514 of 514 overlap another, largest disjoint subset 86 |
+| 72h | 502 | 0.32551 | 0.36855 | 11.7% | -0.04304 | -0.03957 | 291/0/211 | 82% / 80% | 1.0366 / 1.1936 | 11 | [-0.06617, 0.00079] | 72h windows, one per 4H decision; actual registered [start, end) windows: 502 of 502 overlap another, largest disjoint subset 29 |
 
 ## Scoring pipeline (RC1D)
 
@@ -36,15 +36,15 @@ Waiting maturity and ready (the next hourly scorer takes it) are normal; overdue
 
 | horizon | waiting maturity | ready | overdue | scoring failed | scored | ineligible |
 |---|---|---|---|---|---|---|
-| 4h | 2 | 0 | 0 | 0 | 518 | 0 |
-| 24h | 7 | 0 | 0 | 0 | 513 | 0 |
-| 72h | 19 | 0 | 0 | 0 | 501 | 0 |
+| 4h | 1 | 0 | 0 | 0 | 519 | 0 |
+| 24h | 6 | 0 | 0 | 0 | 514 | 0 |
+| 72h | 18 | 0 | 0 | 0 | 502 | 0 |
 
 ## Recent decisions (history)
 
 | decision | outcome | reason |
 |---|---|---|
-| 2026-12-26T04:00:00Z | registered-pending | eligible; 2/3 scored |
+| 2026-12-26T04:00:00Z | scored | all horizons scored |
 | 2026-12-26T08:00:00Z | registered-pending | eligible; 2/3 scored |
 | 2026-12-26T12:00:00Z | registered-pending | eligible; 2/3 scored |
 | 2026-12-26T16:00:00Z | registered-pending | eligible; 2/3 scored |
@@ -56,9 +56,9 @@ Waiting maturity and ready (the next hourly scorer takes it) are normal; overdue
 | 2026-12-27T16:00:00Z | registered-pending | eligible; 2/3 scored |
 | 2026-12-27T20:00:00Z | registered-pending | eligible; 2/3 scored |
 | 2026-12-28T00:00:00Z | registered-pending | eligible; 2/3 scored |
-| 2026-12-28T04:00:00Z | registered-pending | eligible; 1/3 scored |
+| 2026-12-28T04:00:00Z | registered-pending | eligible; 2/3 scored |
 | 2026-12-28T08:00:00Z | registered-pending | eligible; 1/3 scored |
 | 2026-12-28T12:00:00Z | registered-pending | eligible; 1/3 scored |
 | 2026-12-28T16:00:00Z | registered-pending | eligible; 1/3 scored |
 | 2026-12-28T20:00:00Z | registered-pending | eligible; 1/3 scored |
-| 2026-12-29T00:00:00Z | registered-pending | eligible; 0/3 scored |
+| 2026-12-29T00:00:00Z | registered-pending | eligible; 1/3 scored |
