@@ -1,6 +1,6 @@
 {
   "schema": "options-expiry-pilot/1",
-  "generated_ms": 1798559431109,
+  "generated_ms": 1798560289653,
   "activation": {
     "commit": "6894dff67e76ced349f0a137ffd6f664f639461a",
     "confirmed_ms": 1793152036181,
@@ -8,21 +8,21 @@
     "registration_sha": "de4f07467397f5339782ec934a41f71e30d3c14eaaf43964b721289ef488211a"
   },
   "state": "active",
-  "closed": 1501,
-  "captured": 996,
-  "pending_captured": 1,
+  "closed": 1502,
+  "captured": 997,
+  "pending_captured": 0,
   "horizons": {
     "7": {
       "paired": {
-        "both": 870,
+        "both": 871,
         "gained": 118,
         "lost": 0,
         "neither": 8
       },
       "missing_capture": 505,
       "states": {
-        "nearest-eligible:ok": 988,
-        "nearest-listed:ok": 870,
+        "nearest-eligible:ok": 989,
+        "nearest-listed:ok": 871,
         "nearest-listed:1NOV26:no-25-delta-strike|6NOV26:ok": 2,
         "nearest-listed:1NOV26:low-oi|6NOV26:ok": 10,
         "nearest-listed:2NOV26:no-25-delta-strike|6NOV26:ok": 5,
@@ -56,37 +56,37 @@
         "nearest-listed:28DEC26:low-oi|1JAN27:ok": 2
       },
       "joint_value_difference": {
-        "n": 870,
+        "n": 871,
         "min": 0.0,
         "max": 0.0,
         "mean": 0.0
       },
       "span_days": {
         "nearest-listed": {
-          "n": 870,
+          "n": 871,
           "min": 3.9999999999999996,
           "max": 7.000000000000001,
-          "mean": 6.426436781609195
+          "mean": 6.427095292766935
         },
         "nearest-eligible": {
-          "n": 988,
+          "n": 989,
           "min": 3.9999999999999996,
           "max": 7.999999999999999,
-          "mean": 6.381578947368421
+          "mean": 6.382204246713853
         }
       }
     },
     "30": {
       "paired": {
-        "both": 494,
+        "both": 495,
         "gained": 52,
         "lost": 0,
         "neither": 450
       },
       "missing_capture": 505,
       "states": {
-        "nearest-eligible:ok": 546,
-        "nearest-listed:ok": 494,
+        "nearest-eligible:ok": 547,
+        "nearest-listed:ok": 495,
         "nearest-eligible:no-eligible-bracket": 450,
         "nearest-listed:no-bracketing-expiry": 447,
         "nearest-listed:27NOV26:ok|25DEC26:wide": 1,
@@ -99,58 +99,58 @@
         "nearest-listed:15JAN27:low-oi|29JAN27:ok": 20
       },
       "joint_value_difference": {
-        "n": 494,
+        "n": 495,
         "min": 0.0,
         "max": 0.0,
         "mean": 0.0
       },
       "span_days": {
         "nearest-listed": {
-          "n": 494,
+          "n": 495,
           "min": 13.999999999999996,
           "max": 28.000000000000004,
-          "mean": 18.661943319838056
+          "mean": 18.65252525252525
         },
         "nearest-eligible": {
-          "n": 546,
+          "n": 547,
           "min": 13.999999999999996,
           "max": 28.000000000000004,
-          "mean": 19.102564102564102
+          "mean": 19.09323583180987
         }
       }
     }
   },
   "books": {
-    "expected": 6112,
-    "attempted": 5686,
-    "usable": 4906,
+    "expected": 6120,
+    "attempted": 5694,
+    "usable": 4911,
     "states": {
-      "completed": 928,
+      "completed": 929,
       "source-too-old": 68
     },
     "quote_states": {
-      "ok": 4906,
-      "unavailable": 780
+      "ok": 4911,
+      "unavailable": 783
     },
     "source_to_book_ms": {
-      "n": 4914,
+      "n": 4919,
       "min": 128527,
       "max": 894941,
-      "mean": 247607.19678469677,
-      "median": 204723.5,
-      "p90": 380573
+      "mean": 247775.85952429357,
+      "median": 205069,
+      "p90": 381199
     },
     "bid_size": {
-      "n": 4906,
+      "n": 4911,
       "min": 0.1,
       "max": 320.3,
-      "mean": 87.40717488789237
+      "mean": 87.40969252698025
     },
     "ask_size": {
-      "n": 4906,
+      "n": 4911,
       "min": 0.1,
       "max": 317.5,
-      "mean": 80.94217284957195
+      "mean": 80.9250458155162
     }
   },
   "interpretation": "Repeated horizons and contracts are dependent. A usability gain does not demonstrate predictive skill."
