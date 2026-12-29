@@ -1,8 +1,8 @@
 {
  "budgets": [
   {
-   "achieved": 229,
-   "affordable_misses": 496,
+   "achieved": 230,
+   "affordable_misses": 497,
    "elapsed": 393,
    "need_text": "at least 421",
    "needed": 421,
@@ -11,13 +11,13 @@
    "remaining": 688,
    "review_utc": "2027-04-22T21:12:42Z",
    "scheduled_to_review": 1081,
-   "short": 192,
+   "short": 191,
    "state": "reachable",
    "version": "coverage-budget-1.0.0"
   },
   {
-   "achieved": 229,
-   "affordable_misses": 274,
+   "achieved": 230,
+   "affordable_misses": 275,
    "elapsed": 393,
    "need_text": "80% of 2191 = 1753 and at least 841",
    "needed": 1753,
@@ -26,13 +26,13 @@
    "remaining": 1798,
    "review_utc": "2027-10-24T21:12:42Z",
    "scheduled_to_review": 2191,
-   "short": 1524,
+   "short": 1523,
    "state": "reachable",
    "version": "coverage-budget-1.0.0"
   },
   {
    "achieved": 208,
-   "affordable_misses": 488,
+   "affordable_misses": 489,
    "elapsed": 393,
    "need_text": "at least 420",
    "needed": 420,
@@ -61,17 +61,17 @@
    "version": "coverage-budget-1.0.0"
   },
   {
-   "achieved": 4162,
+   "achieved": 4163,
    "affordable_misses": 8450,
-   "elapsed": 6281,
+   "elapsed": 6283,
    "need_text": "at least 6720",
    "needed": 6720,
    "note": "a floor for an interval, not a coverage share",
    "program": "paired flow",
-   "remaining": 11002,
+   "remaining": 11000,
    "review_utc": "2027-04-22T18:31:17Z",
    "scheduled_to_review": 17283,
-   "short": 2558,
+   "short": 2557,
    "state": "reachable",
    "version": "coverage-budget-1.0.0"
   },
@@ -91,17 +91,17 @@
    "version": "coverage-budget-1.0.0"
   },
   {
-   "achieved": 456,
+   "achieved": 457,
    "affordable_misses": 371,
-   "elapsed": 523,
+   "elapsed": 524,
    "need_text": "80% of 2190 = 1752 and at least 841",
    "needed": 1752,
    "note": "executed decisions only",
    "program": "PS1 paper sizing, C2",
-   "remaining": 1667,
+   "remaining": 1666,
    "review_utc": "2027-10-03T00:00:00Z",
    "scheduled_to_review": 2190,
-   "short": 1296,
+   "short": 1295,
    "state": "reachable",
    "version": "coverage-budget-1.0.0"
   },
@@ -130,19 +130,19 @@
     {
      "age_min": 0.2,
      "field": "source.service",
-     "generated_utc": "2026-12-29T04:15:51Z",
+     "generated_utc": "2026-12-29T04:39:25Z",
      "path": "reports/health.json",
      "state": "fresh"
     }
    ],
    "id": "collector",
    "kind": "production",
-   "last_success_utc": "2026-12-29T04:13:59Z",
+   "last_success_utc": "2026-12-29T04:37:37Z",
    "owner": "desk",
    "rolling_24h": {
-    "coverage": 0.9579,
+    "coverage": 0.9474,
     "due": 95,
-    "successful": 91
+    "successful": 90
    },
    "since_utc": null,
    "state": "ok",
@@ -151,19 +151,19 @@
   {
    "action": "",
    "affected": "almost every scheduled job: collection, range forecasts, scoring and the studies",
-   "detail": "last arrival 4 min ago; 96 of 96 on time in 24 h",
+   "detail": "last arrival 13 min ago; 96 of 96 on time in 24 h",
    "evidence": [
     {
      "age_min": 0.2,
      "field": "monitors.external_timer",
-     "generated_utc": "2026-12-29T04:15:51Z",
+     "generated_utc": "2026-12-29T04:39:25Z",
      "path": "reports/health.json",
      "state": "fresh"
     }
    ],
    "id": "external-timer",
    "kind": "production",
-   "last_success_utc": "2026-12-29T04:12:02Z",
+   "last_success_utc": "2026-12-29T04:27:01Z",
    "owner": "operator",
    "rolling_24h": null,
    "since_utc": null,
@@ -200,7 +200,7 @@
     {
      "age_min": 0.2,
      "field": "monitors",
-     "generated_utc": "2026-12-29T04:15:51Z",
+     "generated_utc": "2026-12-29T04:39:25Z",
      "path": "reports/health.json",
      "state": "fresh"
     }
@@ -220,16 +220,16 @@
    "detail": "all three horizons current",
    "evidence": [
     {
-     "age_min": 12.2,
+     "age_min": 20.2,
      "field": "current",
-     "generated_utc": "2026-12-29T04:03:47Z",
+     "generated_utc": "2026-12-29T04:19:22Z",
      "path": "reports/range_status.json",
      "state": "fresh"
     }
    ],
    "id": "range-rc1d",
    "kind": "production",
-   "last_success_utc": "2026-12-29T00:00:00Z",
+   "last_success_utc": "2026-12-29T04:00:00Z",
    "owner": "desk",
    "rolling_24h": null,
    "since_utc": null,
@@ -242,9 +242,9 @@
    "detail": "no backlog",
    "evidence": [
     {
-     "age_min": 12.2,
+     "age_min": 20.2,
      "field": "scoring",
-     "generated_utc": "2026-12-29T04:03:47Z",
+     "generated_utc": "2026-12-29T04:19:22Z",
      "path": "reports/range_status.json",
      "state": "fresh"
     }
@@ -261,19 +261,19 @@
   {
    "action": "",
    "affected": "range forecasts that know the 2027 release calendar",
-   "detail": "newest forecast is for 2026-12-29T00:00:00Z",
+   "detail": "newest forecast is for 2026-12-29T04:00:00Z",
    "evidence": [
     {
-     "age_min": 12.2,
+     "age_min": 19.9,
      "field": "latest_forecast, registration, calendar",
-     "generated_utc": "2026-12-29T04:03:52Z",
+     "generated_utc": "2026-12-29T04:19:43Z",
      "path": "reports/range_rc1e_status.json",
      "state": "fresh"
     }
    ],
    "id": "range-rc1e",
    "kind": "production",
-   "last_success_utc": "2026-12-29T00:00:00Z",
+   "last_success_utc": "2026-12-29T04:00:00Z",
    "owner": "desk",
    "rolling_24h": null,
    "since_utc": null,
@@ -308,9 +308,9 @@
    "detail": "5 of 5 in the last 24 h",
    "evidence": [
     {
-     "age_min": 8.1,
+     "age_min": 7.4,
      "field": "studies.turnover",
-     "generated_utc": "2026-12-29T04:07:54Z",
+     "generated_utc": "2026-12-29T04:32:09Z",
      "path": "reports/market_study_health.json",
      "state": "fresh"
     }
@@ -322,7 +322,7 @@
    "rolling_24h": {
     "coverage": 1.0,
     "due": 5,
-    "newer_successes": 0,
+    "newer_successes": 1,
     "successful": 5
    },
    "since_utc": null,
@@ -330,54 +330,54 @@
    "title": "turnover study"
   },
   {
-   "action": "open the Market studies runs in GitHub Actions and read the first failed step",
+   "action": "",
    "affected": "the range calibration study's record; a missed opportunity is never filled in later",
-   "detail": "2 opportunities in a row missed",
+   "detail": "running again; 4 of 6 in the last 24 h, older misses remain until 2026-12-30T00:00:00Z",
    "evidence": [
     {
-     "age_min": 8.1,
+     "age_min": 7.4,
      "field": "studies.range",
-     "generated_utc": "2026-12-29T04:07:54Z",
+     "generated_utc": "2026-12-29T04:32:09Z",
      "path": "reports/market_study_health.json",
      "state": "fresh"
     }
    ],
    "id": "study-range",
    "kind": "production",
-   "last_success_utc": "2026-12-28T16:24:14Z",
+   "last_success_utc": "2026-12-29T04:21:54Z",
    "owner": "desk",
    "rolling_24h": {
-    "coverage": 0.6,
-    "due": 5,
+    "coverage": 0.6667,
+    "due": 6,
     "newer_successes": 0,
-    "successful": 3
+    "successful": 4
    },
-   "since_utc": "2026-12-28T20:00:00Z",
-   "state": "stopped",
+   "since_utc": null,
+   "state": "recovering",
    "title": "range calibration study"
   },
   {
    "action": "",
    "affected": "the state v2 study's record; a missed opportunity is never filled in later",
-   "detail": "22 of 23 in the last 24 h",
+   "detail": "23 of 24 in the last 24 h",
    "evidence": [
     {
-     "age_min": 8.1,
+     "age_min": 7.4,
      "field": "studies.state_v2",
-     "generated_utc": "2026-12-29T04:07:54Z",
+     "generated_utc": "2026-12-29T04:32:09Z",
      "path": "reports/market_study_health.json",
      "state": "fresh"
     }
    ],
    "id": "study-state-v2",
    "kind": "production",
-   "last_success_utc": "2026-12-29T03:18:22Z",
+   "last_success_utc": "2026-12-29T04:06:45Z",
    "owner": "desk",
    "rolling_24h": {
-    "coverage": 0.9565,
-    "due": 23,
-    "newer_successes": 1,
-    "successful": 22
+    "coverage": 0.9583,
+    "due": 24,
+    "newer_successes": 0,
+    "successful": 23
    },
    "since_utc": null,
    "state": "ok",
@@ -386,25 +386,25 @@
   {
    "action": "",
    "affected": "the paired flow study's record; a missed opportunity is never filled in later",
-   "detail": "93 of 94 in the last 24 h",
+   "detail": "92 of 93 in the last 24 h",
    "evidence": [
     {
-     "age_min": 8.1,
+     "age_min": 7.4,
      "field": "studies.paired",
-     "generated_utc": "2026-12-29T04:07:54Z",
+     "generated_utc": "2026-12-29T04:32:09Z",
      "path": "reports/market_study_health.json",
      "state": "fresh"
     }
    ],
    "id": "study-paired",
    "kind": "production",
-   "last_success_utc": "2026-12-29T03:33:33Z",
+   "last_success_utc": "2026-12-29T03:48:54Z",
    "owner": "desk",
    "rolling_24h": {
-    "coverage": 0.9894,
-    "due": 94,
-    "newer_successes": 2,
-    "successful": 93
+    "coverage": 0.9892,
+    "due": 93,
+    "newer_successes": 3,
+    "successful": 92
    },
    "since_utc": null,
    "state": "ok",
@@ -413,12 +413,12 @@
   {
    "action": "",
    "affected": "the exchange stress capture's record; a missed opportunity is never filled in later",
-   "detail": "47 of 47 in the last 24 h",
+   "detail": "46 of 46 in the last 24 h",
    "evidence": [
     {
-     "age_min": 8.1,
+     "age_min": 7.4,
      "field": "pilots.stress",
-     "generated_utc": "2026-12-29T04:07:54Z",
+     "generated_utc": "2026-12-29T04:32:09Z",
      "path": "reports/market_study_health.json",
      "state": "fresh"
     }
@@ -429,9 +429,9 @@
    "owner": "desk",
    "rolling_24h": {
     "coverage": 1.0,
-    "due": 47,
-    "newer_successes": 1,
-    "successful": 47
+    "due": 46,
+    "newer_successes": 2,
+    "successful": 46
    },
    "since_utc": null,
    "state": "ok",
@@ -443,9 +443,9 @@
    "detail": "92 of 92 in the last 24 h",
    "evidence": [
     {
-     "age_min": 8.1,
+     "age_min": 7.4,
      "field": "pilots.liquidations",
-     "generated_utc": "2026-12-29T04:07:54Z",
+     "generated_utc": "2026-12-29T04:32:09Z",
      "path": "reports/market_study_health.json",
      "state": "fresh"
     }
@@ -470,9 +470,9 @@
    "detail": "23 of 23 in the last 24 h",
    "evidence": [
     {
-     "age_min": 8.1,
+     "age_min": 7.4,
      "field": "pilots.options",
-     "generated_utc": "2026-12-29T04:07:54Z",
+     "generated_utc": "2026-12-29T04:32:09Z",
      "path": "reports/market_study_health.json",
      "state": "fresh"
     }
@@ -484,7 +484,7 @@
    "rolling_24h": {
     "coverage": 1.0,
     "due": 23,
-    "newer_successes": 0,
+    "newer_successes": 1,
     "successful": 23
    },
    "since_utc": null,
@@ -497,9 +497,9 @@
    "detail": "6 of 6 decisions registered in time in 24 h",
    "evidence": [
     {
-     "age_min": 53.0,
+     "age_min": 3.9,
      "field": "integrity",
-     "generated_utc": "2026-12-29T03:23:01Z",
+     "generated_utc": "2026-12-29T04:35:38Z",
      "path": "reports/companion_b1.json",
      "state": "fresh"
     },
@@ -513,7 +513,7 @@
    ],
    "id": "b1-companion",
    "kind": "production",
-   "last_success_utc": "2026-12-29T00:00:00Z",
+   "last_success_utc": "2026-12-29T04:00:00Z",
    "owner": "desk",
    "rolling_24h": {
     "coverage": 1.0,
@@ -532,14 +532,14 @@
     {
      "age_min": 0.2,
      "field": "decisions.ps1",
-     "generated_utc": "2026-12-29T04:15:51Z",
+     "generated_utc": "2026-12-29T04:39:25Z",
      "path": "reports/health.json",
      "state": "fresh"
     },
     {
-     "age_min": 52.9,
+     "age_min": 3.8,
      "field": "integrity",
-     "generated_utc": "2026-12-29T03:23:06Z",
+     "generated_utc": "2026-12-29T04:35:44Z",
      "path": "reports/paper_ps1.json",
      "state": "fresh"
     }
@@ -565,7 +565,7 @@
     {
      "age_min": 0.2,
      "field": "integrity.malformed_lines",
-     "generated_utc": "2026-12-29T04:15:51Z",
+     "generated_utc": "2026-12-29T04:39:25Z",
      "path": "reports/health.json",
      "state": "fresh"
     }
@@ -585,9 +585,9 @@
    "detail": "superseded by state v2; its misses are excused only for hours in which v2 made an eligible forecast (2.31.0), so an outage of both keeps it listed for 24 h",
    "evidence": [
     {
-     "age_min": 8.1,
+     "age_min": 7.4,
      "field": "studies.state",
-     "generated_utc": "2026-12-29T04:07:54Z",
+     "generated_utc": "2026-12-29T04:32:09Z",
      "path": "reports/market_study_health.json",
      "state": "fresh"
     }
@@ -597,8 +597,8 @@
    "last_success_utc": null,
    "owner": "desk",
    "rolling_24h": {
-    "coverage": 0.6521739130434783,
-    "due": 23,
+    "coverage": 0.625,
+    "due": 24,
     "successful": 15
    },
    "since_utc": null,
@@ -609,58 +609,58 @@
  "counts": {
   "degraded": 1,
   "ok": 15,
-  "recovering": 0,
-  "stopped": 1,
+  "recovering": 1,
+  "stopped": 0,
   "unknown": 1
  },
- "generated_utc": "2026-12-29T04:16:01Z",
- "headline": "stopped",
+ "generated_utc": "2026-12-29T04:39:34Z",
+ "headline": "unknown",
  "reports": {
   "b1": {
-   "age_min": 53.0,
+   "age_min": 3.9,
    "field": "",
-   "generated_utc": "2026-12-29T03:23:01Z",
+   "generated_utc": "2026-12-29T04:35:38Z",
    "path": "reports/companion_b1.json",
    "state": "fresh"
   },
   "health": {
    "age_min": 0.2,
    "field": "",
-   "generated_utc": "2026-12-29T04:15:51Z",
+   "generated_utc": "2026-12-29T04:39:25Z",
    "path": "reports/health.json",
    "state": "fresh"
   },
   "ps1": {
-   "age_min": 52.9,
+   "age_min": 3.8,
    "field": "",
-   "generated_utc": "2026-12-29T03:23:06Z",
+   "generated_utc": "2026-12-29T04:35:44Z",
    "path": "reports/paper_ps1.json",
    "state": "fresh"
   },
   "range": {
-   "age_min": 12.2,
+   "age_min": 20.2,
    "field": "",
-   "generated_utc": "2026-12-29T04:03:47Z",
+   "generated_utc": "2026-12-29T04:19:22Z",
    "path": "reports/range_status.json",
    "state": "fresh"
   },
   "rc1e": {
-   "age_min": 12.2,
+   "age_min": 19.9,
    "field": "",
-   "generated_utc": "2026-12-29T04:03:52Z",
+   "generated_utc": "2026-12-29T04:19:43Z",
    "path": "reports/range_rc1e_status.json",
    "state": "fresh"
   },
   "studies": {
-   "age_min": 8.1,
+   "age_min": 7.4,
    "field": "",
-   "generated_utc": "2026-12-29T04:07:54Z",
+   "generated_utc": "2026-12-29T04:32:09Z",
    "path": "reports/market_study_health.json",
    "state": "fresh"
   }
  },
  "rule": "stopped: its newest opportunities fail; recovering: the newest succeeded and older misses remain in 24 h; unknown is never healthy; legacy is listed apart; missed opportunities stay missed",
  "schema": "service-status/1",
- "summary": "1 stopped; 1 unknown; 1 degraded; 15 verified running.",
+ "summary": "1 unknown; 1 degraded; 1 recovering; 15 verified running.",
  "version": "service-status-1.0.0"
 }
