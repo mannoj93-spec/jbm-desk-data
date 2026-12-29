@@ -1,6 +1,6 @@
 # Service status
 
-Generated 2026-12-29T11:46:24Z by service-status-1.0.0. 1 unknown; 1 degraded; 1 recovering; 15 verified running.
+Generated 2026-12-29T12:01:00Z by service-status-1.0.0. 1 unknown; 1 degraded; 1 recovering; 15 verified running.
 
 Stopped: its newest opportunities fail; recovering: the newest succeeded and older misses remain in 24 h; unknown is never healthy; legacy is listed apart; missed opportunities stay missed.
 
@@ -9,15 +9,15 @@ Stopped: its newest opportunities fail; recovering: the newest succeeded and old
 | timer credential | unknown |  |  |  | its expiry was never recorded; it could be as early as 2027-01-03T00:00:00Z | operator: read the expiry in GitHub (Settings > Developer settings > Fine-grained tokens) and record it in docs/acceptance/timer.json; never paste the token |
 | scheduled monitors | degraded |  |  |  | not running: native monitors | desk: run the named workflow by hand in GitHub Actions |
 | range calibration study | recovering |  | 2026-12-29T08:23:12Z | 4/6 | running again; 4 of 6 in the last 24 h, older misses remain until 2026-12-30T00:00:00Z |  |
-| data collector | ok |  | 2026-12-29T11:44:18Z | 90/95 | last critical success 2 min ago |  |
-| external timer | ok |  | 2026-12-29T11:42:02Z |  | last arrival 4 min ago; 96 of 96 on time in 24 h |  |
+| data collector | ok |  | 2026-12-29T11:59:04Z | 90/95 | last critical success 2 min ago |  |
+| external timer | ok |  | 2026-12-29T11:57:01Z |  | last arrival 4 min ago; 96 of 96 on time in 24 h |  |
 | range forecasts (RC1D) | ok |  | 2026-12-29T08:00:00Z |  | all three horizons current |  |
 | range scoring | ok |  |  |  | no backlog |  |
 | range forecasts with calendar (RC1E) | ok |  | 2026-12-29T08:00:00Z |  | newest forecast is for 2026-12-29T08:00:00Z |  |
 | release calendar | ok |  | 2026-12-21T11:01:00Z |  | usable until 2027-01-25T11:01:00Z |  |
 | turnover study | ok |  | 2026-12-29T08:23:26Z | 6/6 | 6 of 6 in the last 24 h |  |
 | state v2 study | ok |  | 2026-12-29T11:03:45Z | 23/24 | 23 of 24 in the last 24 h |  |
-| paired flow study | ok |  | 2026-12-29T11:03:43Z | 93/94 | 93 of 94 in the last 24 h |  |
+| paired flow study | ok |  | 2026-12-29T11:18:57Z | 93/94 | 93 of 94 in the last 24 h |  |
 | exchange stress capture | ok |  | 2026-12-29T11:04:01Z | 47/47 | 47 of 47 in the last 24 h |  |
 | liquidation revision capture | ok |  | 2026-12-29T11:04:04Z | 96/96 | 96 of 96 in the last 24 h |  |
 | options capture | ok |  | 2026-12-29T10:19:47Z | 23/23 | 23 of 23 in the last 24 h |  |
@@ -34,8 +34,8 @@ Stopped: its newest opportunities fail; recovering: the newest succeeded and old
 | turnover, 365-day review | 231/394 | 80% of 2191 = 1753 and at least 841 | 2027-10-24T21:12:42Z | 275 | reachable |
 | range calibration | 210/394 | at least 420 | 2027-04-24T04:19:34Z | 489 | reachable |
 | state v1 (legacy) | 506/1578 | at least 1680 | 2027-04-22T21:12:41Z | 1576 | reachable |
-| paired flow | 4192/6311 | at least 6720 | 2027-04-22T18:31:17Z | 8450 | reachable |
-| state v2 | 1009/1524 | at least 1680 | 2027-04-25T00:00:00Z | 2125 | reachable |
+| paired flow | 4194/6312 | at least 6720 | 2027-04-22T18:31:17Z | 8450 | reachable |
+| state v2 | 1010/1524 | at least 1680 | 2027-04-25T00:00:00Z | 2126 | reachable |
 | PS1 paper sizing, C2 | 458/525 | 80% of 2190 = 1752 and at least 841 | 2027-10-03T00:00:00Z | 371 | reachable |
 | B1 companion, 4h interval | 239/492 | at least 420 | no date |  | reachable |
 
