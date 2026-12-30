@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-30T18:04:45.382Z. Integrity: ok.
+Generated 2026-12-30T18:09:07.887Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-30T18:03:57.531Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-30T18:04:14.025Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-30T18:04:15.085Z
-- options_30d published report: fresh; last successful refresh: 2026-12-30T18:04:34.422Z
+- v1 published report: fresh; last successful refresh: 2026-12-30T18:08:23.432Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-30T18:08:38.876Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-30T18:08:39.776Z
+- options_30d published report: fresh; last successful refresh: 2026-12-30T18:08:57.886Z
 
 ## Coverage
 
@@ -28,13 +28,13 @@ None.
 | turnover | 6/6 | 100.0% | 0 |
 | range | 6/6 | 100.0% | 0 |
 | state | 15/23 | 65.2% | 0 |
-| paired | 93/93 | 100.0% | 0 |
+| paired | 94/94 | 100.0% | 0 |
 | state_v2 | 23/23 | 100.0% | 0 |
-| stress | 46/46 | 100.0% | 0 |
+| stress | 47/47 | 100.0% | 0 |
 | liquidations | 92/92 | 100.0% | 0 |
-| options capture | 22/22 | 100.0% | 0 |
-| options usability rr25_7d | 17/22 | 77.3% | 0 |
-| options usability rr25_30d | 13/22 | 59.1% | 9 |
+| options capture | 23/23 | 100.0% | 0 |
+| options usability rr25_7d | 17/23 | 73.9% | 1 |
+| options usability rr25_30d | 13/23 | 56.5% | 10 |
 
 turnover: scheduled 6; recorded 6; recorded on time 6; abstained 0; eligible 6. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
@@ -42,7 +42,7 @@ range: scheduled 6; recorded 6; recorded on time 6; abstained 0; eligible 6. Abs
 
 state: scheduled 23; recorded 23; recorded on time 23; abstained 8; eligible 15. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-paired: scheduled 93; recorded 93; recorded on time 93; abstained 0; eligible 93. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+paired: scheduled 94; recorded 94; recorded on time 94; abstained 0; eligible 94. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 state_v2: scheduled 23; recorded 23; recorded on time 0; abstained 0; eligible 23. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
@@ -56,10 +56,10 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | turnover | 233/394 | 0 |
 | range | 221/394 | 0 |
 | state | 516/1577 | 1 |
-| paired | 4277/6306 | 3 |
-| stress | 2140/3153 | 2 |
+| paired | 4278/6307 | 2 |
+| stress | 2141/3154 | 1 |
 | liquidations | 4274/6308 | 4 |
-| options | 614/1576 | 0 |
+| options | 614/1577 | 0 |
 
 Primary external timer credential: expiry unknown; rotation check unknown. Status only, from docs/acceptance/timer.json; the credential is never read here.
 
@@ -70,8 +70,8 @@ Training readiness, per-opportunity reasons and source confirmations, publicatio
 Warnings:
 - state: 8/23 recorded closed opportunities abstained in 24h (>20%; operational warning only)
 - state: last-24h operational coverage below 80% (not a research threshold)
-- options rr25_7d: 17/22 closed opportunities usable (<80%; quality warning, not a collection outage)
-- options rr25_30d: 13/22 closed opportunities usable (<80%; quality warning, not a collection outage)
+- options rr25_7d: 17/23 closed opportunities usable (<80%; quality warning, not a collection outage)
+- options rr25_30d: 13/23 closed opportunities usable (<80%; quality warning, not a collection outage)
 - 3 retained source-quality incidents; affected score windows are listed without changing results
 
 Paired study: 4315 scored forecasts; 3736 unique entries; 951 windows in the largest disjoint subset. These are not independent-sample counts.
