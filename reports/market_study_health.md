@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-30T00:07:25.189Z. Integrity: ok.
+Generated 2026-12-30T00:26:01.983Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-30T00:06:23.291Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-30T00:06:43.902Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-30T00:06:45.100Z
-- options_30d published report: fresh; last successful refresh: 2026-12-30T00:07:10.864Z
+- v1 published report: fresh; last successful refresh: 2026-12-30T00:25:06.302Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-30T00:25:24.757Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-30T00:25:25.892Z
+- options_30d published report: fresh; last successful refresh: 2026-12-30T00:25:49.160Z
 
 ## Coverage
 
@@ -55,13 +55,13 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 
 | Program | Successful / closed | Additional successes awaiting closure |
 |---|---:|---:|
-| turnover | 228/389 | 0 |
-| range | 216/389 | 0 |
+| turnover | 228/389 | 1 |
+| range | 216/389 | 1 |
 | state | 503/1559 | 1 |
-| paired | 4206/6235 | 2 |
+| paired | 4207/6236 | 2 |
 | stress | 2105/3118 | 1 |
 | liquidations | 4202/6236 | 4 |
-| options | 608/1559 | 0 |
+| options | 608/1559 | 1 |
 
 Primary external timer credential: expiry unknown; rotation check unknown. Status only, from docs/acceptance/timer.json; the credential is never read here.
 
@@ -74,7 +74,7 @@ Warnings:
 - state: last-24h operational coverage below 80% (not a research threshold)
 - 3 retained source-quality incidents; affected score windows are listed without changing results
 
-Paired study: 4242 scored forecasts; 3671 unique entries; 935 windows in the largest disjoint subset. These are not independent-sample counts.
+Paired study: 4244 scored forecasts; 3672 unique entries; 935 windows in the largest disjoint subset. These are not independent-sample counts.
 Sensitivity only: average within each shared entry, then across entries. Overlapping windows remain dependent; no new primary, interval or support claim. Equal minute entry clocks cannot establish a subminute execution or latency advantage.
 
 State depth (last_24h): 24 forecasts, 12 abstentions; 0 unavailable depth ages. Median/max age in minutes: 29.983333333333334 / 45.18333333333333.
@@ -98,9 +98,9 @@ State depth (since_deployment): 1560 forecasts, 527 abstentions; 507 unavailable
 
 State depth (state_v2_last_24h): 24 forecasts, 0 abstentions; 0 unavailable depth ages. Median/max age in minutes: 15.108333333333334 / 29.916666666666668.
 
-Selected rr25_7d legs: 23 usable captures, 92 leg observations. Quote age median (ms): 4362.5; relative spread median: 0.07275132275132282. Repeated legs and horizons are dependent; missing sizes stay unavailable.
+Selected rr25_7d legs: 23 usable captures, 92 leg observations. Quote age median (ms): 4307.5; relative spread median: 0.07407407407407414. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
-Selected rr25_30d legs: 24 usable captures, 96 leg observations. Quote age median (ms): 4449.0; relative spread median: 0.043015726179463504. Repeated legs and horizons are dependent; missing sizes stay unavailable.
+Selected rr25_30d legs: 24 usable captures, 96 leg observations. Quote age median (ms): 4334.5; relative spread median: 0.043015726179463504. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
 State v2 numerical replay: verified, 1022 scores reproduced.
 
