@@ -1,6 +1,6 @@
 # Paper sizing experiment PS1
 
-Generated 2026-12-30T16:14:35.914Z by ps1-job-3.2.0 (PS1 v3, protocol sha256 d0e8c837be9c); source cutoff 2026-12-30T12:32:05.166Z.
+Generated 2026-12-30T16:35:23.300Z by ps1-job-3.2.0 (PS1 v3, protocol sha256 d0e8c837be9c); source cutoff 2026-12-30T12:32:05.166Z.
 
 > PAPER SIZING EXPERIMENT - simulated fills on captured quotes. Tests position sizing only; it does not test direction, does not execute, and authorizes no entry.
 
@@ -10,7 +10,7 @@ Retired before launch, zero observations: `desk/research/ps1/protocol_v2_retired
 
 Ledger rows: 2790 physical; 2790 verified, 0 quarantined, 0 excluded, 0 in progress.
 
-Launched at decision 2026-10-03T00:00:00Z; 88.68 days; 533 scheduled decisions; coverage 87.2%; execution delay after the 4H close: median 25.2 min, max 60.6 min.
+Launched at decision 2026-10-03T00:00:00Z; 88.69 days; 533 scheduled decisions; coverage 87.2%; execution delay after the 4H close: median 25.2 min, max 60.6 min.
 
 Time accounting: elapsed hours between fills; 8760 h/yr; drift and variance rates per hour (protocol v3); no interpolation; the interval opened by the latest trade is pending. 464 closed intervals over 2124.2 h; extended intervals 25.
 
