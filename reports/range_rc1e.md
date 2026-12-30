@@ -1,10 +1,10 @@
 # RC1E range stream (rc1e-1.0.0)
 
-Generated 2026-12-30T03:33:04Z. Contract `RC1E/contract-rc1e-1.0.0/1fdffd8df682`.
+Generated 2026-12-30T04:21:09Z. Contract `RC1E/contract-rc1e-1.0.0/1fdffd8df682`.
 
 - Registration: ok
-- Attempts by state: {"published": 49}
-- Registered forecasts: 147; latest range-rc1e-72h-20261230T0000Z
+- Attempts by state: {"frozen": 1, "published": 49}
+- Registered forecasts: 150; latest range-rc1e-72h-20261230T0400Z
 - Scores by status: {"scored": 122}
 - Calendar: {"admitted_overlays": ["6a2c45cfaed8774d6425028303186a7d2a67a2967e91907187466484f9dca694"], "coverage_end_by_family": {"CPI": ["2027-12-15T23:59:59Z"], "FOMC": ["2027-12-15T23:59:59Z"], "NFP": ["2027-12-15T23:59:59Z"], "PPI": ["2027-12-15T23:59:59Z"]}, "forecastable_until_utc": "2027-01-25T11:01:00Z", "overlay_expires_utc": "2027-01-25T11:01:00Z"}
 
