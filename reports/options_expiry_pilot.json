@@ -1,6 +1,6 @@
 {
   "schema": "options-expiry-pilot/1",
-  "generated_ms": 1798613361362,
+  "generated_ms": 1798614268630,
   "activation": {
     "commit": "6894dff67e76ced349f0a137ffd6f664f639461a",
     "confirmed_ms": 1793152036181,
@@ -8,20 +8,20 @@
     "registration_sha": "de4f07467397f5339782ec934a41f71e30d3c14eaaf43964b721289ef488211a"
   },
   "state": "active",
-  "closed": 1516,
-  "captured": 1011,
-  "pending_captured": 1,
+  "closed": 1517,
+  "captured": 1012,
+  "pending_captured": 0,
   "horizons": {
     "7": {
       "paired": {
         "both": 884,
-        "gained": 119,
+        "gained": 120,
         "lost": 0,
         "neither": 8
       },
       "missing_capture": 505,
       "states": {
-        "nearest-eligible:ok": 1003,
+        "nearest-eligible:ok": 1004,
         "nearest-listed:ok": 884,
         "nearest-listed:1NOV26:no-25-delta-strike|6NOV26:ok": 2,
         "nearest-listed:1NOV26:low-oi|6NOV26:ok": 10,
@@ -54,7 +54,8 @@
         "nearest-listed:27DEC26:low-oi|1JAN27:ok": 13,
         "nearest-listed:28DEC26:no-25-delta-strike|1JAN27:ok": 1,
         "nearest-listed:28DEC26:low-oi|1JAN27:ok": 2,
-        "nearest-listed:2JAN27:no-25-delta-strike|8JAN27:ok": 1
+        "nearest-listed:2JAN27:no-25-delta-strike|8JAN27:ok": 1,
+        "nearest-listed:2JAN27:low-oi|8JAN27:ok": 1
       },
       "joint_value_difference": {
         "n": 884,
@@ -70,24 +71,24 @@
           "mean": 6.420814479638009
         },
         "nearest-eligible": {
-          "n": 1003,
+          "n": 1004,
           "min": 3.9999999999999996,
           "max": 7.999999999999999,
-          "mean": 6.377866400797608
+          "mean": 6.378486055776892
         }
       }
     },
     "30": {
       "paired": {
-        "both": 509,
+        "both": 510,
         "gained": 52,
         "lost": 0,
         "neither": 450
       },
       "missing_capture": 505,
       "states": {
-        "nearest-eligible:ok": 561,
-        "nearest-listed:ok": 509,
+        "nearest-eligible:ok": 562,
+        "nearest-listed:ok": 510,
         "nearest-eligible:no-eligible-bracket": 450,
         "nearest-listed:no-bracketing-expiry": 447,
         "nearest-listed:27NOV26:ok|25DEC26:wide": 1,
@@ -100,58 +101,58 @@
         "nearest-listed:15JAN27:low-oi|29JAN27:ok": 20
       },
       "joint_value_difference": {
-        "n": 509,
+        "n": 510,
         "min": 0.0,
         "max": 0.0,
         "mean": 0.0
       },
       "span_days": {
         "nearest-listed": {
-          "n": 509,
+          "n": 510,
           "min": 13.999999999999996,
           "max": 28.000000000000004,
-          "mean": 18.524557956777997
+          "mean": 18.515686274509804
         },
         "nearest-eligible": {
-          "n": 561,
+          "n": 562,
           "min": 13.999999999999996,
           "max": 28.000000000000004,
-          "mean": 18.966131907308377
+          "mean": 18.95729537366548
         }
       }
     }
   },
   "books": {
-    "expected": 6232,
-    "attempted": 5806,
-    "usable": 4981,
+    "expected": 6240,
+    "attempted": 5814,
+    "usable": 4986,
     "states": {
-      "completed": 943,
+      "completed": 944,
       "source-too-old": 68
     },
     "quote_states": {
-      "ok": 4981,
-      "unavailable": 825
+      "ok": 4986,
+      "unavailable": 828
     },
     "source_to_book_ms": {
-      "n": 4989,
+      "n": 4994,
       "min": 128527,
       "max": 895724,
-      "mean": 250385.93445580278,
-      "median": 207490,
-      "p90": 384273
+      "mean": 250387.94613536244,
+      "median": 207528.0,
+      "p90": 384272
     },
     "bid_size": {
-      "n": 4981,
+      "n": 4986,
       "min": 0.1,
       "max": 320.3,
-      "mean": 87.3764103593656
+      "mean": 87.36305655836343
     },
     "ask_size": {
-      "n": 4981,
+      "n": 4986,
       "min": 0.1,
       "max": 317.5,
-      "mean": 80.89395703673961
+      "mean": 80.8954673084637
     }
   },
   "interpretation": "Repeated horizons and contracts are dependent. A usability gain does not demonstrate predictive skill."
