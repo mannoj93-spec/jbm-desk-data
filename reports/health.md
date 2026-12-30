@@ -1,28 +1,28 @@
 # Operational health
 
-Generated 2026-12-30T04:16:08Z by health-1.5.0 (runner UTC clock at the check (time.time)). this report is written by the collector run; older than 90 min means no collector run has persisted a newer report - the scheduler may have been silent, the run may not have executed (no runner), may have failed, or may have failed to persist; its contents are not current.
+Generated 2026-12-30T04:36:09Z by health-1.5.0 (runner UTC clock at the check (time.time)). this report is written by the collector run; older than 90 min means no collector run has persisted a newer report - the scheduler may have been silent, the run may not have executed (no runner), may have failed, or may have failed to persist; its contents are not current.
 
-**Native collector schedule (secondary trigger):** last scheduled collector run 2026-12-30T02:57:29Z (78.7 min); 11 silence(s) over 90 min in the last 72 h, longest 630 min. Native starts per closed day: 2026-12-27 4 of 96 automated runs; 2026-12-28 3 of 93 automated runs; 2026-12-29 4 of 92 automated runs. Each silence is in reports/health.json; incidents carry one summary row per day.
+**Native collector schedule (secondary trigger):** last scheduled collector run 2026-12-30T02:57:29Z (98.7 min); 12 silence(s) over 90 min in the last 72 h, longest 630 min. Native starts per closed day: 2026-12-27 4 of 96 automated runs; 2026-12-28 3 of 93 automated runs; 2026-12-29 4 of 92 automated runs. Each silence is in reports/health.json; incidents carry one summary row per day.
 
-**Service continuity:** healthy; last persisted critical success 2026-12-30T04:14:15Z (1.9 min); last automated activity 2026-12-30T04:14:15Z (critical success, recovery). 45-min acceptance target met now. Last 24 h: 96 slots; runs by source native-schedule 4, recovery 90; 93 of 95 slot intervals hold an automated critical success (93 hold any automated activity); longest gap between successes 29.8 min.
+**Service continuity:** healthy; last persisted critical success 2026-12-30T04:34:21Z (1.8 min); last automated activity 2026-12-30T04:34:21Z (critical success, recovery). 45-min acceptance target met now. Last 24 h: 96 slots; runs by source native-schedule 4, recovery 91; 94 of 95 slot intervals hold an automated critical success (94 hold any automated activity); longest gap between successes 29.8 min.
 
 **Range decisions:** 12-28T20:00 published; 12-29T00:00 published; 12-29T04:00 published; 12-29T08:00 published; 12-29T12:00 published; 12-29T16:00 published; 12-29T20:00 published; 12-30T00:00 published.
 
-**PS1 decisions:** 12-29T00:00 executed; 12-29T04:00 executed; 12-29T08:00 executed; 12-29T12:00 executed; 12-29T16:00 executed; 12-29T20:00 executed; 12-30T00:00 executed; 12-30T04:00 pending.
+**PS1 decisions:** 12-29T00:00 executed; 12-29T04:00 executed; 12-29T08:00 executed; 12-29T12:00 executed; 12-29T16:00 executed; 12-29T20:00 executed; 12-30T00:00 executed; 12-30T04:00 executed.
 
-**PS1 report coverage:** 0.8733 as of 2026-12-30T00:33:32.207Z; due since and not covered: none.
+**PS1 report coverage:** 0.8736 as of 2026-12-30T04:32:35.650Z; due since and not covered: none.
 
-**Range availability:** status within expiry (expires 2026-12-30T04:25:00Z); 24h valid-current; 4h valid-current; 72h valid-current.
+**Range availability:** status within expiry (expires 2026-12-30T08:30:00Z); 24h valid-current; 4h valid-current; 72h valid-current.
 
 **Scoring backlog:** none.
 
 **Native scheduled monitors:** fresh (GitHub Actions API, scheduled runs); watchdog.yml heartbeat fresh (last run 2026-12-30T03:45:09Z: success; last success 2026-12-30T03:44:51Z); range-monitor.yml heartbeat fresh (last run 2026-12-29T22:52:33Z: success; last success 2026-12-29T22:52:18Z); range-readiness.yml heartbeat fresh (last run 2026-12-30T02:58:29Z: success; last success 2026-12-30T02:58:02Z); newest scheduled start of any workflow 2026-12-30T03:44:51Z.
 
-**External timer (primary trigger):** arriving; 96 of 96 opportunities on time in 24 h, 0 delayed, absent none; last arrival 2026-12-30T04:12:01Z. Arrivals only: whether each request was sent needs the provider's history.
+**External timer (primary trigger):** arriving; 96 of 96 opportunities on time in 24 h, 0 delayed, absent none; last arrival 2026-12-30T04:27:01Z. Arrivals only: whether each request was sent needs the provider's history.
 
 **External timer token:** expiry not recorded - record token.expires_utc in docs/acceptance/timer.json; an expired token stops the primary trigger.
 
 **Record integrity:** no malformed lines in the files read.
 
-Recovery service-watch: fresh; passed; last check completion 2026-12-30T04:12:16Z.
-Recovery study-watch: fresh; passed; last check completion 2026-12-30T04:14:36Z.
+Recovery service-watch: fresh; passed; last check completion 2026-12-30T04:27:15Z.
+Recovery study-watch: fresh; passed; last check completion 2026-12-30T04:29:12Z.
