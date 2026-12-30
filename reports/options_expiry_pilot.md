@@ -1,16 +1,16 @@
 # Prospective options expiry pilot
 
-State: active. Captures: 1009/1514 closed hours.
+State: active. Captures: 1010/1515 closed hours.
 
 Control: nearest listed expiries. Alternate: nearest eligible expiries, capped at 14/35-day spans for 7d/30d.
 Identical frozen leg filters and source capture; no extrapolation. Later books do not alter quote eligibility.
 
 | Horizon | Both usable | Gained | Lost | Neither | Missing capture |
 |---|---:|---:|---:|---:|---:|
-| 7d | 882 | 119 | 0 | 8 | 505 |
-| 30d | 507 | 52 | 0 | 450 | 505 |
+| 7d | 883 | 119 | 0 | 8 | 505 |
+| 30d | 508 | 52 | 0 | 450 | 505 |
 
-Books: 4971 usable / 5790 attempted / 6216 selected distinct contracts across hours.
+Books: 4976 usable / 5798 attempted / 6224 selected distinct contracts across hours.
 Quote sizes, source-to-book lag, spans, value differences and failure reasons: [JSON report](options_expiry_pilot.json).
 
 Repeated horizons and contracts are dependent. A usability gain does not demonstrate predictive skill.
