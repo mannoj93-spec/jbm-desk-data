@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-30T21:35:00.829Z. Integrity: ok.
+Generated 2026-12-30T21:53:07.491Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-30T21:34:21.051Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-30T21:34:34.919Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-30T21:34:35.748Z
-- options_30d published report: fresh; last successful refresh: 2026-12-30T21:34:52.012Z
+- v1 published report: fresh; last successful refresh: 2026-12-30T21:52:19.310Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-30T21:52:35.406Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-30T21:52:36.371Z
+- options_30d published report: fresh; last successful refresh: 2026-12-30T21:52:56.474Z
 
 ## Coverage
 
@@ -56,7 +56,7 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | turnover | 234/395 | 0 |
 | range | 222/395 | 0 |
 | state | 520/1581 | 0 |
-| paired | 4292/6321 | 2 |
+| paired | 4293/6322 | 2 |
 | stress | 2148/3161 | 1 |
 | liquidations | 4290/6324 | 0 |
 | options | 614/1580 | 0 |
@@ -101,9 +101,9 @@ Selected rr25_7d legs: 17 usable captures, 68 leg observations. Quote age median
 
 Selected rr25_30d legs: 10 usable captures, 40 leg observations. Quote age median (ms): 4628.5; relative spread median: 0.0454545454545455. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
-State v2 numerical replay: verified, 1043 scores reproduced.
+State v2 numerical replay: verified, 1044 scores reproduced.
 
-State v2 evidence: 1043/1680 scored observations for the frozen minimum interval threshold; 6/10 block equivalents. Scheduled review: 2027-04-25T00:00:00.000Z. Block equivalents are not independent samples. Frozen interval and review rules; no automatic promotion.
+State v2 evidence: 1044/1680 scored observations for the frozen minimum interval threshold; 6/10 block equivalents. Scheduled review: 2027-04-25T00:00:00.000Z. Block equivalents are not independent samples. Frozen interval and review rules; no automatic promotion.
 
 Immediate selected books: 13 usable / 192 attempted / 192 selected in 24h; median/p90 source lag (ms): 486 / 596.
 Immediate collector diagnostic, separate from both prospective pilots. Missing and budget-skipped captures are explicit; later sizes never replace original quotes.
