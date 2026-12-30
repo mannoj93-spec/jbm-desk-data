@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-30T16:10:37.599Z. Integrity: ok.
+Generated 2026-12-30T16:26:08.601Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-30T16:09:35.444Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-30T16:09:55.892Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-30T16:09:57.079Z
-- options_30d published report: fresh; last successful refresh: 2026-12-30T16:10:23.261Z
+- v1 published report: fresh; last successful refresh: 2026-12-30T16:25:13.781Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-30T16:25:32.536Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-30T16:25:33.721Z
+- options_30d published report: fresh; last successful refresh: 2026-12-30T16:25:56.170Z
 
 ## Coverage
 
@@ -53,10 +53,10 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 
 | Program | Successful / closed | Additional successes awaiting closure |
 |---|---:|---:|
-| turnover | 232/393 | 0 |
-| range | 220/393 | 0 |
+| turnover | 232/393 | 1 |
+| range | 220/393 | 1 |
 | state | 515/1575 | 0 |
-| paired | 4270/6299 | 2 |
+| paired | 4271/6300 | 2 |
 | stress | 2137/3150 | 1 |
 | liquidations | 4266/6300 | 4 |
 | options | 614/1575 | 0 |
@@ -74,7 +74,7 @@ Warnings:
 - options rr25_30d: 15/23 closed opportunities usable (<80%; quality warning, not a collection outage)
 - 3 retained source-quality incidents; affected score windows are listed without changing results
 
-Paired study: 4307 scored forecasts; 3728 unique entries; 949 windows in the largest disjoint subset. These are not independent-sample counts.
+Paired study: 4308 scored forecasts; 3729 unique entries; 950 windows in the largest disjoint subset. These are not independent-sample counts.
 Sensitivity only: average within each shared entry, then across entries. Overlapping windows remain dependent; no new primary, interval or support claim. Equal minute entry clocks cannot establish a subminute execution or latency advantage.
 
 State depth (last_24h): 24 forecasts, 9 abstentions; 0 unavailable depth ages. Median/max age in minutes: 29.808333333333334 / 31.166666666666668.
@@ -97,15 +97,15 @@ State depth (since_deployment): 1576 forecasts, 532 abstentions; 507 unavailable
 
 State depth (state_v2_last_24h): 24 forecasts, 0 abstentions; 0 unavailable depth ages. Median/max age in minutes: 19.125 / 29.983333333333334.
 
-Selected rr25_7d legs: 18 usable captures, 72 leg observations. Quote age median (ms): 4370.0; relative spread median: 0.07999999999999993. Repeated legs and horizons are dependent; missing sizes stay unavailable.
+Selected rr25_7d legs: 19 usable captures, 76 leg observations. Quote age median (ms): 4274.0; relative spread median: 0.07999999999999993. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
-Selected rr25_30d legs: 16 usable captures, 64 leg observations. Quote age median (ms): 4628.5; relative spread median: 0.04444444444444449. Repeated legs and horizons are dependent; missing sizes stay unavailable.
+Selected rr25_30d legs: 15 usable captures, 60 leg observations. Quote age median (ms): 4620.0; relative spread median: 0.04444444444444449. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
 State v2 numerical replay: verified, 1038 scores reproduced.
 
 State v2 evidence: 1038/1680 scored observations for the frozen minimum interval threshold; 6/10 block equivalents. Scheduled review: 2027-04-25T00:00:00.000Z. Block equivalents are not independent samples. Frozen interval and review rules; no automatic promotion.
 
-Immediate selected books: 12 usable / 192 attempted / 192 selected in 24h; median/p90 source lag (ms): 461.0 / 568.
+Immediate selected books: 12 usable / 192 attempted / 192 selected in 24h; median/p90 source lag (ms): 461.0 / 547.
 Immediate collector diagnostic, separate from both prospective pilots. Missing and budget-skipped captures are explicit; later sizes never replace original quotes.
 
 ## Source quality
