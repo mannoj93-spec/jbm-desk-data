@@ -1,6 +1,6 @@
 {
   "schema": "options-30d-maturity/1",
-  "generated_ms": 1798588192023,
+  "generated_ms": 1798589230864,
   "activation": {
     "commit": "1bdff0904c4de8cbe7ebd8bab9ddcb2849f745a8",
     "confirmed_ms": 1793981977420,
@@ -8,13 +8,13 @@
     "registration_sha": "eb6b456f715c847563cc3c5744860a4aa904fb45d6e55093e2951c758d9163a2"
   },
   "state": "active",
-  "closed": 1278,
-  "captured": 773,
-  "pending_captured": 1,
+  "closed": 1279,
+  "captured": 774,
+  "pending_captured": 0,
   "horizons": {
     "30": {
       "paired": {
-        "both": 548,
+        "both": 549,
         "gained": 222,
         "lost": 0,
         "neither": 3
@@ -22,61 +22,61 @@
       "missing_capture": 505,
       "states": {
         "eligible-45d:no-eligible-bracket": 225,
-        "eligible-90d:ok": 770,
-        "eligible-45d:ok": 548,
+        "eligible-90d:ok": 771,
+        "eligible-45d:ok": 549,
         "eligible-90d:no-eligible-bracket": 3
       },
       "joint_value_difference": {
-        "n": 548,
+        "n": 549,
         "min": 0.0,
         "max": 0.0,
         "mean": 0.0
       },
       "span_days": {
         "eligible-45d": {
-          "n": 548,
+          "n": 549,
           "min": 14.0,
           "max": 28.0,
-          "mean": 19.083941605839417
+          "mean": 19.074681238615664
         },
         "eligible-90d": {
-          "n": 770,
+          "n": 771,
           "min": 14.0,
           "max": 35.0,
-          "mean": 22.89090909090909
+          "mean": 22.879377431906615
         }
       }
     }
   },
   "books": {
-    "expected": 3080,
-    "attempted": 2856,
-    "usable": 2685,
+    "expected": 3084,
+    "attempted": 2860,
+    "usable": 2689,
     "states": {
-      "completed": 717,
+      "completed": 718,
       "source-too-old": 56
     },
     "quote_states": {
-      "ok": 2685,
+      "ok": 2689,
       "unavailable": 171
     },
     "source_to_book_ms": {
-      "n": 2689,
+      "n": 2693,
       "min": 138314,
       "max": 900200,
-      "mean": 267919.2119747118
+      "mean": 267871.7111028593
     },
     "bid_size": {
-      "n": 2685,
+      "n": 2689,
       "min": 0.1,
       "max": 303.6,
-      "mean": 83.5022346368715
+      "mean": 83.50397917441428
     },
     "ask_size": {
-      "n": 2685,
+      "n": 2689,
       "min": 0.1,
       "max": 295.3,
-      "mean": 73.6672625698324
+      "mean": 73.59193008553366
     }
   },
   "interpretation": "Separate prospective maturity experiment. Compare nearest eligible expiries within 45 versus 90 days, with identical leg filters and a 35-day maximum span in both arms. Repeated captures are dependent; usability is not predictive skill."
