@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-31T20:05:23.317Z. Integrity: ok.
+Generated 2026-12-31T20:24:38.131Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-31T20:04:41.345Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-31T20:04:55.865Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-31T20:04:56.722Z
-- options_30d published report: fresh; last successful refresh: 2026-12-31T20:05:13.765Z
+- v1 published report: fresh; last successful refresh: 2026-12-31T20:23:34.660Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-31T20:23:55.344Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-31T20:23:56.554Z
+- options_30d published report: fresh; last successful refresh: 2026-12-31T20:24:22.967Z
 
 ## Coverage
 
@@ -53,10 +53,10 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 
 | Program | Successful / closed | Additional successes awaiting closure |
 |---|---:|---:|
-| turnover | 239/400 | 0 |
-| range | 227/400 | 0 |
+| turnover | 239/400 | 1 |
+| range | 227/400 | 1 |
 | state | 531/1603 | 0 |
-| paired | 4382/6411 | 2 |
+| paired | 4383/6412 | 2 |
 | stress | 2193/3206 | 1 |
 | liquidations | 4378/6412 | 4 |
 | options | 614/1603 | 0 |
@@ -74,7 +74,7 @@ Warnings:
 - options rr25_30d: 0/23 closed opportunities usable (<80%; quality warning, not a collection outage)
 - 3 retained source-quality incidents; affected score windows are listed without changing results
 
-Paired study: 4419 scored forecasts; 3826 unique entries; 975 windows in the largest disjoint subset. These are not independent-sample counts.
+Paired study: 4420 scored forecasts; 3827 unique entries; 975 windows in the largest disjoint subset. These are not independent-sample counts.
 Sensitivity only: average within each shared entry, then across entries. Overlapping windows remain dependent; no new primary, interval or support claim. Equal minute entry clocks cannot establish a subminute execution or latency advantage.
 
 State depth (last_24h): 24 forecasts, 12 abstentions; 0 unavailable depth ages. Median/max age in minutes: 29.933333333333334 / 30.216666666666665.
@@ -96,7 +96,7 @@ State depth (since_deployment): 1604 forecasts, 544 abstentions; 507 unavailable
 
 State depth (state_v2_last_24h): 24 forecasts, 0 abstentions; 0 unavailable depth ages. Median/max age in minutes: 15.158333333333333 / 29.85.
 
-Selected rr25_7d legs: 7 usable captures, 28 leg observations. Quote age median (ms): 4164.0; relative spread median: 0.08514492753623185. Repeated legs and horizons are dependent; missing sizes stay unavailable.
+Selected rr25_7d legs: 6 usable captures, 24 leg observations. Quote age median (ms): 4074.5; relative spread median: 0.08514492753623185. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
 Selected rr25_30d legs: 0 usable captures, 0 leg observations. Quote age median (ms): None; relative spread median: None. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
@@ -104,7 +104,7 @@ State v2 numerical replay: verified, 1066 scores reproduced.
 
 State v2 evidence: 1066/1680 scored observations for the frozen minimum interval threshold; 6/10 block equivalents. Scheduled review: 2027-04-25T00:00:00.000Z. Block equivalents are not independent samples. Frozen interval and review rules; no automatic promotion.
 
-Immediate selected books: 16 usable / 188 attempted / 188 selected in 24h; median/p90 source lag (ms): 542.0 / 596.
+Immediate selected books: 17 usable / 188 attempted / 188 selected in 24h; median/p90 source lag (ms): 550 / 618.
 Immediate collector diagnostic, separate from both prospective pilots. Missing and budget-skipped captures are explicit; later sizes never replace original quotes.
 
 ## Source quality
