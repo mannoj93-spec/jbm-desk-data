@@ -1,13 +1,13 @@
 # Research evidence
 
-Generated 2026-12-31T07:14Z (input cutoff 2026-12-31T07:00Z). All times are UTC. lab-2.2-2026-09-24; code 6885e925f0d4; commit 3691b3f848f6278d74c9cc2c875cba221fd0f0e9; cost model costs-1 (assumed fees). Refreshed by the Research lab workflow every 6 hours; anything older is stale.
+Generated 2026-12-31T20:10Z (input cutoff 2026-12-31T20:00Z). All times are UTC. lab-2.2-2026-09-24; code 6885e925f0d4; commit 57868a3c8d1be71ba3be7bf8f88081b225390738; cost model costs-1 (assumed fees). Refreshed by the Research lab workflow every 6 hours; anything older is stale.
 
 ## At a glance
 
 | Signal | State |
 |---|---|
-| Workflow | this report was written by the research-lab run at 2026-12-31T07:14Z; whether that run and the collector succeeded is on the repository's Actions tab |
-| Data freshness | input cutoff 2026-12-31T07:00Z (14 min before this report); collection health and data age per dataset: [latest.md](latest.md) |
+| Workflow | this report was written by the research-lab run at 2026-12-31T20:10Z; whether that run and the collector succeeded is on the repository's Actions tab |
+| Data freshness | input cutoff 2026-12-31T20:00Z (10 min before this report); collection health and data age per dataset: [latest.md](latest.md) |
 | Research integrity (latest attempt) | 3 not required (bar-based) · 2 passed |
 | Evidence maturity | 1 exploratory · 4 under prospective evaluation; no design is supported |
 | Publication | 5 valid · 0 BLOCKED · 0 proposal-eligible ([skill_proposals.md](skill_proposals.md)) |
@@ -20,10 +20,10 @@ Signals are kept apart: **Data** is the state of this design's inputs (collectio
 
 | Module | Design @ version | Status | Evaluation retained / blocks (primary h) | Adjusted diff | Baseline residual diff (adj.) | Data | Integrity | Publication |
 |---|---|---|---|---|---|---|---|---|
-| flow_absorption | A1-flow-absorption @ ev-c368833b5ae6 | under prospective evaluation | 13/100 ; 12 | [-82.3 bp, +32.3 bp] | [-87.9 bp, +30.6 bp] | available | not required (bar-based) | valid |
-| liq_exposure | C1-liquidation-cluster @ ev-eb20553bce1c | under prospective evaluation | 18/100 ; 12 | [-284.5 bp, +36.6 bp] | [-247.0 bp, +44.1 bp] | available | passed | valid |
+| flow_absorption | A1-flow-absorption @ ev-c368833b5ae6 | under prospective evaluation | 13/100 ; 12 | [-82.3 bp, +31.8 bp] | [-87.9 bp, +30.0 bp] | available | not required (bar-based) | valid |
+| liq_exposure | C1-liquidation-cluster @ ev-eb20553bce1c | under prospective evaluation | 18/100 ; 12 | [-285.4 bp, +35.8 bp] | [-247.2 bp, +43.9 bp] | available | passed | valid |
 | options_disagreement | F1-options-perp-disagreement @ ev-1c53cfe81c9f | under prospective evaluation | 2/100 ; 2 | [-142.4 bp, +2.8 bp] | [-145.2 bp, -6.5 bp] | available | passed | valid |
-| cross_asset | G1-alt-stress-propagation @ ev-5cbc55c34b6d | under prospective evaluation | 27/100 ; 23 | [-28.3 bp, +37.7 bp] | [-27.7 bp, +40.7 bp] | available | not required (bar-based) | valid |
+| cross_asset | G1-alt-stress-propagation @ ev-5cbc55c34b6d | under prospective evaluation | 28/100 ; 24 | [-27.8 bp, +35.1 bp] | [-27.2 bp, +38.2 bp] | available | not required (bar-based) | valid |
 | deleveraging | H1-deleveraging-stress @ ev-02fcecefd1bf | exploratory | 0/100 ; 0 | — | — | available | not required (bar-based) | valid |
 
 ## Per design
@@ -34,11 +34,11 @@ Do weak-response heavy-flow windows differ from strong-response ones in subseque
 - checkpoint 1 pending: 13/100 retained test observations known
 - horizons: primary 60 min (decides status and proposals); secondary 30, 240, 480 min (descriptive only)
 - comparison coverage: hourly controls at each whole-hour bar close whose bar is stored (bar-based; not affected by the collection-time policy)
-- controls selected/mature/scorable/retained/baseline-usable (* primary): 30m eval 2293/2293/2293/2292/2293, reanalysis 46/46/46/46/46; 60m* eval 2293/2292/2292/1811/2292, reanalysis 46/46/46/28/46; 240m eval 2293/2289/2289/536/2289, reanalysis 46/46/46/11/46; 480m eval 2293/2285/2285/278/2285, reanalysis 46/46/46/6/46
-- decision timing: 218 frozen events; lab persisted them 293.1 min (median, max 1356.7) after the assumed decision time (inputs + 60 s); as-of replay, not live execution
+- controls selected/mature/scorable/retained/baseline-usable (* primary): 30m eval 2306/2306/2306/2305/2306, reanalysis 46/46/46/46/46; 60m* eval 2306/2305/2305/1820/2305, reanalysis 46/46/46/28/46; 240m eval 2306/2302/2302/539/2302, reanalysis 46/46/46/11/46; 480m eval 2306/2298/2298/280/2298, reanalysis 46/46/46/6/46
+- decision timing: 219 frozen events; lab persisted them 293.0 min (median, max 1356.7) after the assumed decision time (inputs + 60 s); as-of replay, not live execution
 - prospective/reanalysis: test firings 18, episodes 0, scorable 0, retained 0 in 0 blocks; reference retained 0; test mean — vs reference —; 90% —.
-- prospective/evaluation: test firings 18, episodes 13, scorable 13, retained 13 in 12 blocks; reference retained 159; test mean -25.2 bp vs reference -4.1 bp; 90% [-48.6 bp, +6.1 bp].
-- frozen decisions: {'frozen_used': 281, 'revised_since_frozen': 0, 'not_reproduced': 0, 'late_replay': 0, 'new': 4}
+- prospective/evaluation: test firings 18, episodes 13, scorable 13, retained 13 in 12 blocks; reference retained 160; test mean -25.2 bp vs reference -3.6 bp; 90% [-49.3 bp, +5.5 bp].
+- frozen decisions: {'frozen_used': 285, 'revised_since_frozen': 0, 'not_reproduced': 0, 'late_replay': 0, 'new': 1}
 - variants tried in family A-flow: 15
 
 ### C1-liquidation-cluster @ ev-eb20553bce1c - under prospective evaluation
@@ -46,16 +46,16 @@ When sampled long liquidation exposure within 2% of mark is large, does BTC fall
 - research integrity: passed; publication: valid
 - checkpoint 1 pending: 18/100 retained test observations known
 - horizons: primary 240 min (decides status and proposals); secondary 30, 60, 480 min (descriptive only)
-- comparison coverage (hourly-first-available-2): 2026-09-23T20:00Z to 2026-12-31T07:14Z; 2363 closed hours + 1 partial; 2340 hours with eligible candidates; 2340 selected (2328 frozen earlier); 24 closed hours without a control (e.g. 12:00: missing collection: no record with required inputs available in this hour); availability 1.5 min after the hour (median, range 0.0-57.0)
-- selections: 12 accepted this run, 0 proposals superseded by stored winners, 0 hours pending processing (decision after the cutoff), 0 stored records withheld at this cutoff
-- controls used: sha256 333bd10f983680ae; equal to the stored selections: True
-- labelled controls = stored selections: 2340 checked, 0 mismatches
-- controls selected/mature/scorable/retained/baseline-usable (* primary): 30m eval 2294/2293/2293/2291/2293, reanalysis 46/46/46/46/46; 60m eval 2294/2292/2292/1831/2292, reanalysis 46/46/46/28/46; 240m* eval 2294/2289/2289/539/2289, reanalysis 46/46/46/11/46; 480m eval 2294/2285/2285/278/2285, reanalysis 46/46/46/6/46
+- comparison coverage (hourly-first-available-2): 2026-09-23T20:00Z to 2026-12-31T20:10Z; 2376 closed hours + 1 partial; 2353 hours with eligible candidates; 2353 selected (2340 frozen earlier); 24 closed hours without a control (e.g. 12:00: missing collection: no record with required inputs available in this hour); availability 1.5 min after the hour (median, range 0.0-57.0)
+- selections: 13 accepted this run, 0 proposals superseded by stored winners, 0 hours pending processing (decision after the cutoff), 0 stored records withheld at this cutoff
+- controls used: sha256 ac7616a130871270; equal to the stored selections: True
+- labelled controls = stored selections: 2353 checked, 0 mismatches
+- controls selected/mature/scorable/retained/baseline-usable (* primary): 30m eval 2307/2306/2306/2304/2306, reanalysis 46/46/46/46/46; 60m eval 2307/2305/2305/1842/2305, reanalysis 46/46/46/28/46; 240m* eval 2307/2302/2302/542/2302, reanalysis 46/46/46/11/46; 480m eval 2307/2298/2298/279/2298, reanalysis 46/46/46/6/46
 - decision timing: 25 frozen events; lab persisted them 280.9 min (median, max 2402.7) after the assumed decision time (inputs + 60 s); as-of replay, not live execution
 - prospective/reanalysis: test firings 32, episodes 1, scorable 1, retained 1 in 1 blocks; reference retained 11; test mean -4.0 bp vs reference +7.1 bp; 90% —.
-- prospective/evaluation: test firings 32, episodes 24, scorable 24, retained 18 in 12 blocks; reference retained 539; test mean -79.2 bp vs reference -6.4 bp; 90% [-161.8 bp, -7.8 bp].
+- prospective/evaluation: test firings 32, episodes 24, scorable 24, retained 18 in 12 blocks; reference retained 542; test mean -79.2 bp vs reference -5.9 bp; 90% [-162.4 bp, -8.2 bp].
 - frozen decisions: {'frozen_used': 32, 'revised_since_frozen': 0, 'not_reproduced': 0, 'late_replay': 0, 'new': 0}
-- contradictory evidence (1): d2_5m / prospective / evaluation / 240m: 90% interval [-161.8 bp, -7.8 bp] lies on the opposite side of zero
+- contradictory evidence (1): d2_5m / prospective / evaluation / 240m: 90% interval [-162.4 bp, -8.2 bp] lies on the opposite side of zero
 - variants tried in family C-liquidation: 18
 
 ### F1-options-perp-disagreement @ ev-1c53cfe81c9f - under prospective evaluation
@@ -63,30 +63,30 @@ When 7-day risk reversal and perp funding disagree at extremes, does BTC follow 
 - research integrity: passed; publication: valid
 - checkpoint 1 pending: 2/100 retained test observations known
 - horizons: primary 480 min (decides status and proposals); secondary 30, 60, 240 min (descriptive only)
-- comparison coverage (hourly-first-available-2): 2026-09-23T00:00Z to 2026-12-31T07:14Z; 2383 closed hours + 1 partial; 2360 hours with eligible candidates; 2360 selected (2348 frozen earlier); 24 closed hours without a control (e.g. 12:00: missing collection: no record with required inputs available in this hour); availability 14.3 min after the hour (median, range 0.0-59.7)
+- comparison coverage (hourly-first-available-2): 2026-09-23T00:00Z to 2026-12-31T20:10Z; 2396 closed hours + 1 partial; 2372 hours with eligible candidates; 2372 selected (2360 frozen earlier); 24 closed hours without a control (e.g. 12:00: missing collection: no record with required inputs available in this hour); availability 14.3 min after the hour (median, range 0.0-59.7)
 - selections: 12 accepted this run, 0 proposals superseded by stored winners, 0 hours pending processing (decision after the cutoff), 0 stored records withheld at this cutoff
-- controls used: sha256 1476c65e5f41a048; equal to the stored selections: True
-- labelled controls = stored selections: 2360 checked, 0 mismatches
-- controls selected/mature/scorable/retained/baseline-usable (* primary): 30m eval 2294/2293/2293/2290/2293, reanalysis 66/66/66/66/45; 60m eval 2294/2292/2292/1783/2292, reanalysis 66/66/66/42/45; 240m eval 2294/2289/2289/534/2289, reanalysis 66/66/66/15/45; 480m* eval 2294/2285/2285/278/2285, reanalysis 66/66/66/8/45
+- controls used: sha256 8e587b0d7ee23a39; equal to the stored selections: True
+- labelled controls = stored selections: 2372 checked, 0 mismatches
+- controls selected/mature/scorable/retained/baseline-usable (* primary): 30m eval 2306/2306/2306/2303/2306, reanalysis 66/66/66/66/45; 60m eval 2306/2305/2305/1792/2305, reanalysis 66/66/66/42/45; 240m eval 2306/2302/2302/538/2302, reanalysis 66/66/66/15/45; 480m* eval 2306/2298/2298/280/2298, reanalysis 66/66/66/8/45
 - decision timing: 6 frozen events; lab persisted them 514.2 min (median, max 558.4) after the assumed decision time (inputs + 60 s); as-of replay, not live execution
 - prospective/reanalysis: test firings 9, episodes 0, scorable 0, retained 0 in 0 blocks; reference retained 8; test mean — vs reference -12.0 bp; 90% —.
-- prospective/evaluation: test firings 9, episodes 2, scorable 2, retained 2 in 2 blocks; reference retained 278; test mean -81.8 bp vs reference -12.0 bp; 90% [-142.4 bp, +2.8 bp].
+- prospective/evaluation: test firings 9, episodes 2, scorable 2, retained 2 in 2 blocks; reference retained 280; test mean -81.8 bp vs reference -12.0 bp; 90% [-142.4 bp, +2.8 bp].
 - frozen decisions: {'frozen_used': 39, 'revised_since_frozen': 0, 'not_reproduced': 0, 'late_replay': 0, 'new': 0}
 - contradictory evidence (1): z2 / prospective / evaluation / 240m: 90% interval [-107.3 bp, -4.5 bp] lies on the opposite side of zero
 - variants tried in family F-options: 23
 
 ### G1-alt-stress-propagation @ ev-5cbc55c34b6d - under prospective evaluation
-After an ETH/SOL 5-minute shock with BTC calm, does BTC follow the alt more than scheduled entries do? Status: 27/100 retained test observations before checkpoint 1.
+After an ETH/SOL 5-minute shock with BTC calm, does BTC follow the alt more than scheduled entries do? Status: 28/100 retained test observations before checkpoint 1.
 - research integrity: not required (bar-based); publication: valid
-- checkpoint 1 pending: 27/100 retained test observations known
+- checkpoint 1 pending: 28/100 retained test observations known
 - horizons: primary 60 min (decides status and proposals); secondary 30, 240, 480 min (descriptive only)
 - comparison coverage: hourly controls at each whole-hour bar close whose bar is stored (bar-based; not affected by the collection-time policy)
-- controls selected/mature/scorable/retained/baseline-usable (* primary): 30m eval 2293/2293/2293/2292/2293, reanalysis 46/46/46/46/46; 60m* eval 2293/2292/2292/1801/2292, reanalysis 46/46/46/28/46; 240m eval 2293/2289/2289/537/2289, reanalysis 46/46/46/11/46; 480m eval 2293/2285/2285/278/2285, reanalysis 46/46/46/6/46
-- decision timing: 27 frozen events; lab persisted them 273.3 min (median, max 704.5) after the assumed decision time (inputs + 60 s); as-of replay, not live execution
-- prospective/reanalysis: test firings 27, episodes 0, scorable 0, retained 0 in 0 blocks; reference retained 28; test mean — vs reference -12.0 bp; 90% —.
-- prospective/evaluation: test firings 27, episodes 27, scorable 27, retained 27 in 23 blocks; reference retained 1801; test mean -5.1 bp vs reference -12.1 bp; 90% [-10.9 bp, +24.4 bp].
-- frozen decisions: {'frozen_used': 27, 'revised_since_frozen': 0, 'not_reproduced': 0, 'late_replay': 0, 'new': 0}
-- contradictory evidence (1): k3 / prospective / evaluation / 60m: chronological halves disagree (+12.6 bp vs -4.3 bp)
+- controls selected/mature/scorable/retained/baseline-usable (* primary): 30m eval 2306/2306/2306/2305/2306, reanalysis 46/46/46/46/46; 60m* eval 2306/2305/2305/1808/2305, reanalysis 46/46/46/28/46; 240m eval 2306/2302/2302/540/2302, reanalysis 46/46/46/11/46; 480m eval 2306/2298/2298/280/2298, reanalysis 46/46/46/6/46
+- decision timing: 28 frozen events; lab persisted them 277.2 min (median, max 704.5) after the assumed decision time (inputs + 60 s); as-of replay, not live execution
+- prospective/reanalysis: test firings 28, episodes 0, scorable 0, retained 0 in 0 blocks; reference retained 28; test mean — vs reference -12.0 bp; 90% —.
+- prospective/evaluation: test firings 28, episodes 28, scorable 28, retained 28 in 24 blocks; reference retained 1808; test mean -6.1 bp vs reference -12.2 bp; 90% [-11.0 bp, +22.9 bp].
+- frozen decisions: {'frozen_used': 27, 'revised_since_frozen': 0, 'not_reproduced': 0, 'late_replay': 0, 'new': 1}
+- contradictory evidence (1): k3 / prospective / evaluation / 60m: chronological halves disagree (+12.7 bp vs -5.8 bp)
 - variants tried in family G-cross: 15
 
 ### H1-deleveraging-stress @ ev-02fcecefd1bf - exploratory
@@ -95,10 +95,10 @@ Do OKX liquidation bursts accompanied by insurance-fund loss or ADL rows continu
 - checkpoint 1 pending: 0/100 retained test observations known
 - horizons: primary 30 min (decides status and proposals); secondary 60, 240, 480 min (descriptive only)
 - comparison coverage: hourly controls at each whole-hour bar close whose bar is stored (bar-based; not affected by the collection-time policy)
-- controls selected/mature/scorable/retained/baseline-usable (* primary): 30m* eval 2317/2317/2317/2292/2317, reanalysis 70/70/70/46/70; 60m eval 2317/2316/2316/1811/2316, reanalysis 70/70/70/28/70; 240m eval 2317/2313/2313/536/2313, reanalysis 70/70/70/11/70; 480m eval 2317/2309/2309/278/2309, reanalysis 70/70/70/6/70
-- decision timing: 254 frozen events; lab persisted them 256.0 min (median, max 1342.5) after the assumed decision time (inputs + 60 s); as-of replay, not live execution
+- controls selected/mature/scorable/retained/baseline-usable (* primary): 30m* eval 2330/2330/2330/2305/2330, reanalysis 70/70/70/46/70; 60m eval 2330/2329/2329/1820/2329, reanalysis 70/70/70/28/70; 240m eval 2330/2326/2326/539/2326, reanalysis 70/70/70/11/70; 480m eval 2330/2322/2322/280/2322, reanalysis 70/70/70/6/70
+- decision timing: 256 frozen events; lab persisted them 256.0 min (median, max 1342.5) after the assumed decision time (inputs + 60 s); as-of replay, not live execution
 - prospective/reanalysis: test firings 0, episodes 0, scorable 0, retained 0 in 0 blocks; reference retained 0; test mean — vs reference —; 90% —.
-- prospective/evaluation: test firings 0, episodes 0, scorable 0, retained 0 in 0 blocks; reference retained 241; test mean — vs reference -6.4 bp; 90% —.
-- frozen decisions: {'frozen_used': 366, 'revised_since_frozen': 155, 'not_reproduced': 0, 'late_replay': 0, 'new': 3}
+- prospective/evaluation: test firings 0, episodes 0, scorable 0, retained 0 in 0 blocks; reference retained 243; test mean — vs reference -5.9 bp; 90% —.
+- frozen decisions: {'frozen_used': 369, 'revised_since_frozen': 156, 'not_reproduced': 0, 'late_replay': 0, 'new': 6}
 - variants tried in family H-deleveraging: 5
 
