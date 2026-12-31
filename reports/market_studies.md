@@ -1,11 +1,11 @@
 # Market studies
 
-Generated 2026-12-31T16:04:29.358Z. Paper research only. Missing outcomes are never zero.
+Generated 2026-12-31T16:14:07.497Z. Paper research only. Missing outcomes are never zero.
 
 | Study | Status | Scheduled | On-time published | Scored / executed |
 |---|---|---:|---:|---:|
-| turnover | collecting (descriptive) | 408 | 244 | 244 |
-| range | collecting (descriptive) | 408 | 226 | 220 |
+| turnover | collecting (descriptive) | 408 | 245 | 245 |
+| range | collecting (descriptive) | 408 | 227 | 220 |
 | state | collecting (descriptive) | 1631 | 542 | 541 |
 | paired | collecting (descriptive) | 6521 | 4408 | 4403 |
 
@@ -15,7 +15,7 @@ Turnover: higher is better. Range and probability scores: lower is better. A das
 
 | Study | Paired difference | 90% block interval | First verified launch |
 |---|---:|---|---|
-| turnover | 0.385364 | — (insufficient blocks) | 2026-10-24T21:12:42.213Z |
+| turnover | 0.405242 | — (insufficient blocks) | 2026-10-24T21:12:42.213Z |
 | range | 0.00479562 | — (insufficient blocks) | 2026-10-26T04:19:34.052Z |
 | state | 0.00122428 | — (insufficient blocks) | 2026-10-24T21:12:41.518Z |
 | paired | -0.00224279 | — (insufficient blocks) | 2026-10-24T18:31:17.940Z |
@@ -26,14 +26,14 @@ Returns, costs and turnover below cover closed intervals. Each latest trade open
 
 | Scenario / arm | Net return | Annualized risk | Exposure | Drawdown | Annual turnover | Costs (USDT) |
 |---|---:|---:|---:|---:|---:|---:|
-| ordinary/B2_05 | -15.65% | 15.58% | 35.69% | 18.38% | 52.9272 | 1179.5 |
-| ordinary/B2_10 | -14.12% | 14.66% | 33.41% | 16.89% | 33.3701 | 934.11 |
-| ordinary/VOL_05 | -12.81% | 15.61% | 29.09% | 15.94% | 5.62587 | 105.785 |
-| ordinary/VOL_10 | -13.51% | 16.18% | 31.86% | 16.57% | 3.49043 | 65.5761 |
-| stressed/B2_05 | -16.37% | 15.58% | 35.70% | 18.94% | 52.9997 | 1969.33 |
-| stressed/B2_10 | -14.58% | 14.65% | 33.41% | 17.24% | 33.4147 | 1435.1 |
-| stressed/VOL_05 | -12.89% | 15.61% | 29.09% | 15.97% | 5.62941 | 192.112 |
-| stressed/VOL_10 | -13.56% | 16.18% | 31.87% | 16.58% | 3.495 | 119.284 |
+| ordinary/B2_05 | -16.25% | 15.69% | 35.67% | 18.38% | 52.8163 | 1179.5 |
+| ordinary/B2_10 | -14.60% | 14.72% | 33.38% | 16.89% | 33.2984 | 934.11 |
+| ordinary/VOL_05 | -13.54% | 15.77% | 29.09% | 15.94% | 5.61377 | 105.785 |
+| ordinary/VOL_10 | -14.12% | 16.28% | 31.85% | 16.57% | 3.48305 | 65.5761 |
+| stressed/B2_05 | -16.96% | 15.69% | 35.67% | 18.94% | 52.8893 | 1969.33 |
+| stressed/B2_10 | -15.06% | 14.71% | 33.38% | 17.24% | 33.3431 | 1435.1 |
+| stressed/VOL_05 | -13.61% | 15.76% | 29.10% | 15.97% | 5.6173 | 192.112 |
+| stressed/VOL_10 | -14.17% | 16.28% | 31.85% | 16.58% | 3.4876 | 119.284 |
 
 ## Range calibration
 
