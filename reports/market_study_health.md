@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2026-12-31T19:05:23.909Z. Integrity: ok.
+Generated 2026-12-31T19:14:52.953Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2026-12-31T19:04:21.688Z
-- state_v2 published report: fresh; last successful refresh: 2026-12-31T19:04:42.060Z
-- options_expiry published report: fresh; last successful refresh: 2026-12-31T19:04:43.269Z
-- options_30d published report: fresh; last successful refresh: 2026-12-31T19:05:09.468Z
+- v1 published report: fresh; last successful refresh: 2026-12-31T19:13:47.941Z
+- state_v2 published report: fresh; last successful refresh: 2026-12-31T19:14:09.544Z
+- options_expiry published report: fresh; last successful refresh: 2026-12-31T19:14:10.785Z
+- options_30d published report: fresh; last successful refresh: 2026-12-31T19:14:37.897Z
 
 ## Coverage
 
@@ -106,7 +106,7 @@ State v2 numerical replay: verified, 1065 scores reproduced.
 
 State v2 evidence: 1065/1680 scored observations for the frozen minimum interval threshold; 6/10 block equivalents. Scheduled review: 2027-04-25T00:00:00.000Z. Block equivalents are not independent samples. Frozen interval and review rules; no automatic promotion.
 
-Immediate selected books: 15 usable / 188 attempted / 188 selected in 24h; median/p90 source lag (ms): 550 / 596.
+Immediate selected books: 16 usable / 196 attempted / 196 selected in 24h; median/p90 source lag (ms): 542.0 / 596.
 Immediate collector diagnostic, separate from both prospective pilots. Missing and budget-skipped captures are explicit; later sizes never replace original quotes.
 
 ## Source quality
