@@ -1,6 +1,6 @@
 # Market studies
 
-Generated 2027-01-01T15:49:35.921Z. Paper research only. Missing outcomes are never zero.
+Generated 2027-01-01T15:53:58.218Z. Paper research only. Missing outcomes are never zero.
 
 | Study | Status | Scheduled | On-time published | Scored / executed |
 |---|---|---:|---:|---:|
