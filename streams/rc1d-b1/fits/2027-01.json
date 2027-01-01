@@ -1,0 +1,119 @@
+{
+ "bars": 15342,
+ "built_ms": 1798762879641,
+ "calendar_sha256": "f7f1fd69f98d05b0ea5f587327fb31727dff707119ced7a0ad613ca0b2375074",
+ "chain": [
+  "o21-inputs",
+  "790cefd2294c991482e30ed0a182a37c5a032f2ee371d08cb63a8de3dc96af72.json.gz",
+  "a681d33de9debc2b151be98e2ce48c4995078cf43fbcf82a563b27b987f4f6f8.json.gz",
+  "d9d2a485130c81ab3a5b9cc3dfc044f7592ecda5891a708b8fda982045aba919.json.gz",
+  "3567fca89c742daff2a0caef75f20f849cff5a261fe3f5e87b637a9a10f1a6aa.json.gz"
+ ],
+ "cutoff_rule": "R.fit: rows whose target closed at or before refit_utc (the month's B2 fit uses the same rule)",
+ "fits": {
+  "24h": {
+   "beta": [
+    0.4992802068010595,
+    0.11868550219756649,
+    0.18300996893767715,
+    0.44015489601318486,
+    0.1437390330297894,
+    -0.672039689304615,
+    -0.13664386025554776,
+    0.06764173731392757
+   ],
+   "dropped_terms": [],
+   "last_target_close_utc": "2027-01-01T00:00:00Z",
+   "model": "B1",
+   "n": 15157,
+   "refit_utc": "2027-01-01T00:00:00Z",
+   "resid_q": [
+    -0.5401826112626751,
+    -0.04028033754309712,
+    0.5940056578118054
+   ],
+   "terms": [
+    "const",
+    "ln_lr_last",
+    "ln_m6",
+    "ln_m42",
+    "ln_m180",
+    "sat_share",
+    "sun_share",
+    "releases"
+   ]
+  },
+  "4h": {
+   "beta": [
+    -0.12051383620865844,
+    0.22225901737653386,
+    0.3289460394134558,
+    0.3549764960657335,
+    0.07798042052193034,
+    -0.3416486081366949,
+    -0.06884656660835499,
+    0.5304007677019783
+   ],
+   "dropped_terms": [],
+   "last_target_close_utc": "2027-01-01T00:00:00Z",
+   "model": "B1",
+   "n": 15162,
+   "refit_utc": "2027-01-01T00:00:00Z",
+   "resid_q": [
+    -0.5852658505874831,
+    -0.049243668152290976,
+    0.6559132154245236
+   ],
+   "terms": [
+    "const",
+    "ln_lr_last",
+    "ln_m6",
+    "ln_m42",
+    "ln_m180",
+    "sat_share",
+    "sun_share",
+    "releases"
+   ]
+  },
+  "72h": {
+   "beta": [
+    0.6956050624608408,
+    0.049930558080459625,
+    0.15575133623999926,
+    0.35200227228374925,
+    0.23224881095503724,
+    -0.675079476453494,
+    -0.08554349904690672,
+    0.027892110472569315
+   ],
+   "dropped_terms": [],
+   "last_target_close_utc": "2027-01-01T00:00:00Z",
+   "model": "B1",
+   "n": 15145,
+   "refit_utc": "2027-01-01T00:00:00Z",
+   "resid_q": [
+    -0.5026294499989854,
+    -0.05636880618100504,
+    0.5620426159973756
+   ],
+   "terms": [
+    "const",
+    "ln_lr_last",
+    "ln_m6",
+    "ln_m42",
+    "ln_m180",
+    "sat_share",
+    "sun_share",
+    "releases"
+   ]
+  }
+ },
+ "last_bar": "2026-12-31T20:00:00Z",
+ "model": "B1",
+ "month": "2027-01",
+ "range_model": "range-11.1.0",
+ "rc1d_fit_sha256": "13f1607327abe907e1e12aa9b9463d9807172df9d73bbc88cd8997deb7ca7f9c",
+ "refit_utc": "2027-01-01T00:00:00Z",
+ "stream": "rc1d-b1",
+ "version": "companion-1.3.0"
+}
