@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2027-01-01T09:19:33.238Z. Integrity: ok.
+Generated 2027-01-01T09:32:42.252Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2027-01-01T09:18:29.986Z
-- state_v2 published report: fresh; last successful refresh: 2027-01-01T09:18:50.667Z
-- options_expiry published report: fresh; last successful refresh: 2027-01-01T09:18:51.878Z
-- options_30d published report: fresh; last successful refresh: 2027-01-01T09:19:18.194Z
+- v1 published report: fresh; last successful refresh: 2027-01-01T09:32:00.603Z
+- state_v2 published report: fresh; last successful refresh: 2027-01-01T09:32:14.843Z
+- options_expiry published report: fresh; last successful refresh: 2027-01-01T09:32:15.680Z
+- options_30d published report: fresh; last successful refresh: 2027-01-01T09:32:32.712Z
 
 ## Coverage
 
@@ -27,10 +27,10 @@ None.
 |---|---:|---:|---:|
 | turnover | 5/5 | 100.0% | 0 |
 | range | 6/6 | 100.0% | 0 |
-| state | 7/23 | 30.4% | 3 |
+| state | 8/24 | 33.3% | 0 |
 | paired | 93/93 | 100.0% | 0 |
-| state_v2 | 22/23 | 95.7% | 0 |
-| stress | 47/47 | 100.0% | 0 |
+| state_v2 | 23/24 | 95.8% | 0 |
+| stress | 46/46 | 100.0% | 0 |
 | liquidations | 92/92 | 100.0% | 0 |
 | options capture | 23/23 | 100.0% | 0 |
 | options usability rr25_7d | 14/23 | 60.9% | 0 |
@@ -40,13 +40,11 @@ turnover: scheduled 5; recorded 5; recorded on time 5; abstained 0; eligible 5. 
 
 range: scheduled 6; recorded 6; recorded on time 6; abstained 0; eligible 6. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state: scheduled 23; recorded 23; recorded on time 23; abstained 16; eligible 7. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+state: scheduled 24; recorded 24; recorded on time 24; abstained 16; eligible 8. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 paired: scheduled 93; recorded 93; recorded on time 93; abstained 0; eligible 93. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state_v2: scheduled 23; recorded 23; recorded on time 0; abstained 0; eligible 22. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
-
-state: newer verified success; the current miss alert is cleared. Historical misses remain.
+state_v2: scheduled 24; recorded 24; recorded on time 0; abstained 0; eligible 23. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 ## Since recovery deployment
 
@@ -57,9 +55,9 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 |---|---:|---:|
 | turnover | 242/403 | 1 |
 | range | 231/404 | 0 |
-| state | 536/1616 | 1 |
-| paired | 4434/6463 | 3 |
-| stress | 2219/3232 | 1 |
+| state | 537/1617 | 0 |
+| paired | 4435/6464 | 3 |
+| stress | 2219/3232 | 2 |
 | liquidations | 4430/6464 | 4 |
 | options | 614/1616 | 0 |
 
@@ -70,7 +68,7 @@ Primary external timer credential: expiry unknown; rotation check unknown. Statu
 Training readiness, per-opportunity reasons and source confirmations, publication delays, pending/overdue scores, per-vintage collection, paired unique-entry sensitivity and options quality are in [the JSON report](market_study_health.json).
 
 Warnings:
-- state: 16/23 recorded closed opportunities abstained in 24h (>20%; operational warning only)
+- state: 16/24 recorded closed opportunities abstained in 24h (>20%; operational warning only)
 - state: last-24h operational coverage below 80% (not a research threshold)
 - options rr25_7d: 14/23 closed opportunities usable (<80%; quality warning, not a collection outage)
 - options rr25_30d: 0/23 closed opportunities usable (<80%; quality warning, not a collection outage)
