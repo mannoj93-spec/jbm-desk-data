@@ -1,6 +1,6 @@
 # RC1D companion benchmark: B2 vs B1 (HAR/calendar without DVOL)
 
-Generated 2027-01-01T12:34:38.477Z by companion-1.3.0; observation cutoff (latest included outcome-window end) 2027-01-01T08:30:00.000Z; last scored 2027-01-01T09:28:53.688Z. Stream start: 2026-10-01T00:00:00Z. Registered 780, confirmed 780, eligible 780. Lifecycle active. Evidence class: **descriptive**. Integrity: ok (0 recorded failure rows).
+Generated 2027-01-01T12:49:02.858Z by companion-1.3.0; observation cutoff (latest included outcome-window end) 2027-01-01T08:30:00.000Z; last scored 2027-01-01T09:28:53.688Z. Stream start: 2026-10-01T00:00:00Z. Registered 780, confirmed 780, eligible 780. Lifecycle active. Evidence class: **descriptive**. Integrity: ok (0 recorded failure rows).
 
 > Descriptive forecast-accuracy evidence only. It says whether DVOL adds to B1's range forecast; it says nothing about direction, sizing or trading returns. Late or missing companions stay late or missing.
 
