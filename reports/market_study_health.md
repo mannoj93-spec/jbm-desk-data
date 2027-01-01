@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2027-01-01T15:05:06.882Z. Integrity: ok.
+Generated 2027-01-01T15:20:00.370Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2027-01-01T15:04:02.205Z
-- state_v2 published report: fresh; last successful refresh: 2027-01-01T15:04:23.563Z
-- options_expiry published report: fresh; last successful refresh: 2027-01-01T15:04:24.816Z
-- options_30d published report: fresh; last successful refresh: 2027-01-01T15:04:51.531Z
+- v1 published report: fresh; last successful refresh: 2027-01-01T15:19:17.736Z
+- state_v2 published report: fresh; last successful refresh: 2027-01-01T15:19:32.458Z
+- options_expiry published report: fresh; last successful refresh: 2027-01-01T15:19:33.342Z
+- options_30d published report: fresh; last successful refresh: 2027-01-01T15:19:50.596Z
 
 ## Coverage
 
@@ -56,7 +56,7 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 | turnover | 244/405 | 0 |
 | range | 232/405 | 0 |
 | state | 540/1622 | 0 |
-| paired | 4458/6487 | 2 |
+| paired | 4459/6488 | 2 |
 | stress | 2231/3244 | 1 |
 | liquidations | 4454/6488 | 4 |
 | options | 614/1622 | 0 |
@@ -74,7 +74,7 @@ Warnings:
 - options rr25_30d: 0/23 closed opportunities usable (<80%; quality warning, not a collection outage)
 - 3 retained source-quality incidents; affected score windows are listed without changing results
 
-Paired study: 4495 scored forecasts; 3891 unique entries; 992 windows in the largest disjoint subset. These are not independent-sample counts.
+Paired study: 4496 scored forecasts; 3892 unique entries; 992 windows in the largest disjoint subset. These are not independent-sample counts.
 Sensitivity only: average within each shared entry, then across entries. Overlapping windows remain dependent; no new primary, interval or support claim. Equal minute entry clocks cannot establish a subminute execution or latency advantage.
 
 State depth (last_24h): 24 forecasts, 14 abstentions; 0 unavailable depth ages. Median/max age in minutes: 30.041666666666668 / 30.366666666666667.
@@ -96,7 +96,7 @@ State depth (since_deployment): 1623 forecasts, 554 abstentions; 507 unavailable
 
 State depth (state_v2_last_24h): 24 forecasts, 0 abstentions; 0 unavailable depth ages. Median/max age in minutes: 15.258333333333333 / 29.933333333333334.
 
-Selected rr25_7d legs: 16 usable captures, 64 leg observations. Quote age median (ms): 4761.5; relative spread median: 0.06674082313681869. Repeated legs and horizons are dependent; missing sizes stay unavailable.
+Selected rr25_7d legs: 16 usable captures, 64 leg observations. Quote age median (ms): 4761.5; relative spread median: 0.06451612903225812. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
 Selected rr25_30d legs: 0 usable captures, 0 leg observations. Quote age median (ms): None; relative spread median: None. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
@@ -104,7 +104,7 @@ State v2 numerical replay: verified, 1084 scores reproduced.
 
 State v2 evidence: 1084/1680 scored observations for the frozen minimum interval threshold; 6/10 block equivalents. Scheduled review: 2027-04-25T00:00:00.000Z. Block equivalents are not independent samples. Frozen interval and review rules; no automatic promotion.
 
-Immediate selected books: 17 usable / 192 attempted / 192 selected in 24h; median/p90 source lag (ms): 540 / 694.
+Immediate selected books: 16 usable / 192 attempted / 192 selected in 24h; median/p90 source lag (ms): 544.0 / 694.
 Immediate collector diagnostic, separate from both prospective pilots. Missing and budget-skipped captures are explicit; later sizes never replace original quotes.
 
 ## Source quality
