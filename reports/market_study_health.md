@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2027-01-02T13:34:05.006Z. Integrity: ok.
+Generated 2027-01-02T13:49:38.103Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,27 +16,27 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2027-01-02T13:33:26.860Z
-- state_v2 published report: fresh; last successful refresh: 2027-01-02T13:33:40.125Z
-- options_expiry published report: fresh; last successful refresh: 2027-01-02T13:33:40.943Z
-- options_30d published report: fresh; last successful refresh: 2027-01-02T13:33:56.178Z
+- v1 published report: fresh; last successful refresh: 2027-01-02T13:48:47.375Z
+- state_v2 published report: fresh; last successful refresh: 2027-01-02T13:49:04.555Z
+- options_expiry published report: fresh; last successful refresh: 2027-01-02T13:49:05.581Z
+- options_30d published report: fresh; last successful refresh: 2027-01-02T13:49:26.224Z
 
 ## Coverage
 
 | Program | Successful / due | Coverage | Consecutive misses |
 |---|---:|---:|---:|
-| turnover | 5/5 | 100.0% | 0 |
+| turnover | 6/6 | 100.0% | 0 |
 | range | 6/6 | 100.0% | 0 |
 | state | 12/24 | 50.0% | 0 |
 | paired | 93/93 | 100.0% | 0 |
 | state_v2 | 24/24 | 100.0% | 0 |
-| stress | 46/46 | 100.0% | 0 |
-| liquidations | 92/92 | 100.0% | 0 |
+| stress | 47/47 | 100.0% | 0 |
+| liquidations | 96/96 | 100.0% | 0 |
 | options capture | 23/23 | 100.0% | 0 |
 | options usability rr25_7d | 23/23 | 100.0% | 0 |
 | options usability rr25_30d | 0/23 | 0.0% | 23 |
 
-turnover: scheduled 5; recorded 5; recorded on time 5; abstained 0; eligible 5. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+turnover: scheduled 6; recorded 6; recorded on time 6; abstained 0; eligible 6. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
 range: scheduled 6; recorded 6; recorded on time 6; abstained 0; eligible 6. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
@@ -53,12 +53,12 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 
 | Program | Successful / closed | Additional successes awaiting closure |
 |---|---:|---:|
-| turnover | 249/410 | 1 |
+| turnover | 250/411 | 0 |
 | range | 238/411 | 0 |
 | state | 552/1645 | 0 |
-| paired | 4547/6576 | 3 |
-| stress | 2275/3288 | 2 |
-| liquidations | 4542/6576 | 4 |
+| paired | 4548/6577 | 3 |
+| stress | 2276/3289 | 1 |
+| liquidations | 4546/6580 | 0 |
 | options | 614/1644 | 0 |
 
 Primary external timer credential: expiry unknown; rotation check unknown. Status only, from docs/acceptance/timer.json; the credential is never read here.
@@ -99,9 +99,9 @@ Selected rr25_7d legs: 24 usable captures, 96 leg observations. Quote age median
 
 Selected rr25_30d legs: 0 usable captures, 0 leg observations. Quote age median (ms): None; relative spread median: None. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
-State v2 numerical replay: verified, 1106 scores reproduced.
+State v2 numerical replay: verified, 1107 scores reproduced.
 
-State v2 evidence: 1106/1680 scored observations for the frozen minimum interval threshold; 6/10 block equivalents. Scheduled review: 2027-04-25T00:00:00.000Z. Block equivalents are not independent samples. Frozen interval and review rules; no automatic promotion.
+State v2 evidence: 1107/1680 scored observations for the frozen minimum interval threshold; 6/10 block equivalents. Scheduled review: 2027-04-25T00:00:00.000Z. Block equivalents are not independent samples. Frozen interval and review rules; no automatic promotion.
 
 Immediate selected books: 9 usable / 192 attempted / 192 selected in 24h; median/p90 source lag (ms): 447 / 573.
 Immediate collector diagnostic, separate from both prospective pilots. Missing and budget-skipped captures are explicit; later sizes never replace original quotes.
