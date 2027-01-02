@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2027-01-02T08:07:28.876Z. Integrity: ok.
+Generated 2027-01-02T08:24:07.628Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,10 +16,10 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2027-01-02T08:06:23.859Z
-- state_v2 published report: fresh; last successful refresh: 2027-01-02T08:06:45.215Z
-- options_expiry published report: fresh; last successful refresh: 2027-01-02T08:06:46.458Z
-- options_30d published report: fresh; last successful refresh: 2027-01-02T08:07:13.197Z
+- v1 published report: fresh; last successful refresh: 2027-01-02T08:23:08.797Z
+- state_v2 published report: fresh; last successful refresh: 2027-01-02T08:23:29.126Z
+- options_expiry published report: fresh; last successful refresh: 2027-01-02T08:23:30.314Z
+- options_30d published report: fresh; last successful refresh: 2027-01-02T08:23:54.171Z
 
 ## Coverage
 
@@ -55,10 +55,10 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 
 | Program | Successful / closed | Additional successes awaiting closure |
 |---|---:|---:|
-| turnover | 248/409 | 0 |
-| range | 236/409 | 0 |
+| turnover | 248/409 | 1 |
+| range | 236/409 | 1 |
 | state | 548/1639 | 1 |
-| paired | 4526/6555 | 2 |
+| paired | 4527/6556 | 2 |
 | stress | 2265/3278 | 1 |
 | liquidations | 4522/6556 | 4 |
 | options | 614/1639 | 0 |
@@ -75,7 +75,7 @@ Warnings:
 - options rr25_30d: 0/23 closed opportunities usable (<80%; quality warning, not a collection outage)
 - 3 retained source-quality incidents; affected score windows are listed without changing results
 
-Paired study: 4563 scored forecasts; 3950 unique entries; 1006 windows in the largest disjoint subset. These are not independent-sample counts.
+Paired study: 4564 scored forecasts; 3951 unique entries; 1006 windows in the largest disjoint subset. These are not independent-sample counts.
 Sensitivity only: average within each shared entry, then across entries. Overlapping windows remain dependent; no new primary, interval or support claim. Equal minute entry clocks cannot establish a subminute execution or latency advantage.
 
 State depth (last_24h): 24 forecasts, 11 abstentions; 0 unavailable depth ages. Median/max age in minutes: 29.933333333333334 / 30.316666666666666.
@@ -105,7 +105,7 @@ State v2 numerical replay: verified, 1101 scores reproduced.
 
 State v2 evidence: 1101/1680 scored observations for the frozen minimum interval threshold; 6/10 block equivalents. Scheduled review: 2027-04-25T00:00:00.000Z. Block equivalents are not independent samples. Frozen interval and review rules; no automatic promotion.
 
-Immediate selected books: 11 usable / 192 attempted / 192 selected in 24h; median/p90 source lag (ms): 465 / 574.
+Immediate selected books: 11 usable / 192 attempted / 192 selected in 24h; median/p90 source lag (ms): 447 / 574.
 Immediate collector diagnostic, separate from both prospective pilots. Missing and budget-skipped captures are explicit; later sizes never replace original quotes.
 
 ## Source quality
