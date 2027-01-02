@@ -1,6 +1,6 @@
 # Service status
 
-Generated 2027-01-02T09:31:12Z by service-status-1.0.0. 1 stopped; 1 unknown; 1 degraded; 15 verified running.
+Generated 2027-01-02T09:47:20Z by service-status-1.0.0. 1 stopped; 1 unknown; 1 degraded; 15 verified running.
 
 Stopped: its newest opportunities fail; recovering: the newest succeeded and older misses remain in 24 h; unknown is never healthy; legacy is listed apart; missed opportunities stay missed.
 
@@ -9,8 +9,8 @@ Stopped: its newest opportunities fail; recovering: the newest succeeded and old
 | options capture | stopped |  |  | 0/23 | 23 opportunities in a row missed | desk: open the Market studies runs in GitHub Actions and read the first failed step |
 | timer credential | unknown |  |  |  | its expiry was never recorded; it could be as early as 2027-01-03T00:00:00Z | operator: read the expiry in GitHub (Settings > Developer settings > Fine-grained tokens) and record it in docs/acceptance/timer.json; never paste the token |
 | scheduled monitors | degraded |  |  |  | not running: native monitors | desk: run the named workflow by hand in GitHub Actions |
-| data collector | ok |  | 2027-01-02T09:29:32Z | 95/95 | last critical success 2 min ago |  |
-| external timer | ok |  | 2027-01-02T09:27:01Z |  | last arrival 4 min ago; 96 of 96 on time in 24 h |  |
+| data collector | ok |  | 2027-01-02T09:45:12Z | 95/95 | last critical success 2 min ago |  |
+| external timer | ok |  | 2027-01-02T09:42:02Z |  | last arrival 5 min ago; 96 of 96 on time in 24 h |  |
 | range forecasts (RC1D) | ok |  | 2027-01-02T08:00:00Z |  | all three horizons current |  |
 | range scoring | ok |  |  |  | no backlog |  |
 | range forecasts with calendar (RC1E) | ok |  | 2027-01-02T08:00:00Z |  | newest forecast is for 2027-01-02T08:00:00Z |  |
