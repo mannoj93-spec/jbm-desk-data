@@ -1,6 +1,6 @@
 # Market study operational health
 
-Generated 2027-01-02T15:49:52.980Z. Integrity: ok.
+Generated 2027-01-02T16:05:05.984Z. Integrity: ok.
 
 Operational diagnostics only; frozen study results and launch clocks are unchanged.
 Rolling 24-hour counts include closed deadlines plus five minutes for persistence. Pending outcomes are separate.
@@ -16,35 +16,37 @@ None.
 - immediate_books verification: ok
 - source_quality verification: ok
 - report_freshness verification: ok
-- v1 published report: fresh; last successful refresh: 2027-01-02T15:48:51.705Z
-- state_v2 published report: fresh; last successful refresh: 2027-01-02T15:49:12.379Z
-- options_expiry published report: fresh; last successful refresh: 2027-01-02T15:49:13.576Z
-- options_30d published report: fresh; last successful refresh: 2027-01-02T15:49:38.620Z
+- v1 published report: fresh; last successful refresh: 2027-01-02T16:04:04.525Z
+- state_v2 published report: fresh; last successful refresh: 2027-01-02T16:04:25.221Z
+- options_expiry published report: fresh; last successful refresh: 2027-01-02T16:04:26.396Z
+- options_30d published report: fresh; last successful refresh: 2027-01-02T16:04:51.607Z
 
 ## Coverage
 
 | Program | Successful / due | Coverage | Consecutive misses |
 |---|---:|---:|---:|
-| turnover | 6/6 | 100.0% | 0 |
-| range | 6/6 | 100.0% | 0 |
-| state | 12/24 | 50.0% | 2 |
-| paired | 93/93 | 100.0% | 0 |
-| state_v2 | 24/24 | 100.0% | 0 |
+| turnover | 5/5 | 100.0% | 0 |
+| range | 5/5 | 100.0% | 0 |
+| state | 12/23 | 52.2% | 2 |
+| paired | 94/94 | 100.0% | 0 |
+| state_v2 | 23/23 | 100.0% | 0 |
 | stress | 47/47 | 100.0% | 0 |
-| liquidations | 96/96 | 100.0% | 0 |
+| liquidations | 92/92 | 100.0% | 0 |
 | options capture | 23/23 | 100.0% | 0 |
 | options usability rr25_7d | 23/23 | 100.0% | 0 |
 | options usability rr25_30d | 0/23 | 0.0% | 23 |
 
-turnover: scheduled 6; recorded 6; recorded on time 6; abstained 0; eligible 6. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+turnover: scheduled 5; recorded 5; recorded on time 5; abstained 0; eligible 5. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-range: scheduled 6; recorded 6; recorded on time 6; abstained 0; eligible 6. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+range: scheduled 5; recorded 5; recorded on time 5; abstained 0; eligible 5. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state: scheduled 24; recorded 24; recorded on time 24; abstained 12; eligible 12. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+state: scheduled 23; recorded 23; recorded on time 23; abstained 11; eligible 12. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-paired: scheduled 93; recorded 93; recorded on time 93; abstained 0; eligible 93. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+paired: scheduled 94; recorded 94; recorded on time 94; abstained 0; eligible 94. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
 
-state_v2: scheduled 24; recorded 24; recorded on time 0; abstained 0; eligible 24. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+state_v2: scheduled 23; recorded 23; recorded on time 0; abstained 0; eligible 23. Abstention rate uses recorded closed opportunities; scheduled research denominators are unchanged.
+
+state: newer verified success; the current miss alert is cleared. Historical misses remain.
 
 ## Since recovery deployment
 
@@ -55,11 +57,11 @@ Fixed operational comparison by opportunity time, not a reset of research histor
 |---|---:|---:|
 | turnover | 250/411 | 0 |
 | range | 238/411 | 0 |
-| state | 552/1647 | 0 |
-| paired | 4556/6585 | 3 |
-| stress | 2280/3293 | 1 |
-| liquidations | 4554/6588 | 0 |
-| options | 614/1646 | 0 |
+| state | 552/1647 | 1 |
+| paired | 4558/6587 | 2 |
+| stress | 2281/3294 | 1 |
+| liquidations | 4554/6588 | 4 |
+| options | 614/1647 | 0 |
 
 Primary external timer credential: expiry unknown; rotation check unknown. Status only, from docs/acceptance/timer.json; the credential is never read here.
 
@@ -68,19 +70,18 @@ Primary external timer credential: expiry unknown; rotation check unknown. Statu
 Training readiness, per-opportunity reasons and source confirmations, publication delays, pending/overdue scores, per-vintage collection, paired unique-entry sensitivity and options quality are in [the JSON report](market_study_health.json).
 
 Warnings:
-- state: 2 consecutive closed opportunities abstained on time in v1 while state-v2 made an eligible forecast in each of those slots (v1 depth selection; warning, not an alert; nothing is credited to v1)
-- state: 12/24 recorded closed opportunities abstained in 24h (>20%; operational warning only)
+- state: 11/23 recorded closed opportunities abstained in 24h (>20%; operational warning only)
 - state: last-24h operational coverage below 80% (not a research threshold)
 - options rr25_30d: 0/23 closed opportunities usable (<80%; quality warning, not a collection outage)
 - 3 retained source-quality incidents; affected score windows are listed without changing results
 
-Paired study: 4594 scored forecasts; 3978 unique entries; 1013 windows in the largest disjoint subset. These are not independent-sample counts.
+Paired study: 4595 scored forecasts; 3979 unique entries; 1013 windows in the largest disjoint subset. These are not independent-sample counts.
 Sensitivity only: average within each shared entry, then across entries. Overlapping windows remain dependent; no new primary, interval or support claim. Equal minute entry clocks cannot establish a subminute execution or latency advantage.
 
-State depth (last_24h): 24 forecasts, 12 abstentions; 0 unavailable depth ages. Median/max age in minutes: 29.983333333333334 / 30.316666666666666.
-- 12: flow_per_depth: stale-depth: measured 30 min before T (limit 30)
+State depth (last_24h): 24 forecasts, 11 abstentions; 0 unavailable depth ages. Median/max age in minutes: 29.925 / 30.316666666666666.
+- 11: flow_per_depth: stale-depth: measured 30 min before T (limit 30)
 
-State depth (since_deployment): 1647 forecasts, 566 abstentions; 507 unavailable depth ages. Median/max age in minutes: 30.016666666666666 / 45.85.
+State depth (since_deployment): 1648 forecasts, 566 abstentions; 507 unavailable depth ages. Median/max age in minutes: 30.016666666666666 / 45.85.
 - 23: flow_per_depth: stale-depth: measured 31 min before T (limit 30)
 - 535: flow_per_depth: stale-depth: measured 30 min before T (limit 30)
 - 2: ret_15m_bp: stale-inputs: latest perp bar closed 47 min before T
@@ -94,7 +95,7 @@ State depth (since_deployment): 1647 forecasts, 566 abstentions; 507 unavailable
 - 1: flow_per_depth: stale-depth: measured 33 min before T (limit 30)
 - 1: flow_per_depth: stale-depth: measured 44 min before T (limit 30)
 
-State depth (state_v2_last_24h): 24 forecasts, 0 abstentions; 0 unavailable depth ages. Median/max age in minutes: 15.691666666666666 / 29.933333333333334.
+State depth (state_v2_last_24h): 24 forecasts, 0 abstentions; 0 unavailable depth ages. Median/max age in minutes: 18.7 / 29.933333333333334.
 
 Selected rr25_7d legs: 24 usable captures, 96 leg observations. Quote age median (ms): 4597.5; relative spread median: 0.06155303030303036. Repeated legs and horizons are dependent; missing sizes stay unavailable.
 
